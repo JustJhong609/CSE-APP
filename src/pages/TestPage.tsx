@@ -9,6 +9,7 @@ import { AbstractDiagram } from '../components/AbstractDiagram';
 import { AnswerFeedbackPanel } from '../components/AnswerFeedbackPanel';
 import { MathText } from '../components/MathText';
 import { ConfirmModal } from '../components/ConfirmModal';
+import { CategoryAssessmentCard } from '../components/CategoryAssessmentCard';
 import {
   clearActiveTestSnapshot,
   loadActiveTestSnapshot,
@@ -233,9 +234,16 @@ export const TestPage: React.FC = () => {
 
         <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
-            <span className="muted" style={{ fontSize: 13, fontWeight: 700 }}>
-              Question {index + 1} of {questions.length}
-            </span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+              <span className="muted" style={{ fontSize: 13, fontWeight: 700 }}>
+                Question {index + 1} of {questions.length}
+              </span>
+              {q.examStyle && (
+                <span className="chip chip-gold" style={{ fontSize: 10, padding: '1px 6px' }}>
+                  Exam Style
+                </span>
+              )}
+            </div>
             <div style={{ display: 'flex', gap: 6 }}>
               <button
                 type="button"
@@ -517,45 +525,34 @@ export const TestPage: React.FC = () => {
       </section>
 
       <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-        <h2 style={{ fontSize: 16, display: 'flex', alignItems: 'center', gap: 8 }}>
-          <Swords size={18} style={{ color: 'var(--color-primary)' }} />
-          Timed Category & Boss Rounds
-        </h2>
+        <div>
+          <h2 style={{ fontSize: 16, display: 'flex', alignItems: 'center', gap: 8, marginBottom: 2 }}>
+            <Swords size={18} style={{ color: 'var(--color-primary)' }} />
+            Timed Category & Boss Rounds
+          </h2>
+          <p className="muted" style={{ margin: 0, fontSize: 12 }}>
+            Expand a category to practice weak sub-topics, or tap Start for a timed 10-question round.
+          </p>
+        </div>
         {CATEGORIES.map((c) => (
-          <div
+          <CategoryAssessmentCard
             key={c.id}
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: 10,
-              padding: '10px 12px',
-              borderRadius: 14,
-              border: '1.5px solid var(--color-border)',
-            }}
-          >
-            <div>
-              <div style={{ fontWeight: 700, fontSize: 14 }}>{c.name}</div>
-              <div className="muted" style={{ fontSize: 12 }}>
-                10 questions · 10 mins
-              </div>
-            </div>
-            <button
-              type="button"
-              className="btn btn-secondary btn-sm"
-              onClick={() =>
+            category={c}
+            categoryStat={state.categoryStats[c.id]}
+            topicStats={state.topicStats}
+            subtitle="10 Qs · 10m"
+            actionButton={{
+              label: 'Start',
+              onClick: () =>
                 setPendingStart({
                   mode: 'boss',
                   label: `${c.shortName} Boss Round`,
                   count: 10,
                   durationSec: 600,
                   category: c.id,
-                })
-              }
-            >
-              Start
-            </button>
-          </div>
+                }),
+            }}
+          />
         ))}
       </section>
 

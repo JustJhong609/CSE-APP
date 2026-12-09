@@ -7,11 +7,27 @@ import realismMockJson from './questions/realism-mock.json';
 import { generateNumericalSet } from './numericalGenerator';
 import { CATEGORIES } from './categories';
 
+export const REALISM_MOCK_QUESTIONS: Question[] = (realismMockJson as Question[]).map((q) => ({
+  ...q,
+  examStyle: true,
+}));
+
+function mergeWithRealism(category: CategoryId, base: Question[]): Question[] {
+  const taggedBase = base.map((q) =>
+    q.id.startsWith('pdf-') ? { ...q, examStyle: true } : q
+  );
+  const seen = new Set(taggedBase.map((q) => q.id));
+  const extras = REALISM_MOCK_QUESTIONS.filter(
+    (q) => q.category === category && !seen.has(q.id)
+  );
+  return [...taggedBase, ...extras];
+}
+
 const STATIC_BY_CATEGORY: Record<CategoryId, Question[]> = {
-  numerical: numericalJson as Question[],
-  verbal: verbalJson as Question[],
-  analytical: analyticalJson as Question[],
-  'general-info': generalInfoJson as Question[],
+  numerical: mergeWithRealism('numerical', numericalJson as Question[]),
+  verbal: mergeWithRealism('verbal', verbalJson as Question[]),
+  analytical: mergeWithRealism('analytical', analyticalJson as Question[]),
+  'general-info': mergeWithRealism('general-info', generalInfoJson as Question[]),
 };
 
 export const ALL_STATIC_QUESTIONS: Question[] = [
@@ -42,8 +58,6 @@ export function setRuntimeQuestions(all: Question[]): void {
   }
   runtimeByCategory = next;
 }
-
-export const REALISM_MOCK_QUESTIONS: Question[] = realismMockJson as Question[];
 
 export function getRealismMockQuestions(seed = Date.now(), seenIds: string[] = []): Question[] {
   return smartSelect(REALISM_MOCK_QUESTIONS, REALISM_MOCK_QUESTIONS.length, seenIds, seed);
