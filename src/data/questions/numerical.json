@@ -1,0 +1,992 @@
+[
+  {
+    "id": "num-basic-1",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "Evaluate: 48 ÷ 6 × 2 + 10 − 4",
+    "choices": [
+      {
+        "text": "22",
+        "whyWrong": ""
+      },
+      {
+        "text": "10",
+        "whyWrong": "You multiplied 6 × 2 before dividing 48 ÷ 6. Division and multiplication are solved left to right."
+      },
+      {
+        "text": "26",
+        "whyWrong": "You forgot to subtract 4 at the end."
+      },
+      {
+        "text": "18",
+        "whyWrong": "Recheck 8 × 2 + 10 − 4."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "MDAS: Division and multiplication have equal priority — go left to right.",
+      "Compute 48 ÷ 6 = 8, then multiply 8 × 2 = 16.",
+      "Now evaluate 16 + 10 − 4."
+    ],
+    "explanation": "Work left to right for division/multiplication: 48 ÷ 6 = 8, then 8 × 2 = 16. Finally, 16 + 10 − 4 = 22.",
+    "longMethod": "48 ÷ 6 = 8\n8 × 2 = 16\n16 + 10 = 26\n26 − 4 = 22",
+    "shortcut": "(48 ÷ 6) × 2 + (10 − 4) = 16 + 6 = 22."
+  },
+  {
+    "id": "num-pct-1",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "A government office reduced paper use from 500 reams to 425 reams. What is the percent decrease?",
+    "choices": [
+      {
+        "text": "15%",
+        "whyWrong": ""
+      },
+      {
+        "text": "75%",
+        "whyWrong": "75 is the number of reams saved, not the percentage."
+      },
+      {
+        "text": "17.6%",
+        "whyWrong": "You divided by the new amount (425) instead of the original amount (500)."
+      },
+      {
+        "text": "85%",
+        "whyWrong": "85% is the remaining usage, not the decrease."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Percent decrease = (Decrease ÷ Original) × 100%.",
+      "Decrease = 500 − 425 = 75 reams.",
+      "Compute (75 ÷ 500) × 100%."
+    ],
+    "explanation": "The decrease is 75 reams. Dividing by the original 500 reams gives 75/500 = 0.15 = 15%.",
+    "longMethod": "Decrease = 500 − 425 = 75\nPercent = (75 / 500) × 100 = 15%",
+    "shortcut": "75/500 = 15/100 = 15% (divide top and bottom by 5)."
+  },
+  {
+    "id": "num-ratio-1",
+    "category": "numerical",
+    "topic": "Ratio",
+    "question": "A budget of ₱36,000 is divided among three units in the ratio 2:3:4. How much does the largest unit receive?",
+    "choices": [
+      {
+        "text": "₱16,000",
+        "whyWrong": ""
+      },
+      {
+        "text": "₱12,000",
+        "whyWrong": "₱12,000 is the share of the middle unit (3 parts)."
+      },
+      {
+        "text": "₱8,000",
+        "whyWrong": "₱8,000 is the share of the smallest unit (2 parts)."
+      },
+      {
+        "text": "₱9,000",
+        "whyWrong": "You divided ₱36,000 by 4 instead of 9 total parts."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Add all ratio parts: 2 + 3 + 4 = 9.",
+      "Find 1 part: ₱36,000 ÷ 9 = ₱4,000.",
+      "Multiply 1 part by 4 for the largest unit."
+    ],
+    "explanation": "Total parts = 9. Each part is ₱4,000. The largest unit gets 4 × ₱4,000 = ₱16,000.",
+    "longMethod": "2x + 3x + 4x = 36,000\n9x = 36,000 → x = 4,000\nLargest = 4(4,000) = ₱16,000",
+    "shortcut": "(4/9) × 36,000 = 4 × 4,000 = ₱16,000."
+  },
+  {
+    "id": "num-series-1",
+    "category": "numerical",
+    "topic": "Number Series",
+    "question": "Find the next number: 3, 6, 12, 24, 48, ___",
+    "choices": [
+      {
+        "text": "96",
+        "whyWrong": ""
+      },
+      {
+        "text": "72",
+        "whyWrong": "You added 24 instead of multiplying by 2."
+      },
+      {
+        "text": "84",
+        "whyWrong": "Recheck the ratio between consecutive terms."
+      },
+      {
+        "text": "60",
+        "whyWrong": "This is a geometric sequence (×2), not an arithmetic one."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check if each term is multiplied by a constant number.",
+      "6 ÷ 3 = 2, 12 ÷ 6 = 2, 24 ÷ 12 = 2.",
+      "Multiply 48 by 2."
+    ],
+    "explanation": "Each term is double the previous term. 48 × 2 = 96.",
+    "longMethod": "Common ratio r = 2\nNext term = 48 × 2 = 96",
+    "shortcut": "Double the last term: 48 × 2 = 96."
+  },
+  {
+    "id": "pdf-num-1",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "If $1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55$, then $11 + 12 + 13 + 14 + 15 + 16 + 17 + 18 + 19 + 20 = ?$",
+    "choices": [
+      {
+        "text": "65",
+        "whyWrong": "You only added 10 once instead of adding 10 to each of the 10 terms."
+      },
+      {
+        "text": "155",
+        "whyWrong": ""
+      },
+      {
+        "text": "125",
+        "whyWrong": "You added 70 instead of 100 (10 terms × 10)."
+      },
+      {
+        "text": "550",
+        "whyWrong": "You multiplied 55 by 10 instead of adding 100."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Compare each term in the second sum to the first sum: 11 = 1 + 10, 12 = 2 + 10, ...",
+      "There are 10 terms, and each is 10 larger than the corresponding term in the first sum.",
+      "Add $10 \\times 10 = 100$ to $55$."
+    ],
+    "explanation": "Each of the 10 numbers from 11 to 20 is exactly 10 greater than the corresponding number from 1 to 10. Therefore, the sum is $55 + (10 \\times 10) = 55 + 100 = 155$.",
+    "longMethod": "$(1+10)+(2+10)+\\dots+(10+10) = (1+2+\\dots+10) + 10(10) = 55 + 100 = 155$",
+    "shortcut": "10 terms each +10 → $55 + 100 = 155$."
+  },
+  {
+    "id": "pdf-num-2",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "Evaluate: $\\{16 - (24 - 8) + 22 \\times 8 - 8\\}$",
+    "choices": [
+      {
+        "text": "40",
+        "whyWrong": "You likely combined terms before multiplying $22 \\times 8$."
+      },
+      {
+        "text": "48",
+        "whyWrong": "Check your multiplication of $22 \\times 8 = 176$."
+      },
+      {
+        "text": "64",
+        "whyWrong": "You did not follow PEMDAS — parentheses and multiplication come first."
+      },
+      {
+        "text": "168",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Evaluate inside the parentheses first: $24 - 8 = 16$.",
+      "Next multiply: $22 \\times 8 = 176$.",
+      "Now evaluate $16 - 16 + 176 - 8$."
+    ],
+    "explanation": "Inside parentheses: $24 - 8 = 16$. Multiply: $22 \\times 8 = 176$. Substitute back: $16 - 16 + 176 - 8 = 0 + 176 - 8 = 168$.",
+    "longMethod": "$24 - 8 = 16$\n$22 \\times 8 = 176$\n$16 - 16 + 176 - 8 = 168$",
+    "shortcut": "$16 - 16 = 0$, and $22 \\times 8 - 8 = 21 \\times 8 = 168$."
+  },
+  {
+    "id": "pdf-num-17",
+    "category": "numerical",
+    "topic": "Fractions",
+    "question": "Find the value of $x$: $x = \\left[\\frac{3}{8}(72) + \\frac{5}{7}(35)\\right]$",
+    "choices": [
+      {
+        "text": "27",
+        "whyWrong": "27 is only the first term $\\frac{3}{8}(72)$; you forgot to add $\\frac{5}{7}(35) = 25$."
+      },
+      {
+        "text": "36",
+        "whyWrong": "Recheck the cancellations: $72 \\div 8 = 9$ and $35 \\div 7 = 5$."
+      },
+      {
+        "text": "45",
+        "whyWrong": "You likely miscalculated $3 \\times 9 + 5 \\times 5$."
+      },
+      {
+        "text": "52",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Cancel denominators first: $72 \\div 8 = 9$ and $35 \\div 7 = 5$.",
+      "Compute each term: $3 \\times 9 = 27$ and $5 \\times 5 = 25$.",
+      "Add $27 + 25$."
+    ],
+    "explanation": "$\\frac{3}{8}(72) = 3 \\times 9 = 27$, and $\\frac{5}{7}(35) = 5 \\times 5 = 25$. Adding them gives $27 + 25 = 52$.",
+    "longMethod": "$\\frac{3 \\times 72}{8} = \\frac{216}{8} = 27$\n$\\frac{5 \\times 35}{7} = \\frac{175}{7} = 25$\n$27 + 25 = 52$",
+    "shortcut": "Cancel first: $3(9) + 5(5) = 27 + 25 = 52$."
+  },
+  {
+    "id": "pdf-num-23",
+    "category": "numerical",
+    "topic": "Fractions",
+    "question": "Evaluate: $1 + \\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} = ?$",
+    "choices": [
+      {
+        "text": "$1\\frac{3}{16}$",
+        "whyWrong": "You used 16 as denominator instead of 8 and misadded the numerators."
+      },
+      {
+        "text": "$1\\frac{3}{8}$",
+        "whyWrong": "You added numerators directly ($1+1+1=3$) without converting to LCD 8."
+      },
+      {
+        "text": "$1\\frac{5}{8}$",
+        "whyWrong": "You missed $\\frac{1}{4} = \\frac{2}{8}$ in the numerator sum."
+      },
+      {
+        "text": "$1\\frac{7}{8}$",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Convert all fractions to denominator 8: $\\frac{1}{2} = \\frac{4}{8}$, $\\frac{1}{4} = \\frac{2}{8}$.",
+      "Add the fractional parts: $\\frac{4}{8} + \\frac{2}{8} + \\frac{1}{8} = \\frac{7}{8}$.",
+      "Combine with the whole number $1$."
+    ],
+    "explanation": "With LCD = 8: $\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} = \\frac{4 + 2 + 1}{8} = \\frac{7}{8}$. Adding 1 gives $1\\frac{7}{8}$.",
+    "longMethod": "$1 + \\frac{4}{8} + \\frac{2}{8} + \\frac{1}{8} = 1 + \\frac{7}{8} = 1\\frac{7}{8}$",
+    "shortcut": "Sum of halving fractions $\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8}$ is always $1 - \\frac{1}{8} = \\frac{7}{8}$ → $1\\frac{7}{8}$."
+  },
+  {
+    "id": "pdf-num-25",
+    "category": "numerical",
+    "topic": "Fractions",
+    "question": "Which of the following has the greatest value?",
+    "choices": [
+      {
+        "text": "$\\frac{8}{(6^2)(8^2)}$",
+        "whyWrong": ""
+      },
+      {
+        "text": "$\\frac{16}{(6^2)(8^3)}$",
+        "whyWrong": "Simplifies to $\\frac{16}{8(6^2)(8^2)} = \\frac{2}{(6^2)(8^2)}$, which is 4 times smaller than $\\frac{8}{(6^2)(8^2)}$."
+      },
+      {
+        "text": "$\\frac{1}{(6^3)(8^2)}$",
+        "whyWrong": "Has a smaller numerator (1) and a larger denominator ($6^3$ vs $6^2$)."
+      },
+      {
+        "text": "$\\frac{168}{(6^4)(8^3)}$",
+        "whyWrong": "Simplifies to $\\frac{21}{(6^4)(8^2)} = \\frac{21}{36(6^2)(8^2)} < \\frac{1}{(6^2)(8^2)}$."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Rewrite every option over the same base $(6^2)(8^2)$ to compare numerators.",
+      "Option A is $\\frac{8}{(6^2)(8^2)}$; Option B is $\\frac{16/8}{(6^2)(8^2)} = \\frac{2}{(6^2)(8^2)}$.",
+      "Compare the numerators: $8 > 2 > \\frac{21}{36} > \\frac{1}{6}$."
+    ],
+    "explanation": "Normalizing all denominators to $(6^2)(8^2)$: A = $\\frac{8}{(6^2)(8^2)}$, B = $\\frac{2}{(6^2)(8^2)}$, C = $\\frac{1/6}{(6^2)(8^2)}$, D = $\\frac{21/36}{(6^2)(8^2)}$. Clearly A is the greatest. (Note: the PDF red key marked B, which is a known typo in the PDF; mathematically A is $4\\times$ larger than B.)",
+    "longMethod": "A $= \\frac{1}{36 \\times 8} = \\frac{1}{288}$\nB $= \\frac{16}{36 \\times 512} = \\frac{1}{1152}$\nSince $\\frac{1}{288} > \\frac{1}{1152}$, A is greatest.",
+    "shortcut": "Compare over $(6^2)(8^2)$: A has numerator 8 vs B has $16 \\div 8 = 2$."
+  },
+  {
+    "id": "pdf-num-39",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "The sale price of a television set is Php 7,200. The discount rate is 40%. Find its regular price.",
+    "choices": [
+      {
+        "text": "Php 4,320",
+        "whyWrong": "You took 60% of 7,200 instead of dividing 7,200 by 0.60."
+      },
+      {
+        "text": "Php 12,000",
+        "whyWrong": ""
+      },
+      {
+        "text": "Php 6,800",
+        "whyWrong": "You subtracted 400 instead of reversing a 40% discount."
+      },
+      {
+        "text": "Php 10,000",
+        "whyWrong": "40% off Php 10,000 would be Php 6,000, not Php 7,200."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "A 40% discount means the sale price (Php 7,200) is 60% of the regular price.",
+      "Set up $0.60 \\times P = 7,200$.",
+      "Divide $7,200 \\div 0.60$."
+    ],
+    "explanation": "Since the discount is 40%, Php 7,200 represents 60% ($0.60$) of the regular price. Regular price $= \\frac{7,200}{0.60} = \\text{Php } 12,000$.",
+    "longMethod": "$P - 0.40P = 7,200$\n$0.60P = 7,200$\n$P = \\frac{7,200}{0.60} = 12,000$",
+    "shortcut": "$7,200 \\div 6 = 1,200$ (that is 10%) → $\\times 10 = \\text{Php } 12,000$."
+  },
+  {
+    "id": "pdf-num-51",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "Last month, a store manager decided to decrease the prices of all items by 10%. This month, he increased the prices by 10%. What would be the price for a pair of pants that had cost Php 750 before prices were decreased last month?",
+    "choices": [
+      {
+        "text": "Php 742.50",
+        "whyWrong": ""
+      },
+      {
+        "text": "Php 750.00",
+        "whyWrong": "A 10% decrease followed by a 10% increase does NOT cancel out because the second 10% is on a smaller base."
+      },
+      {
+        "text": "Php 675.00",
+        "whyWrong": "Php 675 is the price after the 10% decrease, before the 10% increase."
+      },
+      {
+        "text": "Php 825.00",
+        "whyWrong": "Php 825 is a 10% increase from Php 750 without the initial 10% decrease."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "First apply the 10% decrease: $750 \\times 0.90 = 675$.",
+      "Next apply the 10% increase to the NEW price (675), not 750.",
+      "Compute $675 \\times 1.10 = 675 + 67.50$."
+    ],
+    "explanation": "After a 10% decrease, the price is $750 \\times 0.90 = \\text{Php } 675$. After a 10% increase on Php 675, it becomes $675 \\times 1.10 = \\text{Php } 742.50$.",
+    "longMethod": "Step 1: $750 - 75 = 675$\nStep 2: $675 + 67.50 = \\text{Php } 742.50$",
+    "shortcut": "Successive $-10\\%$ then $+10\\%$ = net $-1\\%$ → $750 - 7.50 = \\text{Php } 742.50$."
+  },
+  {
+    "id": "pdf-num-3",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "Find the product: $800 \\times 125$",
+    "choices": [
+      {
+        "text": "925",
+        "whyWrong": "You added $800 + 125$ instead of multiplying."
+      },
+      {
+        "text": "1,000",
+        "whyWrong": "That is $8 \\times 125$; you dropped the two zeros from 800."
+      },
+      {
+        "text": "10,000",
+        "whyWrong": "You only restored one zero instead of two zeros."
+      },
+      {
+        "text": "100,000",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Memorize the classic pair: $8 \\times 125 = 1,000$.",
+      "Since $800 = 8 \\times 100$, multiply $1,000 \\times 100$.",
+      "Append two zeros to 1,000 → 100,000."
+    ],
+    "explanation": "Because $8 \\times 125 = 1,000$, multiplying $800 \\times 125 = (8 \\times 125) \\times 100 = 1,000 \\times 100 = 100,000$.",
+    "longMethod": "$800 \\times 125 = 8 \\times 100 \\times 125 = 1,000 \\times 100 = 100,000$",
+    "shortcut": "$8 \\times 125 = 1,000$, add two zeros → $100,000$."
+  },
+  {
+    "id": "pdf-num-4",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "Find the quotient: $8,000 \\div 125$",
+    "choices": [
+      {
+        "text": "48",
+        "whyWrong": "That is $6,000 \\div 125$, not $8,000 \\div 125$."
+      },
+      {
+        "text": "64",
+        "whyWrong": ""
+      },
+      {
+        "text": "80",
+        "whyWrong": "You divided $8,000$ by $100$ instead of $125$."
+      },
+      {
+        "text": "88",
+        "whyWrong": "Recheck: $1,000 \\div 125 = 8$, so $8,000 \\div 125 = 8 \\times 8$."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Recall that $1,000 \\div 125 = 8$.",
+      "Split $8,000$ as $8 \\times 1,000$.",
+      "Multiply $8 \\times 8 = 64$."
+    ],
+    "explanation": "Since $1,000 \\div 125 = 8$, we have $8,000 \\div 125 = 8 \\times (1,000 \\div 125) = 8 \\times 8 = 64$.",
+    "longMethod": "$\\frac{8,000}{125} = \\frac{8 \\times 1,000}{125} = 8 \\times 8 = 64$",
+    "shortcut": "Dividing by 125 = multiplying by 8 and dropping three zeros: $8 \\times 8 = 64$."
+  },
+  {
+    "id": "pdf-num-9",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "If $23 + 28 + 37 + x + 53 = 168$ and $23 + 28 + 40 + y + 50 = 120$, find the value of $x - y$.",
+    "choices": [
+      {
+        "text": "36",
+        "whyWrong": "Check the sum of constants in each equation: both equal 141!"
+      },
+      {
+        "text": "48",
+        "whyWrong": ""
+      },
+      {
+        "text": "56",
+        "whyWrong": "Recheck $168 - 120$."
+      },
+      {
+        "text": "64",
+        "whyWrong": "You misadded the constants before subtracting."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Compare the constants in both equations: $23+28+37+53 = 141$ and $23+28+40+50 = 141$.",
+      "Subtract the second equation from the first equation directly!",
+      "$(141 + x) - (141 + y) = 168 - 120$."
+    ],
+    "explanation": "Notice both constant sums equal 141 ($37+53=90$ and $40+50=90$). Subtracting the two equations eliminates 141 immediately: $x - y = 168 - 120 = 48$.",
+    "longMethod": "Eq 1: $141 + x = 168 \\Rightarrow x = 27$\nEq 2: $141 + y = 120 \\Rightarrow y = -21$\n$x - y = 27 - (-21) = 48$",
+    "shortcut": "Constants cancel ($37+53 = 40+50 = 90$), so $x - y = 168 - 120 = 48$."
+  },
+  {
+    "id": "pdf-num-15",
+    "category": "numerical",
+    "topic": "Fractions",
+    "question": "Reduce $\\frac{231}{1001}$ to its lowest terms.",
+    "choices": [
+      {
+        "text": "$\\frac{7}{11}$",
+        "whyWrong": "You did not divide out the common factor 77 properly."
+      },
+      {
+        "text": "$\\frac{3}{31}$",
+        "whyWrong": "$1001 \\div 77 = 13$, not $31$."
+      },
+      {
+        "text": "$\\frac{3}{13}$",
+        "whyWrong": ""
+      },
+      {
+        "text": "$\\frac{7}{13}$",
+        "whyWrong": "$231 \\div 77 = 3$, not $7$."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Remember the classic CSE factorization: $1001 = 7 \\times 11 \\times 13$.",
+      "Divide $231$ by $7$: $231 = 7 \\times 33 = 7 \\times 11 \\times 3$.",
+      "Cancel $7 \\times 11 = 77$ from top and bottom."
+    ],
+    "explanation": "Factor both numbers: $231 = 3 \\times 7 \\times 11$ and $1001 = 7 \\times 11 \\times 13$. Canceling $7 \\times 11 = 77$ leaves $\\frac{3}{13}$.",
+    "longMethod": "$\\frac{231}{1001} = \\frac{231 \\div 77}{1001 \\div 77} = \\frac{3}{13}$",
+    "shortcut": "Know $1001 = 7 \\times 11 \\times 13$; cancel $77$ → $\\frac{3}{13}$."
+  },
+  {
+    "id": "pdf-num-18",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "What is $25\\%$ of $228$?",
+    "choices": [
+      {
+        "text": "52",
+        "whyWrong": "$52 \\times 4 = 208$, not $228$."
+      },
+      {
+        "text": "57",
+        "whyWrong": ""
+      },
+      {
+        "text": "54",
+        "whyWrong": "$54 \\times 4 = 216$, not $228$."
+      },
+      {
+        "text": "912",
+        "whyWrong": "You multiplied $228 \\times 4$ instead of dividing by $4$."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Convert $25\\%$ to the fraction $\\frac{1}{4}$.",
+      "Divide $228$ by $4$.",
+      "$200 \\div 4 = 50$ and $28 \\div 4 = 7$."
+    ],
+    "explanation": "$25\\% = \\frac{1}{4}$. Therefore, $\\frac{1}{4} \\times 228 = 57$.",
+    "longMethod": "$0.25 \\times 228 = 57$",
+    "shortcut": "25% = divide by 4: $228 \\div 4 = 57$."
+  },
+  {
+    "id": "pdf-num-19",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "$228$ is $25\\%$ of what number?",
+    "choices": [
+      {
+        "text": "52",
+        "whyWrong": "You divided instead of multiplying by 4."
+      },
+      {
+        "text": "57",
+        "whyWrong": "57 is 25% of 228; here 228 IS the 25% part."
+      },
+      {
+        "text": "54",
+        "whyWrong": "The whole number must be 4 times larger than 228."
+      },
+      {
+        "text": "912",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Translate: $228 = 0.25 \\times N$, or $228 = \\frac{1}{4} N$.",
+      "To find the whole $N$, multiply $228$ by $4$.",
+      "$200 \\times 4 = 800$ and $28 \\times 4 = 112$."
+    ],
+    "explanation": "If $228$ is $25\\%$ ($\\frac{1}{4}$) of a number, then the number is $228 \\times 4 = 912$.",
+    "longMethod": "$0.25N = 228 \\Rightarrow N = \\frac{228}{0.25} = 912$",
+    "shortcut": "25% is $\\frac{1}{4}$, so whole = $228 \\times 4 = 912$."
+  },
+  {
+    "id": "pdf-num-21",
+    "category": "numerical",
+    "topic": "Decimals",
+    "question": "Evaluate: $123 \\times 0.1 + 123 \\times 0.01 + 123 \\times 0.001$",
+    "choices": [
+      {
+        "text": "13.653",
+        "whyWrong": ""
+      },
+      {
+        "text": "135.53",
+        "whyWrong": "You shifted the decimal point one place too far to the right."
+      },
+      {
+        "text": "1,356.3",
+        "whyWrong": "You multiplied by 10 instead of 0.1."
+      },
+      {
+        "text": "13,563",
+        "whyWrong": "You ignored the decimal points completely."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Factor out $123$: $123 \\times (0.1 + 0.01 + 0.001) = 123 \\times 0.111$.",
+      "Or compute each term: $12.3 + 1.23 + 0.123$.",
+      "Line up the decimal points and add."
+    ],
+    "explanation": "$123 \\times 0.1 = 12.3$, $123 \\times 0.01 = 1.23$, and $123 \\times 0.001 = 0.123$. Summing gives $12.3 + 1.23 + 0.123 = 13.653$.",
+    "longMethod": "$12.300 + 1.230 + 0.123 = 13.653$",
+    "shortcut": "Align decimals: $12.3 + 1.23 + 0.123 = 13.653$."
+  },
+  {
+    "id": "pdf-num-24",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "Find the value of $x$ in the equation: $3x + 7 = 28$",
+    "choices": [
+      {
+        "text": "7",
+        "whyWrong": ""
+      },
+      {
+        "text": "-7",
+        "whyWrong": "Sign error: $28 - 7 = +21$, so $x$ is positive."
+      },
+      {
+        "text": "$\\pm 7$",
+        "whyWrong": "A linear equation ($3x + 7 = 28$) has only one solution, not two."
+      },
+      {
+        "text": "4",
+        "whyWrong": "$3(4) + 7 = 19$, not $28$."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Subtract 7 from both sides: $3x = 28 - 7 = 21$.",
+      "Divide both sides by 3.",
+      "$21 \\div 3 = 7$."
+    ],
+    "explanation": "Subtract 7 from both sides to get $3x = 21$. Divide by 3 to get $x = 7$.",
+    "longMethod": "$3x + 7 = 28 \\Rightarrow 3x = 21 \\Rightarrow x = 7$",
+    "shortcut": "$(28 - 7) \\div 3 = 7$."
+  },
+  {
+    "id": "pdf-num-27",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "If $8x + 12 = 24$, what is the value of $24x + 36$?",
+    "choices": [
+      {
+        "text": "4",
+        "whyWrong": "You did not scale the entire expression by 3."
+      },
+      {
+        "text": "6",
+        "whyWrong": "6 is not $24x + 36$; check $x = 1.5$."
+      },
+      {
+        "text": "8",
+        "whyWrong": "8 is $24 \\div 3$; you divided by 3 instead of multiplying by 3."
+      },
+      {
+        "text": "72",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "You do NOT need to solve for $x$!",
+      "Notice that $24x + 36 = 3(8x + 12)$.",
+      "Multiply $24$ by $3$."
+    ],
+    "explanation": "Factor out 3 from $24x + 36 = 3(8x + 12)$. Since $8x + 12 = 24$, the value is $3 \\times 24 = 72$.",
+    "longMethod": "$8x = 12 \\Rightarrow x = 1.5$\n$24(1.5) + 36 = 36 + 36 = 72$",
+    "shortcut": "$24x + 36 = 3(8x + 12) = 3(24) = 72$."
+  },
+  {
+    "id": "pdf-num-38",
+    "category": "numerical",
+    "topic": "Ratio",
+    "question": "A house and lot are sold for Php 14M. The house costs $1.5$ times as much as the lot. How much does the lot cost?",
+    "choices": [
+      {
+        "text": "Php 5.6M",
+        "whyWrong": ""
+      },
+      {
+        "text": "Php 8.4M",
+        "whyWrong": "Php 8.4M is the cost of the HOUSE ($1.5 \\times 5.6\\text{M}$), not the lot."
+      },
+      {
+        "text": "Php 10.5M",
+        "whyWrong": "You divided 14M by 1.33 instead of 2.5."
+      },
+      {
+        "text": "Php 21M",
+        "whyWrong": "You multiplied $14\\text{M} \\times 1.5$, which exceeds the total price."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Let lot = $x$, so house = $1.5x$.",
+      "Total: $x + 1.5x = 2.5x = 14\\text{M}$.",
+      "Divide $14 \\div 2.5$."
+    ],
+    "explanation": "Let the lot cost $x$. Then $x + 1.5x = 14\\text{M} \\Rightarrow 2.5x = 14\\text{M} \\Rightarrow x = \\frac{14}{2.5} = \\text{Php } 5.6\\text{M}$.",
+    "longMethod": "$x + 1.5x = 14$\n$2.5x = 14 \\Rightarrow x = 5.6\\text{M}$",
+    "shortcut": "Ratio lot:house = $2:3$ (5 parts). Lot $= \\frac{2}{5} \\times 14 = 5.6\\text{M}$."
+  },
+  {
+    "id": "pdf-num-42",
+    "category": "numerical",
+    "topic": "Age",
+    "question": "Paula is twice as old as Queenie. Seven years ago the sum of their ages was 16. How old is Queenie now?",
+    "choices": [
+      {
+        "text": "8",
+        "whyWrong": "You only added 7 once instead of adding 7 for BOTH Paula and Queenie ($+14$)."
+      },
+      {
+        "text": "10",
+        "whyWrong": ""
+      },
+      {
+        "text": "16",
+        "whyWrong": "16 was the sum of their ages 7 years ago, not Queenie’s current age."
+      },
+      {
+        "text": "20",
+        "whyWrong": "20 is Paula’s current age ($2 \\times 10$), not Queenie’s."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "If the sum of their ages 7 years ago was 16, each person grew 7 years older.",
+      "Sum of their ages NOW = $16 + 7 + 7 = 30$.",
+      "Since Paula = $2Q$, solve $2Q + Q = 30$."
+    ],
+    "explanation": "Seven years ago their sum was 16, so today their sum is $16 + 2(7) = 30$. With $P = 2Q$, we get $2Q + Q = 30 \\Rightarrow 3Q = 30 \\Rightarrow Q = 10$.",
+    "longMethod": "$(P - 7) + (Q - 7) = 16 \\Rightarrow P + Q = 30$\n$2Q + Q = 30 \\Rightarrow Q = 10$",
+    "shortcut": "Sum now $= 16 + 14 = 30$; divide by 3 parts → Queenie $= 10$."
+  },
+  {
+    "id": "pdf-num-49",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "A starting salary of a secretary is Php 15,000 a month. Next year it will be raised to Php 18,000. What is the rate of increase?",
+    "choices": [
+      {
+        "text": "3%",
+        "whyWrong": "3,000 is the peso increase, not 3%."
+      },
+      {
+        "text": "20%",
+        "whyWrong": ""
+      },
+      {
+        "text": "25%",
+        "whyWrong": "25% would be a Php 3,750 raise (or dividing by 12,000)."
+      },
+      {
+        "text": "30%",
+        "whyWrong": "30% of 15,000 is Php 4,500, not Php 3,000."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Rate of increase $= \\frac{\\text{Increase}}{\\text{Original}} \\times 100\\%$.",
+      "Increase $= 18,000 - 15,000 = 3,000$.",
+      "Compute $\\frac{3,000}{15,000} = \\frac{1}{5} = 20\\%$."
+    ],
+    "explanation": "The salary increase is Php 3,000. Dividing by the original Php 15,000 gives $\\frac{3,000}{15,000} = \\frac{1}{5} = 20\\%$.",
+    "longMethod": "$\\frac{18,000 - 15,000}{15,000} \\times 100\\% = \\frac{3}{15} \\times 100\\% = 20\\%$",
+    "shortcut": "$3/15 = 1/5 = 20\\%$."
+  },
+  {
+    "id": "pdf-num-61",
+    "category": "numerical",
+    "topic": "Simple Interest",
+    "question": "Mr. Cruz borrows Php 750,000 from Asian Bank and is charged Php 90,000 interest for one year. What rate of interest did the bank charge?",
+    "choices": [
+      {
+        "text": "8%",
+        "whyWrong": "8% of 750,000 is Php 60,000, not Php 90,000."
+      },
+      {
+        "text": "9%",
+        "whyWrong": "9% of 750,000 is Php 67,500."
+      },
+      {
+        "text": "10%",
+        "whyWrong": "10% of 750,000 is Php 75,000."
+      },
+      {
+        "text": "12%",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Use $r = \\frac{I}{P} = \\frac{90,000}{750,000}$.",
+      "Cancel four zeros: $\\frac{9}{75}$.",
+      "Simplify $\\frac{9}{75} = \\frac{3}{25} = \\frac{12}{100} = 12\\%$."
+    ],
+    "explanation": "Rate $= \\frac{90,000}{750,000} = \\frac{9}{75} = \\frac{3}{25} = 0.12 = 12\\%$.",
+    "longMethod": "$r = \\frac{90,000}{750,000} \\times 100\\% = 12\\%$",
+    "shortcut": "10% is 75k; extra 15k is 2% → $10\\% + 2\\% = 12\\%$."
+  },
+  {
+    "id": "pdf-num-6",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "If $1 + 2 + 3 + \\dots + 10 = 55$, then $101 + 102 + 103 + \\dots + 110 = ?$",
+    "choices": [
+      {
+        "text": "1,055",
+        "whyWrong": ""
+      },
+      {
+        "text": "1,065",
+        "whyWrong": "You added 10 too much; each of the 10 terms is $+100$, not $+101$."
+      },
+      {
+        "text": "1,075",
+        "whyWrong": "You added 20 extra to $1,055$."
+      },
+      {
+        "text": "5,500",
+        "whyWrong": "You multiplied $55 \\times 100$ instead of adding $10 \\times 100$."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Each of the 10 terms is 100 larger than $1, 2, \\dots, 10$.",
+      "Total extra $= 10 \\times 100 = 1,000$.",
+      "Add $1,000 + 55$."
+    ],
+    "explanation": "There are 10 terms, each increased by 100, so the sum is $55 + (10 \\times 100) = 1,055$.",
+    "longMethod": "$(100+1) + (100+2) + \\dots + (100+10) = 10(100) + 55 = 1,055$",
+    "shortcut": "10 terms × $+100 = 1,000$; $1,000 + 55 = 1,055$."
+  },
+  {
+    "id": "pdf-num-20",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "$168$ is what percent of $672$?",
+    "choices": [
+      {
+        "text": "25%",
+        "whyWrong": ""
+      },
+      {
+        "text": "50%",
+        "whyWrong": "50% of 672 is 336, not 168."
+      },
+      {
+        "text": "400%",
+        "whyWrong": "You computed $672 \\div 168 = 4$ (400%) instead of $168 \\div 672$."
+      },
+      {
+        "text": "80%",
+        "whyWrong": "80% of 672 is 537.6, much larger than 168."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Set up the fraction: $\\frac{168}{672}$.",
+      "Notice $168 \\times 4 = 672$.",
+      "$\\frac{1}{4} = 25\\%$."
+    ],
+    "explanation": "Divide part by whole: $\\frac{168}{672} = \\frac{1}{4} = 0.25 = 25\\%$.",
+    "longMethod": "$\\frac{168}{672} \\times 100\\% = 0.25 \\times 100\\% = 25\\%$",
+    "shortcut": "$168 \\times 4 = 672 \\Rightarrow \\frac{1}{4} = 25\\%$."
+  },
+  {
+    "id": "pdf-num-28",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "If a positive integer $m$ is divisible by both $3$ and $8$, then $m$ must also be divisible by:",
+    "choices": [
+      {
+        "text": "10",
+        "whyWrong": "24 is divisible by 3 and 8, but NOT by 10."
+      },
+      {
+        "text": "18",
+        "whyWrong": "24 is divisible by 3 and 8, but NOT by 18."
+      },
+      {
+        "text": "24",
+        "whyWrong": ""
+      },
+      {
+        "text": "60",
+        "whyWrong": "24 is divisible by 3 and 8, but NOT by 60."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Check if 3 and 8 share any common factor other than 1 (they are coprime).",
+      "When a number is divisible by two coprime integers, it is divisible by their product (LCM).",
+      "$3 \\times 8 = 24$."
+    ],
+    "explanation": "Since $\\gcd(3, 8) = 1$, any integer divisible by both 3 and 8 must be divisible by $\\text{LCM}(3, 8) = 3 \\times 8 = 24$.",
+    "longMethod": "$\\text{LCM}(3, 8) = 3 \\times 8 = 24$",
+    "shortcut": "Coprime factors → multiply them: $3 \\times 8 = 24$."
+  },
+  {
+    "id": "pdf-num-47",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "A water container has $100\\text{ mL}$ of water in it and is $20\\%$ full. How many mL of water can this container hold when full?",
+    "choices": [
+      {
+        "text": "200 mL",
+        "whyWrong": "20% of 200 mL is only 40 mL, not 100 mL."
+      },
+      {
+        "text": "400 mL",
+        "whyWrong": "20% of 400 mL is 80 mL, not 100 mL."
+      },
+      {
+        "text": "500 mL",
+        "whyWrong": ""
+      },
+      {
+        "text": "800 mL",
+        "whyWrong": "20% of 800 mL is 160 mL, not 100 mL."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "$20\\%$ is $\\frac{1}{5}$ of the full capacity.",
+      "If $\\frac{1}{5}$ of the container is $100\\text{ mL}$, multiply by 5.",
+      "$100 \\times 5 = 500\\text{ mL}$."
+    ],
+    "explanation": "Let $C$ be full capacity: $0.20C = 100 \\Rightarrow C = \\frac{100}{0.20} = 500\\text{ mL}$.",
+    "longMethod": "$\\frac{1}{5}C = 100 \\Rightarrow C = 100 \\times 5 = 500\\text{ mL}$",
+    "shortcut": "20% = $\\frac{1}{5}$ → multiply by 5: $100 \\times 5 = 500\\text{ mL}$."
+  },
+  {
+    "id": "pdf-num-60",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "If $560$ out of $700$ examinees passed a Career Service exam, what percent of the examinees passed?",
+    "choices": [
+      {
+        "text": "65%",
+        "whyWrong": "65% of 700 is 455, not 560."
+      },
+      {
+        "text": "72%",
+        "whyWrong": "72% of 700 is 504, not 560."
+      },
+      {
+        "text": "80%",
+        "whyWrong": ""
+      },
+      {
+        "text": "140%",
+        "whyWrong": "A passing percentage cannot exceed 100%."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Divide $560 \\div 700$.",
+      "Cancel a zero: $\\frac{56}{70}$.",
+      "Divide top and bottom by 7: $\\frac{8}{10} = 80\\%$."
+    ],
+    "explanation": "$\\frac{560}{700} = \\frac{56}{70} = \\frac{8}{10} = 80\\%$.",
+    "longMethod": "$\\frac{560}{700} \\times 100\\% = 80\\%$",
+    "shortcut": "$56 \\div 7 = 8 \\Rightarrow 80\\%$."
+  },
+  {
+    "id": "pdf-num-72",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "How many meters of fencing are needed to enclose an $84\\text{-meter}$ by $48\\text{-meter}$ rectangular garden?",
+    "choices": [
+      {
+        "text": "132 m",
+        "whyWrong": "132 m is only $84 + 48$ (half the perimeter — only two sides)."
+      },
+      {
+        "text": "244 m",
+        "whyWrong": "Recheck $2 \\times 132$."
+      },
+      {
+        "text": "264 m",
+        "whyWrong": ""
+      },
+      {
+        "text": "4,032 m²",
+        "whyWrong": "4,032 m² is the AREA ($84 \\times 48$), not the perimeter needed for fencing."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Fencing around a garden requires the PERIMETER: $P = 2(L + W)$.",
+      "Add length + width: $84 + 48 = 132$.",
+      "Multiply by 2: $2 \\times 132 = 264\\text{ m}$."
+    ],
+    "explanation": "Perimeter of a rectangle is $P = 2(L + W) = 2(84 + 48) = 2(132) = 264\\text{ m}$.",
+    "longMethod": "$P = 84 + 48 + 84 + 48 = 264\\text{ m}$",
+    "shortcut": "$2(84 + 48) = 2(132) = 264\\text{ m}$."
+  }
+]

@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "ver-vocab-1",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the word closest in meaning to METICULOUS: 'The auditor was meticulous in reviewing every receipt.'",
+    "choices": [
+      {
+        "text": "Thorough and careful",
+        "whyWrong": ""
+      },
+      {
+        "text": "Hasty and rushed",
+        "whyWrong": "Hasty is the opposite of meticulous."
+      },
+      {
+        "text": "Indifferent",
+        "whyWrong": "Indifferent means uncaring, which contradicts reviewing every receipt."
+      },
+      {
+        "text": "Generous",
+        "whyWrong": "Generous relates to giving, not attention to detail."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Look at the context clue: 'reviewing every receipt'.",
+      "An auditor checking every single receipt pays extreme attention to detail.",
+      "Pick the option that means careful and detail-oriented."
+    ],
+    "explanation": "Meticulous means showing great attention to detail; very careful and precise.",
+    "shortcut": "Context clue 'every receipt' → careful/thorough."
+  },
+  {
+    "id": "ver-vocab-2",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "fil",
+    "question": "Piliin ang kasingkahulugan ng MASIGASIG: 'Masigasig ang mga kawani sa paglilingkod sa mamamayan.'",
+    "choices": [
+      {
+        "text": "Masipag at masigla",
+        "whyWrong": ""
+      },
+      {
+        "text": "Tamad",
+        "whyWrong": "Ang 'tamad' ay kasalungat ng masigasig."
+      },
+      {
+        "text": "Malungkot",
+        "whyWrong": "Ang 'malungkot' ay tumutukoy sa damdamin, hindi sa sigasig sa trabaho."
+      },
+      {
+        "text": "Mahiyain",
+        "whyWrong": "Ang 'mahiyain' ay hindi kasingkahulugan ng masigasig."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Ang salitang-ugat ng masigasig ay 'sigasig' (zeal o dedication).",
+      "Inilalarawan nito ang mga kawaning tapat at aktibo sa paglilingkod.",
+      "Piliin ang positibong katangian ng paggawa."
+    ],
+    "explanation": "Ang 'masigasig' ay nangangahulugang masipag, masigla, at may dedikasyon sa gawain.",
+    "shortcut": "Sigasig = zeal/diligence → masipag at masigla."
+  },
+  {
+    "id": "ver-vocab-3",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "fil",
+    "question": "Piliin ang kasalungat ng MARALITA: 'Layunin ng programa na matulungan ang mga pamilyang maralita.'",
+    "choices": [
+      {
+        "text": "Mayaman",
+        "whyWrong": ""
+      },
+      {
+        "text": "Mahirap",
+        "whyWrong": "Ang 'mahirap' ay kasingkahulugan ng maralita, hindi kasalungat."
+      },
+      {
+        "text": "Dukha",
+        "whyWrong": "Ang 'dukha' ay kasingkahulugan din ng maralita."
+      },
+      {
+        "text": "Payak",
+        "whyWrong": "Ang 'payak' ay nangangahulugang simple."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Hanapin ang KASALUNGAT (antonym), hindi kasingkahulugan.",
+      "Ang 'maralita' ay nangangahulugang mahirap o dukha.",
+      "Ang kasalungat ng mahirap ay mayaman."
+    ],
+    "explanation": "Ang 'maralita' ay nangangahulugang mahirap; kaya ang kasalungat nito ay 'mayaman'.",
+    "shortcut": "Kasalungat ng maralita (mahirap) = mayaman."
+  },
+  {
+    "id": "ver-gram-1",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "en",
+    "question": "Choose the grammatically correct sentence.",
+    "choices": [
+      {
+        "text": "Neither the director nor the clerks were informed about the memo.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Neither the director nor the clerks was informed about the memo.",
+        "whyWrong": "With 'neither...nor', the verb agrees with the nearer subject ('clerks' — plural)."
+      },
+      {
+        "text": "Neither the director or the clerks were informed about the memo.",
+        "whyWrong": "'Neither' must be paired with 'nor', not 'or'."
+      },
+      {
+        "text": "Neither the director nor the clerks is informed about the memo.",
+        "whyWrong": "'Clerks' is plural, so 'is' does not agree in number."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "'Neither' always pairs with 'nor'.",
+      "In 'neither A nor B', the verb agrees with the subject closest to the verb.",
+      "The nearer subject is 'clerks' (plural), so use a plural verb."
+    ],
+    "explanation": "Under the proximity rule for 'neither...nor', the verb agrees with the nearer subject 'clerks' (plural), requiring 'were'.",
+    "shortcut": "Neither...nor → match verb to the subject right before it ('clerks' → 'were')."
+  },
+  {
+    "id": "ver-gram-2",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "fil",
+    "question": "Piliin ang wastong gamit ng 'nang' o 'ng': 'Naglakad siya ___ mabilis patungo sa opisina.'",
+    "choices": [
+      {
+        "text": "nang",
+        "whyWrong": ""
+      },
+      {
+        "text": "ng",
+        "whyWrong": "Ginagamit ang 'ng' bago ang pangngalan (noun), hindi bago ang pang-abay na naglalarawan ng kilos."
+      },
+      {
+        "text": "na",
+        "whyWrong": "Hindi akma ang 'na' sa pagitan ng 'siya' at 'mabilis' dito."
+      },
+      {
+        "text": "sa",
+        "whyWrong": "Ang 'sa' ay pang-ukol ng lugar o direksyon."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Tanungin: Paano siya naglakad? Sagot: mabilis.",
+      "Kapag sumasagot sa tanong na 'paano' (adverb of manner), gamitin ang 'nang'.",
+      "Ang 'ng' ay sumasagot sa 'ano' o 'kanino'."
+    ],
+    "explanation": "Ginagamit ang 'nang' kapag naglalarawan kung paano ginawa ang kilos ('Naglakad nang mabilis').",
+    "shortcut": "Paano ginawa ang kilos? → NANG."
+  },
+  {
+    "id": "ver-gram-3",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "fil",
+    "question": "Piliin ang wastong pangungusap gamit ang 'din' o 'rin':",
+    "choices": [
+      {
+        "text": "Sasama rin si Liza sa seminar bukas.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Sasama din si Liza sa seminar bukas.",
+        "whyWrong": "Nagtatapos sa patinig ('a') ang 'sasama', kaya 'rin' ang mas wasto."
+      },
+      {
+        "text": "Aalis rin sila nang maaga.",
+        "whyWrong": "Nagtatapos sa katinig ('s') ang 'aalis', kaya 'din' ang dapat gamitin."
+      },
+      {
+        "text": "Pupunta daw sila sa munisipyo.",
+        "whyWrong": "Nagtatapos sa patinig ('a') ang 'pupunta', kaya 'raw' ang mas wasto."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Tuntunin ng D/R: Gumamit ng 'rin/raw' pagkatapos ng patinig (a, e, i, o, u) at malapatinig (w, y).",
+      "Gumamit ng 'din/daw' pagkatapos ng katinig (consonant).",
+      "Ang 'Sasama' ay nagtatapos sa 'a' (patinig)."
+    ],
+    "explanation": "Dahil nagtatapos sa patinig na 'a' ang salitang 'sasama', ang wastong kataga ay 'rin': 'Sasama rin si Liza...'",
+    "shortcut": "Patinig/w/y → RIN/RAW; Katinig → DIN/DAW."
+  },
+  {
+    "id": "ver-sc-1",
+    "category": "verbal",
+    "topic": "Sentence Completion",
+    "lang": "en",
+    "question": "Although the new policy initially met with resistance, it was eventually ___ by most departments once its benefits became clear.",
+    "choices": [
+      {
+        "text": "embraced",
+        "whyWrong": ""
+      },
+      {
+        "text": "rejected",
+        "whyWrong": "'Although' signals a contrast with 'resistance', so 'rejected' repeats the same direction."
+      },
+      {
+        "text": "ignored",
+        "whyWrong": "'Ignored' does not contrast strongly with resistance once benefits are clear."
+      },
+      {
+        "text": "delayed",
+        "whyWrong": "Departments do not 'delay' a policy because its benefits became clear."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Notice the contrast word 'Although'.",
+      "First half: 'met with resistance' (negative). Second half must be positive.",
+      "Choose the verb that means accepted willingly."
+    ],
+    "explanation": "'Although' sets up a contrast between initial resistance and eventual acceptance ('embraced').",
+    "shortcut": "'Although' + resistance (−) → need acceptance (+): embraced."
+  },
+  {
+    "id": "ver-po-1",
+    "category": "verbal",
+    "topic": "Paragraph Organization",
+    "lang": "en",
+    "question": "Arrange the sentences to form a coherent paragraph:\n1. As a result, applicants now finish renewal in under 30 minutes.\n2. Previously, citizens waited in long lines for hours.\n3. The agency recently launched an online appointment portal.\n4. This digital shift removed redundant paper forms.",
+    "choices": [
+      {
+        "text": "2 - 3 - 4 - 1",
+        "whyWrong": ""
+      },
+      {
+        "text": "1 - 2 - 3 - 4",
+        "whyWrong": "Sentence 1 starts with 'As a result', which cannot open a paragraph."
+      },
+      {
+        "text": "3 - 1 - 2 - 4",
+        "whyWrong": "Sentence 2 ('Previously') belongs before the solution, not after the result."
+      },
+      {
+        "text": "4 - 3 - 2 - 1",
+        "whyWrong": "Sentence 4 says 'This digital shift', which must refer back to sentence 3."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Look for time markers: 'Previously' sets the background problem.",
+      "'This digital shift' (4) must immediately follow 'online appointment portal' (3).",
+      "'As a result' (1) belongs at the end as the conclusion."
+    ],
+    "explanation": "Background (2) → Action taken (3) → What the action did (4) → Final outcome (1).",
+    "shortcut": "Anchor 'As a result' at the end and link 'portal' (3) → 'This digital shift' (4)."
+  },
+  {
+    "id": "ver-rc-1",
+    "category": "verbal",
+    "topic": "Reading Comprehension",
+    "lang": "en",
+    "question": "Passage: 'Public trust is built not by grand promises, but by consistent, transparent delivery of everyday services—issuing permits on time, answering inquiries courteously, and publishing clear budgets.'\nWhat is the main idea of the passage?",
+    "choices": [
+      {
+        "text": "Reliable and transparent daily public service builds citizens' trust.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Government agencies should stop issuing permits.",
+        "whyWrong": "The passage says permits should be issued on time, not stopped."
+      },
+      {
+        "text": "Grand promises are the fastest way to gain support.",
+        "whyWrong": "The passage explicitly says trust is NOT built by grand promises."
+      },
+      {
+        "text": "Publishing budgets is the only duty of civil servants.",
+        "whyWrong": "Publishing budgets is just one of three examples mentioned."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Read the contrast: 'not by grand promises, but by...'",
+      "The examples (permits, inquiries, budgets) all illustrate everyday service.",
+      "Pick the option that summarizes the whole sentence without exaggerating."
+    ],
+    "explanation": "The passage emphasizes that consistent, transparent everyday service—not big promises—earns public trust.",
+    "shortcut": "Main idea = what comes after 'not by X, but by Y'."
+  },
+  {
+    "id": "pdf-ver-syn-1",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the word closest in meaning to APATHETIC: \"We should never be apathetic towards other people for we have a social responsibility to fulfill.\"",
+    "choices": [
+      {
+        "text": "indifferent",
+        "whyWrong": ""
+      },
+      {
+        "text": "concerned",
+        "whyWrong": "Concerned is the opposite (antonym) of apathetic."
+      },
+      {
+        "text": "generous",
+        "whyWrong": "Generous means willing to give; apathetic means lacking interest or concern."
+      },
+      {
+        "text": "worried",
+        "whyWrong": "Worried implies strong emotional concern, whereas apathetic means unfeeling."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Break down the root: \"a-\" (without) + \"pathos\" (feeling).",
+      "The sentence contrasts it with having a \"social responsibility\".",
+      "Pick the word that means uncaring or unconcerned."
+    ],
+    "explanation": "Apathetic means showing or feeling no interest, enthusiasm, or concern — synonymous with \"indifferent\". Example: \"Voters cannot afford to be apathetic during local elections.\"",
+    "shortcut": "a- (no) + pathos (feeling) = indifferent."
+  },
+  {
+    "id": "pdf-ver-syn-4",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the word closest in meaning to EPHEMERAL: \"Flowers are ephemeral; they bloom yet wither in a week or so later.\"",
+    "choices": [
+      {
+        "text": "shrivel",
+        "whyWrong": "Shrivel is a verb meaning to dry up; ephemeral is an adjective describing duration."
+      },
+      {
+        "text": "long lasting",
+        "whyWrong": "Long lasting is the antonym of ephemeral."
+      },
+      {
+        "text": "beautiful",
+        "whyWrong": "The context clue (\"wither in a week\") describes time, not appearance."
+      },
+      {
+        "text": "short lived",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Read the context clue after the semicolon: \"they bloom yet wither in a week\".",
+      "Something that lasts only a week is temporary.",
+      "Choose the adjective meaning lasting a very short time."
+    ],
+    "explanation": "Ephemeral means lasting for a very short time (\"short lived\"). Example: \"Fame on social media is often ephemeral.\"",
+    "shortcut": "Clue \"wither in a week\" → short lived."
+  },
+  {
+    "id": "pdf-ver-fil-kas-1",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "fil",
+    "question": "Piliin ang salitang kasingkahulugan ng NAUULINIGAN: \"Nauulinigan ang pag-uusap ng grupo dahil sa lakas ng tinig nila.\"",
+    "choices": [
+      {
+        "text": "nahihimigan",
+        "whyWrong": "Ang \"nahihimigan\" ay tumutukoy sa tono o pahiwatig, hindi sa mismong pagdinig."
+      },
+      {
+        "text": "napakikinggan",
+        "whyWrong": ""
+      },
+      {
+        "text": "nakikita",
+        "whyWrong": "Ang \"nakikita\" ay gamit ang mata, samantalang ang \"tinig\" ay naririnig."
+      },
+      {
+        "text": "nararamdaman",
+        "whyWrong": "Ang \"nararamdaman\" ay pandama o emosyon, hindi pandinig."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Tingnan ang pahiwatig sa pangungusap: \"dahil sa lakas ng tinig nila\".",
+      "Ang salitang-ugat ay \"ulinig\" (pandinig).",
+      "Piliin ang salitang may kaugnayan sa pakikinig."
+    ],
+    "explanation": "Ang \"nauulinigan\" ay nangangahulugang naririnig o napakikinggan. Halimbawa: \"Nauulinigan ko mula sa labas ang tugtog ng gitara.\"",
+    "shortcut": "Ulinig = pandinig → napakikinggan."
+  },
+  {
+    "id": "pdf-ver-fil-kaw-1",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "fil",
+    "question": "Piliin ang kahulugan ng kawikaang BAHAG ANG BUNTOT: \"Hindi totoo ang kanyang katapangan sapagkat bahag ang buntot niya sa harap ng paghihirap.\"",
+    "choices": [
+      {
+        "text": "malakas ang loob",
+        "whyWrong": "Kasalungat ito; ang \"bahag ang buntot\" ay kawalan ng tapang."
+      },
+      {
+        "text": "matapang",
+        "whyWrong": "Sinasabi ng pangungusap na \"hindi totoo ang kanyang katapangan\"."
+      },
+      {
+        "text": "duwag",
+        "whyWrong": ""
+      },
+      {
+        "text": "matiyaga",
+        "whyWrong": "Ang \"matiyaga\" ay mapagtiis sa hirap, hindi takot."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Pansinin ang pahiwatig: \"Hindi totoo ang kanyang katapangan\".",
+      "Tulad ng asong takot na nagtatago ng buntot sa pagitan ng mga paa.",
+      "Ang ibig sabihin nito ay takot o duwag."
+    ],
+    "explanation": "Ang kawikaang \"bahag ang buntot\" ay nangangahulugang duwag o walang lakas ng loob. Halimbawa: \"Hindi dapat bahag ang buntot sa pagharap sa pagsubok.\"",
+    "shortcut": "Bahag ang buntot = duwag."
+  },
+  {
+    "id": "pdf-ver-gram-pdf1",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "en",
+    "question": "Identify the error in the sentence: \"No one [a] were happy [b] about [c] the Mindanao crisis [d]. No error [e].\"",
+    "choices": [
+      {
+        "text": "No one",
+        "whyWrong": "\"No one\" is a valid singular indefinite pronoun subject."
+      },
+      {
+        "text": "were happy",
+        "whyWrong": ""
+      },
+      {
+        "text": "about",
+        "whyWrong": "\"About\" is the correct preposition after \"happy\"."
+      },
+      {
+        "text": "the Mindanao crisis",
+        "whyWrong": "This noun phrase is grammatically correct."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Check subject-verb agreement with the subject \"No one\".",
+      "Indefinite pronouns ending in -one (no one, everyone, someone) are ALWAYS singular.",
+      "Replace \"were\" with the singular past verb \"was\"."
+    ],
+    "explanation": "Indefinite pronouns like \"no one\", \"everyone\", and \"someone\" are always singular and take a singular verb. Correct sentence: \"No one was happy about the Mindanao crisis.\"",
+    "shortcut": "No one / Everyone / Someone = ALWAYS singular → \"was\"."
+  },
+  {
+    "id": "pdf-ver-fil-wg-1",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "fil",
+    "question": "Piliin ang wastong salita: \"________ bang suliranin na hindi kayang lutasin?\"",
+    "choices": [
+      {
+        "text": "May",
+        "whyWrong": "Hindi ginagamit ang \"May\" bago ang katagang \"ba\" (pang-abay/kataga)."
+      },
+      {
+        "text": "Mayroon",
+        "whyWrong": ""
+      },
+      {
+        "text": "Sino",
+        "whyWrong": "Ang \"Sino\" ay pantao, hindi para sa \"suliranin\" (bagay/ideya)."
+      },
+      {
+        "text": "Anong",
+        "whyWrong": "Hindi akma ang \"Anong bang...\" sa balarilang Filipino."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Tuntunin ng May vs. Mayroon: gamitin ang \"Mayroon\" kapag sinusundan ng kataga (ba, na, pa, rin, din).",
+      "Ang kasunod na salita ng patlang ay \"bang\" (ba + ng).",
+      "Kaya \"Mayroon\" ang wasto."
+    ],
+    "explanation": "Ginagamit ang \"Mayroon\" kapag sinusundan ng kataga tulad ng \"ba\", \"po\", \"rin\", o panghalip. Halimbawa: \"Mayroon bang pagpupulong ngayon?\"",
+    "shortcut": "May kataga (ba/po/rin) pagkatapos? → MAYROON."
+  },
+  {
+    "id": "pdf-ver-syn-2",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the word closest in meaning to COGNIZANT: \"A good leader should be cognizant of the numerous issues that affect his constituents.\"",
+    "choices": [
+      {
+        "text": "aware",
+        "whyWrong": ""
+      },
+      {
+        "text": "uninformed",
+        "whyWrong": "Uninformed is the antonym of cognizant."
+      },
+      {
+        "text": "confused",
+        "whyWrong": "Confused means lacking clarity; cognizant means having knowledge or awareness."
+      },
+      {
+        "text": "idealistic",
+        "whyWrong": "Idealistic means pursuing high ideals, not being aware of facts."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Root \"cogn-\" means to know (as in recognize, cognition).",
+      "A good leader must know/understand the issues of constituents.",
+      "Choose \"aware\"."
+    ],
+    "explanation": "Cognizant means having knowledge or being aware of something. Example: \"Civil servants must be cognizant of ethical standards.\"",
+    "shortcut": "cogn- (know) → aware."
+  },
+  {
+    "id": "pdf-ver-syn-6",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the word closest in meaning to GARGANTUAN: \"The Ortigas Center is filled with gargantuan buildings, some having up to 50 floors.\"",
+    "choices": [
+      {
+        "text": "crowded",
+        "whyWrong": "Crowded describes density of people, not the 50-floor size of buildings."
+      },
+      {
+        "text": "old and weak",
+        "whyWrong": "Nothing in the sentence suggests age or weakness."
+      },
+      {
+        "text": "first class",
+        "whyWrong": "The clue \"up to 50 floors\" points to enormous size, not quality."
+      },
+      {
+        "text": "gigantic",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Use the context clue: \"some having up to 50 floors\".",
+      "50-floor buildings are enormous in size.",
+      "Pick \"gigantic\"."
+    ],
+    "explanation": "Gargantuan means enormous or gigantic in size. Example: \"The infrastructure project required a gargantuan budget.\"",
+    "shortcut": "Clue \"50 floors\" → gigantic."
+  },
+  {
+    "id": "pdf-ver-ant-3",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the ANTONYM (opposite) of BRUSQUE: \"He often got into trouble because he was brusque.\"",
+    "choices": [
+      {
+        "text": "blunt",
+        "whyWrong": "Blunt is a synonym of brusque, not an antonym."
+      },
+      {
+        "text": "rude",
+        "whyWrong": "Rude is close in meaning to brusque, not the opposite."
+      },
+      {
+        "text": "refined",
+        "whyWrong": ""
+      },
+      {
+        "text": "curt",
+        "whyWrong": "Curt is a direct synonym of brusque."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Read carefully: the question asks for the ANTONYM (opposite).",
+      "Brusque means abrupt, blunt, or curt in speech or manner.",
+      "The opposite is polite and polished (\"refined\")."
+    ],
+    "explanation": "Brusque means abrupt or offhand in speech or manner; its antonym is \"refined\" (polished and polite). Example: \"Unlike his brusque colleague, she spoke in a refined tone.\"",
+    "shortcut": "Brusque (abrupt/blunt) ↔ Refined."
+  },
+  {
+    "id": "pdf-ver-ant-8",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the ANTONYM (opposite) of FACILE: \"The quiz proved to be facile so the students got high scores.\"",
+    "choices": [
+      {
+        "text": "difficult",
+        "whyWrong": ""
+      },
+      {
+        "text": "easy",
+        "whyWrong": "Easy is the SYNONYM of facile, not its opposite."
+      },
+      {
+        "text": "average",
+        "whyWrong": "Average is neutral, not the opposite of easy."
+      },
+      {
+        "text": "answerable",
+        "whyWrong": "Answerable agrees with facile rather than opposing it."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Context clue: \"so the students got high scores\" → facile means easy.",
+      "The question asks for the ANTONYM (opposite).",
+      "The opposite of easy is difficult."
+    ],
+    "explanation": "Facile means easily achieved or effortless; therefore, its antonym is \"difficult\". Example: \"The mock exam was difficult, not facile.\"",
+    "shortcut": "Facile (easy) ↔ Difficult."
+  },
+  {
+    "id": "pdf-ver-cu-4",
+    "category": "verbal",
+    "topic": "Sentence Completion",
+    "lang": "en",
+    "question": "Choose the word that correctly completes the sentence: \"Drunk driving was the reason for __________ accident.\"",
+    "choices": [
+      {
+        "text": "their",
+        "whyWrong": ""
+      },
+      {
+        "text": "they’re",
+        "whyWrong": "\"They’re\" is a contraction for \"they are\", which does not fit before a noun."
+      },
+      {
+        "text": "there",
+        "whyWrong": "\"There\" indicates place or existence, not possession."
+      },
+      {
+        "text": "there are",
+        "whyWrong": "\"There are\" is a verb phrase that cannot modify \"accident\"."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "The blank comes right before the noun \"accident\" and shows ownership.",
+      "Which homophone is the possessive determiner?",
+      "Use \"their\"."
+    ],
+    "explanation": "\"Their\" is the possessive form used before a noun (\"their accident\"). Example: \"They submitted their reports on time.\"",
+    "shortcut": "Possessive before noun = THEIR."
+  },
+  {
+    "id": "pdf-ver-cu-6",
+    "category": "verbal",
+    "topic": "Sentence Completion",
+    "lang": "en",
+    "question": "Choose the word that correctly completes the sentence: \"__________ the three girls, the eldest is the most diligent.\"",
+    "choices": [
+      {
+        "text": "Between",
+        "whyWrong": "\"Between\" is used for two items/people; here there are three girls."
+      },
+      {
+        "text": "Among",
+        "whyWrong": ""
+      },
+      {
+        "text": "In",
+        "whyWrong": "\"In\" is not the standard preposition for comparing members of a group."
+      },
+      {
+        "text": "By",
+        "whyWrong": "\"By\" indicates agency or proximity, not group comparison."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Count how many girls are being compared: three.",
+      "Rule: \"Between\" for two; \"Among\" for three or more.",
+      "Choose \"Among\"."
+    ],
+    "explanation": "Use \"between\" for two people/things and \"among\" for three or more. Example: \"Among the five applicants, she ranked first.\"",
+    "shortcut": "2 = Between | 3+ = Among."
+  },
+  {
+    "id": "pdf-ver-cu-17",
+    "category": "verbal",
+    "topic": "Sentence Completion",
+    "lang": "en",
+    "question": "Choose the word that correctly completes the sentence: \"When we __________ the flag, we should all stand up.\"",
+    "choices": [
+      {
+        "text": "rice",
+        "whyWrong": "\"Rice\" is a grain/food, not a verb."
+      },
+      {
+        "text": "rise",
+        "whyWrong": "\"Rise\" is intransitive (it does not take a direct object like \"the flag\")."
+      },
+      {
+        "text": "risen",
+        "whyWrong": "\"Risen\" is a past participle requiring a helper verb (have/has) and is intransitive."
+      },
+      {
+        "text": "raise",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Notice the direct object \"the flag\" right after the blank.",
+      "Transitive verb (lifts an object) = raise. Intransitive (goes up by itself) = rise.",
+      "Use \"raise\"."
+    ],
+    "explanation": "\"Raise\" is a transitive verb that requires a direct object (\"raise the flag\"), whereas \"rise\" is intransitive (\"the sun rises\"). Example: \"Please raise your hand.\"",
+    "shortcut": "Has an object (\"the flag\")? → RAISE."
+  },
+  {
+    "id": "pdf-ver-gram-pdf10",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "en",
+    "question": "Identify the error: \"The news [a] are [b] written immediately to meet [c] the previous deadline [d].\"",
+    "choices": [
+      {
+        "text": "The news",
+        "whyWrong": "\"The news\" is a valid singular uncountable noun."
+      },
+      {
+        "text": "are",
+        "whyWrong": ""
+      },
+      {
+        "text": "to meet",
+        "whyWrong": "The infinitive \"to meet\" is used correctly."
+      },
+      {
+        "text": "the previous deadline",
+        "whyWrong": "This noun phrase is grammatically sound."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Check whether \"news\" is singular or plural.",
+      "Words like news, mathematics, physics, and economics end in -s but are SINGULAR.",
+      "Replace \"are\" with \"is\"."
+    ],
+    "explanation": "\"News\" is an uncountable singular noun and always takes a singular verb. Correct sentence: \"The news is written immediately to meet the deadline.\"",
+    "shortcut": "News / Physics / Economics = SINGULAR → \"is\"."
+  },
+  {
+    "id": "pdf-ver-po-pdf1",
+    "category": "verbal",
+    "topic": "Paragraph Organization",
+    "lang": "en",
+    "question": "Arrange the sentences on how a bill becomes a law:\nA. The first procedure is that the bill passes through three readings on separate days.\nB. Otherwise, the bill will go back to the House from where it originated.\nC. If the President approves the bill, then it shall be deemed a law.\nD. A bill, before becoming a law, undergoes several procedures.\nE. On the third reading, the votes are recorded and if approved, it goes to the President.\nWhat should be the FIRST sentence?",
+    "choices": [
+      {
+        "text": "A",
+        "whyWrong": "\"The first procedure\" is a supporting step that must follow the topic sentence."
+      },
+      {
+        "text": "B",
+        "whyWrong": "\"Otherwise\" is a transition that cannot open a paragraph."
+      },
+      {
+        "text": "C",
+        "whyWrong": "Presidential approval happens near the end of the process."
+      },
+      {
+        "text": "D",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Look for the broadest topic sentence introducing \"several procedures\".",
+      "Sentence D introduces the whole topic before A (\"The first procedure...\").",
+      "Pick D."
+    ],
+    "explanation": "Sentence D is the topic sentence (\"A bill, before becoming a law, undergoes several procedures\"), followed logically by A → E → C → B.",
+    "shortcut": "Broadest opener (\"undergoes several procedures\") = D."
+  },
+  {
+    "id": "pdf-ver-rc-pdf1",
+    "category": "verbal",
+    "topic": "Reading Comprehension",
+    "lang": "en",
+    "question": "Passage: \"Virtue, then, is the mean between two vices – the vice arising from excess and the one proceeding from defect. Virtue finds and chooses that which is the mean in both emotion and action.\" — Aristotle\nWhat is the golden mean identified by Aristotle?",
+    "choices": [
+      {
+        "text": "Virtue",
+        "whyWrong": ""
+      },
+      {
+        "text": "Vice",
+        "whyWrong": "Vice is either the excess or the defect — the extremes, not the mean."
+      },
+      {
+        "text": "Emotion",
+        "whyWrong": "Emotion is one domain where the mean is applied, not the mean itself."
+      },
+      {
+        "text": "Action",
+        "whyWrong": "Action is a domain where virtue chooses the mean, not the mean itself."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Read the very first clause of the passage.",
+      "\"Virtue, then, is the mean between two vices...\"",
+      "Pick Virtue."
+    ],
+    "explanation": "The passage directly defines Virtue as \"the mean between two vices\" (excess and defect).",
+    "shortcut": "Direct definition in sentence 1: Virtue = the mean."
+  },
+  {
+    "id": "pdf-ver-fil-kas-3",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "fil",
+    "question": "Piliin ang kasingkahulugan ng NAGUGULUMIHANAN: \"Nagugulumihanan si Rochelle kung anong kurso ang kanyang kukunin sa kolehiyo.\"",
+    "choices": [
+      {
+        "text": "nagtataka",
+        "whyWrong": "Ang \"nagtataka\" ay pagkabigla o pagtataka, hindi pagkalito sa pagpili."
+      },
+      {
+        "text": "natutuwa",
+        "whyWrong": "Ang \"natutuwa\" ay saya, hindi pagkalito."
+      },
+      {
+        "text": "nagpapasalamat",
+        "whyWrong": "Walang pahiwatig ng pasasalamat sa pangungusap."
+      },
+      {
+        "text": "nalilito",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Tingnan ang konteksto: hindi makapili si Rochelle ng kurso sa kolehiyo.",
+      "Ang salitang-ugat ay \"gulumihanan\" (kalituhan ng isip).",
+      "Piliin ang \"nalilito\"."
+    ],
+    "explanation": "Ang \"nagugulumihanan\" ay nangangahulugang nalilito o naguguluhan ang isip. Halimbawa: \"Nagugulumihanan siya kung aling trabaho ang tatanggapin.\"",
+    "shortcut": "Nagugulumihanan = nalilito."
+  },
+  {
+    "id": "pdf-ver-fil-ant-12",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "fil",
+    "question": "Piliin ang KASALUNGAT ng TAKSIL: \"Hindi dapat pagkatiwalaan ang mga taong taksil na mabait lamang kung kaharap mo.\"",
+    "choices": [
+      {
+        "text": "suwail",
+        "whyWrong": "Ang \"suwail\" ay masuwayin — negatibo rin at hindi kasalungat ng taksil."
+      },
+      {
+        "text": "matapat",
+        "whyWrong": ""
+      },
+      {
+        "text": "hunghang",
+        "whyWrong": "Ang \"hunghang\" ay mangmang o hangal, hindi kasalungat ng taksil."
+      },
+      {
+        "text": "matalino",
+        "whyWrong": "Ang \"matalino\" ay tumutukoy sa talino, hindi sa katapatan."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Hanapin ang KASALUNGAT (antonym) ng \"taksil\" (traydor).",
+      "Ang taong hindi taksil ay mapagkakatiwalaan.",
+      "Piliin ang \"matapat\"."
+    ],
+    "explanation": "Ang \"taksil\" ay nangangahulugang traydor o hindi mapagkakatiwalaan; ang kasalungat nito ay \"matapat\". Halimbawa: \"Ang matapat na kawani ay iginagalang ng lahat.\"",
+    "shortcut": "Kasalungat ng taksil = matapat."
+  },
+  {
+    "id": "pdf-ver-fil-wg-26",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "fil",
+    "question": "Piliin ang wastong salita: \"________ patimpalak sa Balagtasan na gaganapin sa plasa.\"",
+    "choices": [
+      {
+        "text": "May",
+        "whyWrong": ""
+      },
+      {
+        "text": "Mayroon",
+        "whyWrong": "Ginagamit ang \"Mayroon\" bago ang kataga (ba, po, rin) o panghalip, hindi direkta bago ang pangngalan."
+      },
+      {
+        "text": "Anong",
+        "whyWrong": "Hindi ito patanong na pangungusap."
+      },
+      {
+        "text": "Bakit",
+        "whyWrong": "Ang \"Bakit\" ay pananong ng dahilan, hindi angkop sa pasalaysay na pangungusap."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Tingnan ang kasunod na salita: \"patimpalak\" (isang pangngalan / noun).",
+      "Tuntunin: gamitin ang \"May\" kapag direkta itong sinusundan ng pangngalan, pandiwa, o pang-uri.",
+      "Piliin ang \"May\"."
+    ],
+    "explanation": "Ginagamit ang \"May\" kapag sinusundan agad ng pangngalan (\"May patimpalak\"), pandiwa, o pang-uri. Halimbawa: \"May pulong bukas sa opisina.\"",
+    "shortcut": "Sinusundan ng pangngalan (\"patimpalak\")? → MAY."
+  },
+  {
+    "id": "pdf-ver-fil-pt-1",
+    "category": "verbal",
+    "topic": "Paragraph Organization",
+    "lang": "fil",
+    "question": "Ayusin ang talata:\nA. Ayon sa batas na ito, pagbabayarin ang mga may-ari ng kumpanya at sasakyan na nakapipinsala sa hangin.\nB. Ang \"Clean Air Act\" ay isang batas na naglalayong mapanatiling malinis ang ating hangin.\nC. Sa ibang banda naman, ang mga kumpanyang maglalagay ng gamit laban sa polusyon ay bibigyan ng \"tax break\".\nD. Ano nga ba ang \"Clean Air Act\"?",
+    "choices": [
+      {
+        "text": "A-D-B-C",
+        "whyWrong": "Hindi maaaring mauna ang \"Ayon sa batas na ito\" (A) bago ipakilala ang batas."
+      },
+      {
+        "text": "B-D-A-C",
+        "whyWrong": "Hindi lohikal na magtanong (\"Ano nga ba...\") pagkatapos na itong sagutin sa B."
+      },
+      {
+        "text": "D-A-B-C",
+        "whyWrong": "Dapat sagutin muna ng depinisyon (B) ang tanong (D) bago ang parusa (A)."
+      },
+      {
+        "text": "D-B-A-C",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Magandang pambungad ang tanong na D: \"Ano nga ba ang Clean Air Act?\"",
+      "Sagutin agad ito ng depinisyon sa B.",
+      "Sundan ng parusa (A) at kapalit na insentibo (\"Sa ibang banda naman...\" C)."
+    ],
+    "explanation": "Tanong (D) → Depinisyon (B) → Parusa ayon sa batas (A) → Insentibo \"Sa ibang banda naman\" (C) = D-B-A-C.",
+    "shortcut": "Tanong (D) → Sagot (B) → Parusa (A) → \"Sa ibang banda\" (C)."
+  },
+  {
+    "id": "pdf-ver-rc-en-13",
+    "category": "verbal",
+    "topic": "Reading Comprehension",
+    "lang": "en",
+    "question": "Passage (Norman Vincent Peale): \"You can defend yourself against unkind critics by learning to control your emotional reactions, by adopting a calm and rational attitude... But in the last analysis, your best defense is your own day-to-day conduct. It is keeping your moral standards high. It is having a clear conscience.\"\nAccording to the author, what is the best defense against criticism?",
+    "choices": [
+      {
+        "text": "a person’s ability to counter-criticize",
+        "whyWrong": "The passage advises calm control, not attacking critics back."
+      },
+      {
+        "text": "one’s ability to act with deaf ears",
+        "whyWrong": "Ignoring everything is not what the author calls the best defense."
+      },
+      {
+        "text": "one’s day-to-day conduct",
+        "whyWrong": ""
+      },
+      {
+        "text": "one’s anger",
+        "whyWrong": "The passage explicitly says to help critics rid themselves of anger and control emotions."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Scan the passage for the exact phrase \"your best defense\".",
+      "\"But in the last analysis, your best defense is your own day-to-day conduct.\"",
+      "Pick \"one’s day-to-day conduct\"."
+    ],
+    "explanation": "The passage explicitly states: \"your best defense is your own day-to-day conduct\" — keeping moral standards high and having a clear conscience.",
+    "shortcut": "Direct text match: \"best defense is your own day-to-day conduct\"."
+  },
+  {
+    "id": "pdf-ver-rc-en-35",
+    "category": "verbal",
+    "topic": "Reading Comprehension",
+    "lang": "en",
+    "question": "Passage: A guru repeatedly tried to rescue a scorpion trapped on a floating branch even though it kept stinging his hand. When a disciple asked why he kept trying, the guru replied: \"Should I be untrue to my nature which is to be compassionate just because this scorpion is being true to its nature to sting?\"\nWhat does the guru’s reply mean?",
+    "choices": [
+      {
+        "text": "One should always be compassionate even if it is not properly reciprocated.",
+        "whyWrong": ""
+      },
+      {
+        "text": "One should stop giving if it hurts.",
+        "whyWrong": "The guru kept helping despite the pain, doing the exact opposite."
+      },
+      {
+        "text": "One should be compassionate only to those who appreciate it.",
+        "whyWrong": "The scorpion did not appreciate the rescue, yet the guru remained compassionate."
+      },
+      {
+        "text": "One should always count one’s blessings.",
+        "whyWrong": "Counting blessings is not the theme of the guru’s statement."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Notice the contrast: the guru’s nature is compassion; the scorpion’s nature is to sting.",
+      "He refuses to abandon compassion just because the other acts harshly.",
+      "Choose the option about staying compassionate even without reciprocation."
+    ],
+    "explanation": "The guru teaches that our commitment to compassion should come from our own character, not depend on whether others treat us kindly in return.",
+    "shortcut": "Theme = stay true to compassion even when unreciprocated."
+  },
+  {
+    "id": "pdf-ver-rc-fil-4",
+    "category": "verbal",
+    "topic": "Reading Comprehension",
+    "lang": "fil",
+    "question": "Talata: \"Maraming maitutulong ang mga kabataan sa pagpapaunlad ng bansa. Maaaring simulan nila ang pagmamalasakit sa kani-kanilang pamayanan tulad ng pagpapaganda ng kapaligiran, paglilinis ng sari-sariling bakuran, at pagpapanatili ng katahimikan at kapayapaan.\"\nAlin sa mga sumusunod ang HINDI nagpapakita ng pagmamalasakit sa pamayanan?",
+    "choices": [
+      {
+        "text": "Pakikiisa sa mga proyekto ng pamayanan.",
+        "whyWrong": "Nabanggit ito bilang mabuting gawaing pangkabataan."
+      },
+      {
+        "text": "Pagpapanatili ng kapayapaan at katahimikan.",
+        "whyWrong": "Tuwirang binanggit ito sa talata bilang tulong ng kabataan."
+      },
+      {
+        "text": "Paglilinis ng mga sari-sariling bakuran.",
+        "whyWrong": "Tuwirang halimbawa ito ng pagmamalasakit sa talata."
+      },
+      {
+        "text": "Pakikiisa sa kapuwa kabataang may masamang bisyo.",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Pansinin ang salitang \"HINDI\" sa tanong.",
+      "Tatlo sa mga pagpipilian ay tuwirang nabanggit bilang mabuting halimbawa sa talata.",
+      "Ang tanging negatibo ay ang pakikiisa sa masamang bisyo."
+    ],
+    "explanation": "Ang pakikiisa sa mga proyekto, paglilinis ng bakuran, at pagpapanatili ng kapayapaan ay pawang pagmamalasakit; ang pakikiisa sa masamang bisyo ay HINDI pagmamalasakit sa pamayanan.",
+    "shortcut": "Hanapin ang HINDI (negatibo) → masamang bisyo."
+  }
+]

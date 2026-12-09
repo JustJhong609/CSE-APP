@@ -1,0 +1,1644 @@
+[
+  {
+    "id": "realism-general-info-1",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What are the 3 main branches of the Government of the Philippines?",
+    "choices": [
+      {
+        "text": "Senate, Supreme Court, Congress",
+        "whyWrong": "These are institutions, not the three branches."
+      },
+      {
+        "text": "Presidential, Unicameral-Parliamentary, Bicameral-Parliamentary",
+        "whyWrong": "These are forms of government, not branches."
+      },
+      {
+        "text": "Legislative, Executive, Judicial",
+        "whyWrong": ""
+      },
+      {
+        "text": "The Legislature, The Senate, The Supreme Court",
+        "whyWrong": "This list is incomplete and mixes branches with institutions."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Recall the separation of powers principle.",
+      "Check Articles VI, VII, and VIII of the 1987 Constitution.",
+      "Use the shortcut: LEG – EXE – JUD"
+    ],
+    "explanation": "The 1987 Constitution divides government into three co-equal branches: Legislative (Congress), Executive (President), and Judicial (Supreme Court and lower courts).",
+    "shortcut": "LEG – EXE – JUD",
+    "source": "1987 Philippine Constitution, Articles VI–VIII"
+  },
+  {
+    "id": "realism-general-info-2",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The Supreme Court shall be composed of a Chief Justice and how many Associate Justices?",
+    "choices": [
+      {
+        "text": "12",
+        "whyWrong": "12 Associate Justices would total only 13 members, which is too few."
+      },
+      {
+        "text": "13",
+        "whyWrong": "13 Associate Justices would total 14 members, short of the constitutional 15."
+      },
+      {
+        "text": "14",
+        "whyWrong": ""
+      },
+      {
+        "text": "15",
+        "whyWrong": "15 Associate Justices plus the Chief Justice would total 16, which exceeds the limit."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Chief Justice + Associate Justices = 15 members total.",
+      "Check Article VIII, Section 4(1) of the 1987 Constitution.",
+      "Use the shortcut: 1 + 14 = 15"
+    ],
+    "explanation": "Article VIII, Section 4(1) provides that the Supreme Court shall be composed of a Chief Justice and fourteen Associate Justices.",
+    "shortcut": "1 + 14 = 15",
+    "source": "1987 Philippine Constitution, Article VIII, Section 4(1)"
+  },
+  {
+    "id": "realism-general-info-3",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The Commander-in-Chief of all armed forces of the Philippines this 2022 is _________.",
+    "choices": [
+      {
+        "text": "Air Force Commanding General Connor Anthony Canlas",
+        "whyWrong": "A service branch commander is subordinate to the President, not Commander-in-Chief."
+      },
+      {
+        "text": "Ferdinand R. Marcos, Jr.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Chief Justice Alexander G. Gesmundo",
+        "whyWrong": "The Chief Justice heads the Judiciary, not the armed forces."
+      },
+      {
+        "text": "AFP Chief Lieutenant Gen. Andres Centino",
+        "whyWrong": "The AFP Chief of Staff is a military officer under the President’s command."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Under Article VII, Section 18, the President is always the Commander-in-Chief.",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: President = Commander-in-Chief"
+    ],
+    "explanation": "Under Article VII, Section 18, the President is the Commander-in-Chief of all armed forces of the Philippines. In 2022 this was President Ferdinand R. Marcos, Jr.",
+    "shortcut": "President = Commander-in-Chief",
+    "source": "1987 Philippine Constitution, Article VII, Section 18"
+  },
+  {
+    "id": "realism-general-info-4",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The executive power shall be vested in the _________.",
+    "choices": [
+      {
+        "text": "President of the Philippines",
+        "whyWrong": ""
+      },
+      {
+        "text": "House of Representatives",
+        "whyWrong": "The House of Representatives is part of the Legislative branch."
+      },
+      {
+        "text": "The Supreme Court",
+        "whyWrong": "The Supreme Court exercises Judicial power, not Executive power."
+      },
+      {
+        "text": "The Congress",
+        "whyWrong": "Congress exercises Legislative power under Article VI."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article VII, Section 1 of the 1987 Constitution.",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: Executive = President"
+    ],
+    "explanation": "Article VII, Section 1 states that the executive power shall be vested in the President of the Philippines.",
+    "shortcut": "Executive = President",
+    "source": "1987 Philippine Constitution, Article VII, Section 1"
+  },
+  {
+    "id": "realism-general-info-5",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The legislative power shall be vested in the _________ which shall consist of a Senate and a House of Representatives.",
+    "choices": [
+      {
+        "text": "Congress of the Philippines",
+        "whyWrong": ""
+      },
+      {
+        "text": "House of Ombudsman",
+        "whyWrong": "The Office of the Ombudsman investigates public officials; it is not a legislative body."
+      },
+      {
+        "text": "The Supreme Court",
+        "whyWrong": "The Supreme Court exercises Judicial power under Article VIII."
+      },
+      {
+        "text": "Bureau of Internal Revenue",
+        "whyWrong": "The BIR is an executive tax-collection agency under the DOF."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article VI, Section 1 of the 1987 Constitution.",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: Congress = Senate + House"
+    ],
+    "explanation": "Article VI, Section 1 vests legislative power in the Congress of the Philippines, consisting of the Senate and the House of Representatives.",
+    "shortcut": "Congress = Senate + House",
+    "source": "1987 Philippine Constitution, Article VI, Section 1"
+  },
+  {
+    "id": "realism-general-info-6",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The Senate shall be composed of how many senators elected at large by voters of the Philippines?",
+    "choices": [
+      {
+        "text": "21",
+        "whyWrong": "21 is below the constitutional membership of the Senate."
+      },
+      {
+        "text": "22",
+        "whyWrong": "22 is below the constitutional membership of the Senate."
+      },
+      {
+        "text": "23",
+        "whyWrong": "23 is one short of the 24 Senators mandated by Article VI."
+      },
+      {
+        "text": "24",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Check Article VI, Section 2 (12 elected every 3 years).",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: Senate = 24"
+    ],
+    "explanation": "Article VI, Section 2 provides that the Senate shall be composed of twenty-four Senators elected at large.",
+    "shortcut": "Senate = 24",
+    "source": "1987 Philippine Constitution, Article VI, Section 2"
+  },
+  {
+    "id": "realism-general-info-7",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "How long shall the term of office of the senators be?",
+    "choices": [
+      {
+        "text": "3 years",
+        "whyWrong": "3 years is the term of House Representatives and local officials."
+      },
+      {
+        "text": "4 years",
+        "whyWrong": "4 years is not the term length under the 1987 Constitution."
+      },
+      {
+        "text": "5 years",
+        "whyWrong": "5 years is not a constitutional term length for Senators."
+      },
+      {
+        "text": "6 years",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Senators serve twice as long as Representatives (3 years × 2).",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: Senators = 6 years"
+    ],
+    "explanation": "Article VI, Section 4 states that the term of office of the Senators shall be six years.",
+    "shortcut": "Senators = 6 years",
+    "source": "1987 Philippine Constitution, Article VI, Section 4"
+  },
+  {
+    "id": "realism-general-info-8",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The term of office of the President and Vice-President of the Philippines shall be up to how many years?",
+    "choices": [
+      {
+        "text": "3 years",
+        "whyWrong": "3 years is the term for Representatives, not the President."
+      },
+      {
+        "text": "4 years",
+        "whyWrong": "4 years was the term under the 1935 Constitution, not 1987."
+      },
+      {
+        "text": "5 years",
+        "whyWrong": "5 years is not the constitutional presidential term."
+      },
+      {
+        "text": "6 years",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Same term length as Senators (Article VII, Section 4).",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: President & VP = 6 years"
+    ],
+    "explanation": "Article VII, Section 4 provides a six-year term for the President and Vice-President, without re-election for the President.",
+    "shortcut": "President & VP = 6 years",
+    "source": "1987 Philippine Constitution, Article VII, Section 4"
+  },
+  {
+    "id": "realism-general-info-9",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The members of the House of Representatives shall be elected for a term of _______.",
+    "choices": [
+      {
+        "text": "3 years",
+        "whyWrong": ""
+      },
+      {
+        "text": "4 years",
+        "whyWrong": "4 years is not the term length for Representatives under the 1987 Constitution."
+      },
+      {
+        "text": "5 years",
+        "whyWrong": "5 years is not the constitutional term for House members."
+      },
+      {
+        "text": "6 years",
+        "whyWrong": "6 years is the term of Senators and the President, not Representatives."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Shorter term than Senators (Article VI, Section 7).",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: House = 3 years"
+    ],
+    "explanation": "Article VI, Section 7 states that the Members of the House of Representatives shall be elected for a term of three years.",
+    "shortcut": "House = 3 years",
+    "source": "1987 Philippine Constitution, Article VI, Section 7"
+  },
+  {
+    "id": "realism-general-info-10",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The following shall be exempted from taxation except:",
+    "choices": [
+      {
+        "text": "Lands and buildings",
+        "whyWrong": ""
+      },
+      {
+        "text": "Churches and convents",
+        "whyWrong": "Churches, parsonages, and convents are exempt under Article VI, Section 28(3)."
+      },
+      {
+        "text": "Charitable institutions",
+        "whyWrong": "Charitable institutions are exempt under Article VI, Section 28(3)."
+      },
+      {
+        "text": "Non-profit cemeteries",
+        "whyWrong": "Non-profit cemeteries are exempt under Article VI, Section 28(3)."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article VI, Section 28(3) of the 1987 Constitution.",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: Only religious/charitable/educational properties are exempt"
+    ],
+    "explanation": "Charitable institutions, churches, convents, and non-profit cemeteries are exempt from taxation. Ordinary lands and buildings are not automatically exempt.",
+    "shortcut": "Only religious/charitable/educational properties are exempt",
+    "source": "1987 Philippine Constitution, Article VI, Section 28(3)"
+  },
+  {
+    "id": "realism-general-info-11",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The Congress, by a vote of ____ of both Houses in joint session assembled, voting separately, shall have the sole power to declare a state of war.",
+    "choices": [
+      {
+        "text": "Two-thirds",
+        "whyWrong": ""
+      },
+      {
+        "text": "One-half",
+        "whyWrong": "A simple one-half vote is insufficient to declare a state of war."
+      },
+      {
+        "text": "Three quarters",
+        "whyWrong": "Three-quarters is required for constitutional amendments by Congress, not war."
+      },
+      {
+        "text": "Minority",
+        "whyWrong": "A minority vote cannot exercise sovereign legislative powers."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article VI, Section 23(1).",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: War = 2/3 of Congress"
+    ],
+    "explanation": "A two-thirds vote of both Houses in joint session, voting separately, is required to declare the existence of a state of war.",
+    "shortcut": "War = 2/3 of Congress",
+    "source": "1987 Philippine Constitution, Article VI, Section 23(1)"
+  },
+  {
+    "id": "realism-general-info-12",
+    "category": "general-info",
+    "topic": "Peace and Human Rights",
+    "question": "It states that \"no person shall be deprived of life, liberty, or property without due process of law, nor any person be denied the equal protection of the laws.\"",
+    "choices": [
+      {
+        "text": "Article VI",
+        "whyWrong": "Article VI covers the Legislative Department, not fundamental rights."
+      },
+      {
+        "text": "Bill of Rights",
+        "whyWrong": ""
+      },
+      {
+        "text": "Republic Act",
+        "whyWrong": "A Republic Act is an ordinary statute passed by Congress, not this constitutional clause."
+      },
+      {
+        "text": "Court Order",
+        "whyWrong": "A court order is a judicial directive, not the constitutional Bill of Rights."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Check Article III, Section 1 of the 1987 Constitution.",
+      "Focus on the key rule for Peace and Human Rights.",
+      "Use the shortcut: Due process = Bill of Rights (Art. III, Sec. 1)"
+    ],
+    "explanation": "This is the Due Process and Equal Protection Clause found in Article III (Bill of Rights), Section 1.",
+    "shortcut": "Due process = Bill of Rights (Art. III, Sec. 1)",
+    "source": "1987 Philippine Constitution, Article III, Section 1"
+  },
+  {
+    "id": "realism-general-info-13",
+    "category": "general-info",
+    "topic": "Peace and Human Rights",
+    "question": "All of the following is TRUE except:",
+    "choices": [
+      {
+        "text": "No person shall be compelled to be a witness against himself",
+        "whyWrong": "True — guaranteed under Article III, Section 17 (right against self-incrimination)."
+      },
+      {
+        "text": "No person shall be imprisoned for non-payment of debt or poll tax.",
+        "whyWrong": "True — guaranteed under Article III, Section 20."
+      },
+      {
+        "text": "No ex post facto law or bill of attainder shall not be enacted.",
+        "whyWrong": ""
+      },
+      {
+        "text": "No person shall be detained solely by reason of his political beliefs and aspirations.",
+        "whyWrong": "True — guaranteed under Article III, Section 18(1)."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Look closely for a double negative that flips the meaning.",
+      "Focus on the key rule for Peace and Human Rights.",
+      "Use the shortcut: Watch the double negative (\"shall not\")"
+    ],
+    "explanation": "The correct constitutional prohibition is \"No ex post facto law or bill of attainder shall be enacted\" (Art. III, Sec. 22). Adding \"not\" creates a double negative.",
+    "shortcut": "Watch the double negative (\"shall not\")",
+    "source": "1987 Philippine Constitution, Article III, Section 22"
+  },
+  {
+    "id": "realism-general-info-14",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The three inherent powers of the state are the following except one:",
+    "choices": [
+      {
+        "text": "Police Power",
+        "whyWrong": "Police Power is one of the three inherent powers of the State."
+      },
+      {
+        "text": "Power of Eminent Domain",
+        "whyWrong": "Power of Eminent Domain is one of the three inherent powers of the State."
+      },
+      {
+        "text": "Power of Taxation",
+        "whyWrong": "Power of Taxation is one of the three inherent powers of the State."
+      },
+      {
+        "text": "Power to Impeach",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Remember the acronym P-E-T for the three inherent powers.",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: PET (Police, Eminent domain, Taxation)"
+    ],
+    "explanation": "The three inherent powers of the State are Police Power, Power of Eminent Domain, and Power of Taxation. Impeachment is a constitutional political process.",
+    "shortcut": "PET (Police, Eminent domain, Taxation)",
+    "source": "Philippine Constitutional Law"
+  },
+  {
+    "id": "realism-general-info-15",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "It is the power of the State to promote public welfare by restraining the use of both liberty and property of all people.",
+    "choices": [
+      {
+        "text": "Police Power",
+        "whyWrong": ""
+      },
+      {
+        "text": "Power of Eminent Domain",
+        "whyWrong": "Eminent domain takes private property for public use with just compensation."
+      },
+      {
+        "text": "Power of Taxation",
+        "whyWrong": "Taxation imposes charges to raise government revenue."
+      },
+      {
+        "text": "Power to Impeach",
+        "whyWrong": "Impeachment is a constitutional removal process, not an inherent power."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Most comprehensive and least limitable inherent power of the State.",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: Police Power = public welfare"
+    ],
+    "explanation": "Police power is the power of the State to enact laws that promote public health, safety, morals, and general welfare, even if it restrains liberty or property.",
+    "shortcut": "Police Power = public welfare",
+    "source": "Philippine Constitutional Law"
+  },
+  {
+    "id": "realism-general-info-16",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The following are members of the Constitutional Commissions except:",
+    "choices": [
+      {
+        "text": "Commission on Civil Rights",
+        "whyWrong": ""
+      },
+      {
+        "text": "Commission on Elections",
+        "whyWrong": "COMELEC is an independent Constitutional Commission under Article IX-C."
+      },
+      {
+        "text": "Civil Service Commission",
+        "whyWrong": "CSC is an independent Constitutional Commission under Article IX-B."
+      },
+      {
+        "text": "Commission on Audit",
+        "whyWrong": "COA is an independent Constitutional Commission under Article IX-D."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Article IX establishes exactly three Constitutional Commissions: CSC, COMELEC, COA.",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: CSC, COMELEC, COA"
+    ],
+    "explanation": "The three Constitutional Commissions under Article IX are the Civil Service Commission, Commission on Elections, and Commission on Audit. There is no \"Commission on Civil Rights\".",
+    "shortcut": "CSC, COMELEC, COA",
+    "source": "1987 Philippine Constitution, Article IX"
+  },
+  {
+    "id": "realism-general-info-17",
+    "category": "general-info",
+    "topic": "RA 6713",
+    "question": "R.A. 6713 is an act to uphold the time-honored principle of public office being a public trust, enumerating prohibited acts and providing penalties. What is its title?",
+    "choices": [
+      {
+        "text": "Preamble",
+        "whyWrong": "The Preamble is the opening of the Constitution, not a Republic Act."
+      },
+      {
+        "text": "Code of Ethics",
+        "whyWrong": "\"Code of Ethics\" is an incomplete title for RA 6713."
+      },
+      {
+        "text": "Code of Government Officials",
+        "whyWrong": "\"Code of Government Officials\" is not the statutory title of RA 6713."
+      },
+      {
+        "text": "Code of Conduct and Ethical Standards for Public Officials and Employees",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Look for the full official title mentioning both Conduct and Ethical Standards.",
+      "Focus on the key rule for RA 6713.",
+      "Use the shortcut: RA 6713 = Code of Conduct & Ethical Standards"
+    ],
+    "explanation": "Republic Act No. 6713 is titled the \"Code of Conduct and Ethical Standards for Public Officials and Employees.\"",
+    "shortcut": "RA 6713 = Code of Conduct & Ethical Standards",
+    "source": "Republic Act No. 6713"
+  },
+  {
+    "id": "realism-general-info-18",
+    "category": "general-info",
+    "topic": "RA 6713",
+    "question": "The following are duties and responsibilities of Public Officials and Employees except:",
+    "choices": [
+      {
+        "text": "Act promptly on letters, inquiries, calls or any other form of communications sent by the public.",
+        "whyWrong": "This is a mandatory duty under RA 6713, Section 5(a)."
+      },
+      {
+        "text": "Submit performance reports of the agency or office regularly",
+        "whyWrong": "Submitting annual performance reports is required under RA 6713, Section 5(b)."
+      },
+      {
+        "text": "Accept gifts from the public upon prioritizing their queries.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Process documents and papers expeditiously.",
+        "whyWrong": "Processing documents expeditiously is required under RA 6713, Section 5(c)."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Section 7(d) of RA 6713 strictly forbids soliciting or accepting gifts.",
+      "Focus on the key rule for RA 6713.",
+      "Use the shortcut: No gifts allowed (RA 6713, Sec. 7)"
+    ],
+    "explanation": "Public officials are prohibited from accepting gifts in connection with official duties (RA 6713, Sec. 7(d)). The other options are required duties under Section 5.",
+    "shortcut": "No gifts allowed (RA 6713, Sec. 7)",
+    "source": "Republic Act No. 6713, Sections 5 & 7"
+  },
+  {
+    "id": "realism-general-info-19",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "It is the electoral process by which an initiative on the Constitution is either approved or rejected by the people.",
+    "choices": [
+      {
+        "text": "Referendum",
+        "whyWrong": "Referendum is used to approve or reject ordinary legislation, not the Constitution."
+      },
+      {
+        "text": "Plebiscite",
+        "whyWrong": ""
+      },
+      {
+        "text": "Petition",
+        "whyWrong": "A petition is the written document with signatures, not the electoral vote itself."
+      },
+      {
+        "text": "Initiative",
+        "whyWrong": "Initiative is the power of the people to propose laws/amendments, not the final vote."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Constitutional amendments/revisions are ratified via this vote (Article XVII, Section 4).",
+      "Focus on the key rule for 1987 Constitution.",
+      "Use the shortcut: Plebiscite = Constitution | Referendum = ordinary law"
+    ],
+    "explanation": "A plebiscite is the electoral process by which the people approve or reject a proposed amendment to or revision of the Constitution.",
+    "shortcut": "Plebiscite = Constitution | Referendum = ordinary law",
+    "source": "1987 Philippine Constitution, Article XVII, Section 4"
+  },
+  {
+    "id": "realism-general-info-20",
+    "category": "general-info",
+    "topic": "Environmental Protection",
+    "question": "__________ waste breaks down into natural components and can be recycled into the life cycle naturally.",
+    "choices": [
+      {
+        "text": "Bio-chemical",
+        "whyWrong": "\"Bio-chemical\" is not a standard waste segregation category under RA 9003."
+      },
+      {
+        "text": "Recyclable",
+        "whyWrong": "Recyclable waste (like plastic or metal) may not break down naturally."
+      },
+      {
+        "text": "Biodegradable",
+        "whyWrong": ""
+      },
+      {
+        "text": "Non-biodegradable",
+        "whyWrong": "Non-biodegradable waste is the opposite — it does not decompose naturally."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Prefix \"bio-\" (life) + \"degradable\" (breaks down naturally).",
+      "Focus on the key rule for Environmental Protection.",
+      "Use the shortcut: Biodegradable = natural breakdown"
+    ],
+    "explanation": "Biodegradable waste breaks down naturally through biological processes into simpler organic substances.",
+    "shortcut": "Biodegradable = natural breakdown",
+    "source": "Republic Act No. 9003 (Ecological Solid Waste Management Act)"
+  },
+  {
+    "id": "realism-general-info-21",
+    "category": "general-info",
+    "topic": "Environmental Protection",
+    "question": "PAGASA is the official government agency for weather forecasting and astronomical observations. PAGASA stands for _______?",
+    "choices": [
+      {
+        "text": "Philippine Atmospheric Geographical and Astronomical Services Administration",
+        "whyWrong": "Uses \"Geographical\" instead of the correct word \"Geophysical\"."
+      },
+      {
+        "text": "Philippine Atmospheric Geophysical and Astronomical Services Administration",
+        "whyWrong": ""
+      },
+      {
+        "text": "Philippine Atmospheric Geological and Astronomical Services Association",
+        "whyWrong": "Uses \"Geological\" and \"Association\" instead of \"Geophysical\" and \"Administration\"."
+      },
+      {
+        "text": "Philippine Atmospheric Geophysical and Astronomical Services Association",
+        "whyWrong": "Uses \"Association\" instead of \"Administration\"."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Key words: Geophysical (not Geographical) and Administration (not Association).",
+      "Focus on the key rule for Environmental Protection.",
+      "Use the shortcut: PAGASA = Atmospheric, Geophysical, Astronomical ... Administration"
+    ],
+    "explanation": "PAGASA stands for Philippine Atmospheric, Geophysical and Astronomical Services Administration.",
+    "shortcut": "PAGASA = Atmospheric, Geophysical, Astronomical ... Administration",
+    "source": "Presidential Decree No. 78 / RA 10692 (PAGASA Modernization Act)"
+  },
+  {
+    "id": "realism-general-info-22",
+    "category": "general-info",
+    "topic": "Environmental Protection",
+    "question": "PHIVOLCS is a branch of DOST to mitigate disasters from volcanic eruptions, earthquakes, and tsunamis. What does PHIVOLCS stand for?",
+    "choices": [
+      {
+        "text": "Philippine Institute of Volcanology and Seismology",
+        "whyWrong": ""
+      },
+      {
+        "text": "Philippine Institute of Volcanic and Seismic Services",
+        "whyWrong": "Uses \"Volcanic and Seismic Services\" instead of \"Volcanology and Seismology\"."
+      },
+      {
+        "text": "Philippine Institute of Volcanic and Seismology Services",
+        "whyWrong": "Uses \"Volcanic ... Services\" instead of \"Volcanology and Seismology\"."
+      },
+      {
+        "text": "Philippine Institute of Volcano and Seismic System",
+        "whyWrong": "Uses \"Volcano and Seismic System\" instead of \"Volcanology and Seismology\"."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Both sciences end in \"-ology\": Volcanology and Seismology.",
+      "Focus on the key rule for Environmental Protection.",
+      "Use the shortcut: PHIVOLCS = Volcanology + Seismology"
+    ],
+    "explanation": "PHIVOLCS stands for Philippine Institute of Volcanology and Seismology, an agency under DOST.",
+    "shortcut": "PHIVOLCS = Volcanology + Seismology",
+    "source": "Executive Order No. 128 (DOST / PHIVOLCS)"
+  },
+  {
+    "id": "realism-general-info-23",
+    "category": "general-info",
+    "topic": "Environmental Protection",
+    "question": "It is a process by which thermal radiation from the earth’s surface is absorbed by atmospheric greenhouse gases and is re-radiated in all directions.",
+    "choices": [
+      {
+        "text": "Global Warming",
+        "whyWrong": "Global warming is the long-term rise in temperature resulting from an intensified greenhouse effect."
+      },
+      {
+        "text": "Greenhouse Effect",
+        "whyWrong": ""
+      },
+      {
+        "text": "Ozone Layer",
+        "whyWrong": "The ozone layer shields Earth from UV radiation rather than trapping thermal radiation."
+      },
+      {
+        "text": "Solar Radiation",
+        "whyWrong": "Solar radiation is incoming energy from the sun, not re-radiated thermal energy."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Named after how glass greenhouses trap warmth inside.",
+      "Focus on the key rule for Environmental Protection.",
+      "Use the shortcut: Greenhouse Effect = heat trapping"
+    ],
+    "explanation": "The greenhouse effect is the natural process by which atmospheric greenhouse gases absorb and re-radiate thermal radiation, warming Earth’s surface.",
+    "shortcut": "Greenhouse Effect = heat trapping",
+    "source": "Environmental Science / RA 9729 (Climate Change Act)"
+  },
+  {
+    "id": "realism-verbal-24",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "en",
+    "question": "Priscila _______ rather not invest her savings in the stock market.",
+    "choices": [
+      {
+        "text": "must",
+        "whyWrong": "\"Must\" expresses obligation and does not pair with \"rather\"."
+      },
+      {
+        "text": "has to",
+        "whyWrong": "\"Has to\" expresses obligation and cannot precede \"rather\"."
+      },
+      {
+        "text": "could",
+        "whyWrong": "\"Could\" expresses possibility, not preference with \"rather\"."
+      },
+      {
+        "text": "would",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Look for the fixed English modal expression meaning \"prefer\".",
+      "Focus on the key rule for Grammar.",
+      "Use the shortcut: would rather = prefer"
+    ],
+    "explanation": "The fixed idiom for preference is \"would rather\" (+ base verb). Example: \"I would rather study early.\"",
+    "shortcut": "would rather = prefer"
+  },
+  {
+    "id": "realism-verbal-25",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "en",
+    "question": "Did you have any problem ______ our house?",
+    "choices": [
+      {
+        "text": "search",
+        "whyWrong": "Base verb \"search\" cannot follow \"have a problem\"."
+      },
+      {
+        "text": "to search",
+        "whyWrong": "Infinitive \"to search\" is not used after \"have a problem\"."
+      },
+      {
+        "text": "searching",
+        "whyWrong": ""
+      },
+      {
+        "text": "for searching",
+        "whyWrong": "Adding \"for\" before the gerund is redundant after \"have a problem\"."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Use a gerund (-ing verb) after \"have a problem\".",
+      "Focus on the key rule for Grammar.",
+      "Use the shortcut: problem + -ing"
+    ],
+    "explanation": "The standard English pattern is \"have a problem + gerund (-ing)\". Example: \"Did you have any problem finding the office?\"",
+    "shortcut": "problem + -ing"
+  },
+  {
+    "id": "realism-verbal-26",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "en",
+    "question": "The company will upgrade ______ computer systems next week.",
+    "choices": [
+      {
+        "text": "there",
+        "whyWrong": "\"There\" is an adverb of place, not a possessive pronoun."
+      },
+      {
+        "text": "their",
+        "whyWrong": "\"Their\" is plural, whereas \"the company\" is a singular collective noun."
+      },
+      {
+        "text": "its",
+        "whyWrong": ""
+      },
+      {
+        "text": "it’s",
+        "whyWrong": "\"It’s\" is a contraction of \"it is\", not the possessive form."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "\"The company\" is treated as a singular entity.",
+      "Focus on the key rule for Grammar.",
+      "Use the shortcut: company = its (no apostrophe)"
+    ],
+    "explanation": "A company acting as a single unit takes the singular possessive pronoun \"its\" (no apostrophe). Example: \"The agency updated its portal.\"",
+    "shortcut": "company = its (no apostrophe)"
+  },
+  {
+    "id": "realism-verbal-27",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "en",
+    "question": "You have too many _______ but little time to prove you’re right.",
+    "choices": [
+      {
+        "text": "hypothesis",
+        "whyWrong": "\"Hypothesis\" is singular; \"too many\" requires a plural noun."
+      },
+      {
+        "text": "hypotheses",
+        "whyWrong": ""
+      },
+      {
+        "text": "hyphothesises",
+        "whyWrong": "\"Hyphothesises\" is misspelled and not a valid English plural."
+      },
+      {
+        "text": "hypothesess",
+        "whyWrong": "\"Hypothesess\" is misspelled."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Greek-origin nouns ending in -is change to -es in the plural.",
+      "Focus on the key rule for Grammar.",
+      "Use the shortcut: -is → -es (hypotheses)"
+    ],
+    "explanation": "The plural of \"hypothesis\" is \"hypotheses\" (just like crisis → crises, analysis → analyses).",
+    "shortcut": "-is → -es (hypotheses)"
+  },
+  {
+    "id": "realism-verbal-28",
+    "category": "verbal",
+    "topic": "Grammar",
+    "lang": "en",
+    "question": "We had our house _______ in yellow.",
+    "choices": [
+      {
+        "text": "painting",
+        "whyWrong": "\"Painting\" is active; the house receives the action passively."
+      },
+      {
+        "text": "painted",
+        "whyWrong": ""
+      },
+      {
+        "text": "paint",
+        "whyWrong": "Base verb \"paint\" does not fit the passive causative structure."
+      },
+      {
+        "text": "to paint",
+        "whyWrong": "Infinitive \"to paint\" is incorrect after \"had our house\"."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Causative pattern for a service done by someone else: have + object + past participle.",
+      "Focus on the key rule for Grammar.",
+      "Use the shortcut: have + object + past participle"
+    ],
+    "explanation": "Use \"have + object + past participle\" when someone else performs a service for you: \"We had our house painted.\"",
+    "shortcut": "have + object + past participle"
+  },
+  {
+    "id": "realism-verbal-29",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "What does the idiom mean? \"If you don’t spill the beans now, you might regret it.\"",
+    "choices": [
+      {
+        "text": "spread rumors",
+        "whyWrong": "Spreading rumors means sharing unverified gossip, not revealing a true secret."
+      },
+      {
+        "text": "let out a secret",
+        "whyWrong": ""
+      },
+      {
+        "text": "plant some seeds",
+        "whyWrong": "Literal interpretation of \"beans\", not the idiomatic meaning."
+      },
+      {
+        "text": "cook a meal",
+        "whyWrong": "Literal food meaning, not the idiom."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Think about revealing confidential information.",
+      "Focus on the key rule for Vocabulary.",
+      "Use the shortcut: spill the beans = let out a secret"
+    ],
+    "explanation": "\"Spill the beans\" is an idiom meaning to reveal a secret. Example: \"He accidentally spilled the beans about the surprise party.\"",
+    "shortcut": "spill the beans = let out a secret"
+  },
+  {
+    "id": "realism-verbal-30",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "What does the idiom mean? \"Hey, man, you are absolutely barking up the wrong tree here because I’m innocent.\"",
+    "choices": [
+      {
+        "text": "choosing the wrong dog",
+        "whyWrong": "Literal interpretation of \"barking\", not the idiom."
+      },
+      {
+        "text": "giving up a fight",
+        "whyWrong": "Giving up a fight is \"throwing in the towel\", not barking up the wrong tree."
+      },
+      {
+        "text": "accusing the wrong person",
+        "whyWrong": ""
+      },
+      {
+        "text": "climbing the wrong tree",
+        "whyWrong": "Literal interpretation of \"tree\"."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Context clue: \"because I’m innocent\".",
+      "Focus on the key rule for Vocabulary.",
+      "Use the shortcut: wrong tree = accusing wrong person"
+    ],
+    "explanation": "\"Barking up the wrong tree\" means accusing the wrong person or pursuing a mistaken course of action.",
+    "shortcut": "wrong tree = accusing wrong person"
+  },
+  {
+    "id": "realism-verbal-31",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the closest meaning to AMBIVALENT: \"If you are ambivalent with the answers, analyze the given problem.\"",
+    "choices": [
+      {
+        "text": "confusion",
+        "whyWrong": "\"Confusion\" is a noun, whereas \"ambivalent\" is an adjective."
+      },
+      {
+        "text": "innocent",
+        "whyWrong": "\"Innocent\" means free of guilt, unrelated to mixed feelings."
+      },
+      {
+        "text": "uncertain",
+        "whyWrong": ""
+      },
+      {
+        "text": "unaware",
+        "whyWrong": "\"Unaware\" means not knowing, whereas ambivalent means having mixed feelings."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Prefix \"ambi-\" means both (having mixed feelings both ways).",
+      "Focus on the key rule for Vocabulary.",
+      "Use the shortcut: ambi- (both) → uncertain / mixed feelings"
+    ],
+    "explanation": "Ambivalent means having mixed feelings or being uncertain about something. Example: \"She felt ambivalent about moving abroad.\"",
+    "shortcut": "ambi- (both) → uncertain / mixed feelings"
+  },
+  {
+    "id": "realism-verbal-32",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the closest meaning to CLANDESTINE: \"Their clandestine affair remained unknown for three years.\"",
+    "choices": [
+      {
+        "text": "forbidden",
+        "whyWrong": "Something clandestine may be forbidden, but the core meaning is secrecy."
+      },
+      {
+        "text": "surprise",
+        "whyWrong": "\"Surprise\" means unexpected, not deliberately hidden."
+      },
+      {
+        "text": "secret",
+        "whyWrong": ""
+      },
+      {
+        "text": "unacceptable",
+        "whyWrong": "\"Unacceptable\" is a value judgment, not a synonym for hidden."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Context clue: \"remained unknown for three years\".",
+      "Focus on the key rule for Vocabulary.",
+      "Use the shortcut: clandestine = secret"
+    ],
+    "explanation": "Clandestine means kept secret or done secretively. Example: \"They held a clandestine meeting at midnight.\"",
+    "shortcut": "clandestine = secret"
+  },
+  {
+    "id": "realism-verbal-33",
+    "category": "verbal",
+    "topic": "Vocabulary",
+    "lang": "en",
+    "question": "Choose the closest meaning to OBSOLETE: \"Diskettes and CDs are going obsolete.\"",
+    "choices": [
+      {
+        "text": "recycled",
+        "whyWrong": "\"Recycled\" means reprocessed for reuse, not out of date."
+      },
+      {
+        "text": "refurbished",
+        "whyWrong": "\"Refurbished\" means restored to good condition."
+      },
+      {
+        "text": "updated",
+        "whyWrong": "\"Updated\" is the antonym (opposite) of obsolete."
+      },
+      {
+        "text": "outdated",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Think about old technology like floppy diskettes today.",
+      "Focus on the key rule for Vocabulary.",
+      "Use the shortcut: obsolete = outdated"
+    ],
+    "explanation": "Obsolete means no longer produced or used; out of date. Example: \"Paper ledgers became obsolete after digitization.\"",
+    "shortcut": "obsolete = outdated"
+  },
+  {
+    "id": "realism-numerical-34",
+    "category": "numerical",
+    "topic": "Number Series",
+    "question": "Find the next number: $2187, 729, 243, 81, 27, 9, \\_\\_\\_$",
+    "choices": [
+      {
+        "text": "6",
+        "whyWrong": "Subtracting 3 breaks the geometric pattern ($\\div 3$)."
+      },
+      {
+        "text": "3",
+        "whyWrong": ""
+      },
+      {
+        "text": "4",
+        "whyWrong": "4 does not follow the constant ratio $\\div 3$."
+      },
+      {
+        "text": "2",
+        "whyWrong": "2 does not follow $9 \\div 3$."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Check the ratio between consecutive terms.",
+      "Each term is divided by 3: $27 \\div 3 = 9$.",
+      "Compute $9 \\div 3$."
+    ],
+    "explanation": "Each term is the previous term divided by 3: $2187 \\div 3 = 729 \\dots 9 \\div 3 = 3$.",
+    "shortcut": "$\\div 3$ each step → 3",
+    "longMethod": "$9 \\div 3 = 3$"
+  },
+  {
+    "id": "realism-numerical-35",
+    "category": "numerical",
+    "topic": "Number Series",
+    "question": "Find the next number: $1, 4, 9, 16, 25, 36, 49, 64, \\_\\_\\_$?",
+    "choices": [
+      {
+        "text": "72",
+        "whyWrong": "72 is not a perfect square."
+      },
+      {
+        "text": "75",
+        "whyWrong": "75 is not a perfect square."
+      },
+      {
+        "text": "81",
+        "whyWrong": ""
+      },
+      {
+        "text": "90",
+        "whyWrong": "90 is not a perfect square."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Recognize perfect squares: $1^2, 2^2, 3^2, \\dots, 8^2$.",
+      "The next term is $9^2$.",
+      "$9 \\times 9 = 81$."
+    ],
+    "explanation": "The series consists of consecutive perfect squares $1^2$ through $8^2 = 64$, so the next term is $9^2 = 81$.",
+    "shortcut": "Perfect squares $n^2$ → $9^2 = 81$",
+    "longMethod": "$9^2 = 9 \\times 9 = 81$"
+  },
+  {
+    "id": "realism-numerical-36",
+    "category": "numerical",
+    "topic": "Basic Operations",
+    "question": "Evaluate: $(21)(-4) + (8)(-2) = \\_\\_\\_$?",
+    "choices": [
+      {
+        "text": "-100",
+        "whyWrong": ""
+      },
+      {
+        "text": "100",
+        "whyWrong": "Sign error: both products are negative, so their sum must be negative."
+      },
+      {
+        "text": "-23",
+        "whyWrong": "You added the numbers instead of multiplying first."
+      },
+      {
+        "text": "23",
+        "whyWrong": "Sign error and wrong order of operations."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Compute each product first: $21 \\times (-4) = -84$ and $8 \\times (-2) = -16$.",
+      "Add the two negative numbers: $-84 + (-16)$.",
+      "Use the shortcut: $-84 - 16 = -100$"
+    ],
+    "explanation": "$21 \\times (-4) = -84$ and $8 \\times (-2) = -16$. Adding them gives $-84 + (-16) = -100$.",
+    "shortcut": "$-84 - 16 = -100$",
+    "longMethod": "$-84 + (-16) = -100$"
+  },
+  {
+    "id": "realism-numerical-37",
+    "category": "numerical",
+    "topic": "Fractions",
+    "question": "What is the sum of $\\frac{1}{2} + \\frac{8}{4} + \\frac{6}{12}$?",
+    "choices": [
+      {
+        "text": "$\\frac{15}{12}$",
+        "whyWrong": "You added numerators without converting to a common denominator."
+      },
+      {
+        "text": "$\\frac{3}{12}$",
+        "whyWrong": "Too small — $\\frac{8}{4}$ alone equals 2."
+      },
+      {
+        "text": "3",
+        "whyWrong": ""
+      },
+      {
+        "text": "$3\\frac{1}{12}$",
+        "whyWrong": "Extra $\\frac{1}{12}$ from an addition slip; $\\frac{6}{12} = \\frac{1}{2}$ exactly."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Simplify each fraction before adding: $\\frac{8}{4} = 2$ and $\\frac{6}{12} = \\frac{1}{2}$.",
+      "Now add $\\frac{1}{2} + 2 + \\frac{1}{2}$.",
+      "Use the shortcut: $\\frac{1}{2} + 2 + \\frac{1}{2} = 3$"
+    ],
+    "explanation": "Simplify first: $\\frac{8}{4} = 2$ and $\\frac{6}{12} = \\frac{1}{2}$. Then $\\frac{1}{2} + 2 + \\frac{1}{2} = 3$.",
+    "shortcut": "$\\frac{1}{2} + 2 + \\frac{1}{2} = 3$",
+    "longMethod": "$\\frac{6}{12} + \\frac{24}{12} + \\frac{6}{12} = \\frac{36}{12} = 3$"
+  },
+  {
+    "id": "realism-numerical-38",
+    "category": "numerical",
+    "topic": "Fractions",
+    "question": "Evaluate: $\\frac{3}{4} \\div \\frac{1}{8} = \\_\\_\\_$?",
+    "choices": [
+      {
+        "text": "8",
+        "whyWrong": "8 is $1 \\div \\frac{1}{8}$, forgetting the $\\frac{3}{4}$ numerator."
+      },
+      {
+        "text": "4",
+        "whyWrong": "You divided $8 \\div 2$ instead of multiplying $\\frac{3}{4} \\times 8$."
+      },
+      {
+        "text": "12",
+        "whyWrong": "12 would be $\\frac{3}{2} \\times 8$, not $\\frac{3}{4} \\times 8$."
+      },
+      {
+        "text": "6",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Keep–Change–Flip: multiply by the reciprocal of $\\frac{1}{8}$.",
+      "Compute $\\frac{3}{4} \\times 8$.",
+      "Use the shortcut: Keep–Change–Flip: $\\frac{3}{4} \\times 8 = 6$"
+    ],
+    "explanation": "$\\frac{3}{4} \\div \\frac{1}{8} = \\frac{3}{4} \\times \\frac{8}{1} = \\frac{24}{4} = 6$.",
+    "shortcut": "Keep–Change–Flip: $\\frac{3}{4} \\times 8 = 6$",
+    "longMethod": "$\\frac{3}{4} \\times 8 = \\frac{24}{4} = 6$"
+  },
+  {
+    "id": "realism-numerical-39",
+    "category": "numerical",
+    "topic": "Decimals",
+    "question": "What is the decimal form of $\\frac{3}{4}\\%$?",
+    "choices": [
+      {
+        "text": "0.0075",
+        "whyWrong": ""
+      },
+      {
+        "text": "0.075",
+        "whyWrong": "0.075 is $7.5\\%$, moving the decimal only 1 place instead of 2."
+      },
+      {
+        "text": "0.75",
+        "whyWrong": "0.75 is $\\frac{3}{4}$ without dividing by 100 for the percent sign."
+      },
+      {
+        "text": "0.00075",
+        "whyWrong": "0.00075 moved the decimal 3 places instead of 2."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "First convert $\\frac{3}{4}$ to decimal: $0.75$.",
+      "Percent means divide by 100 (shift decimal left 2 places).",
+      "Use the shortcut: 0.75% → shift left 2 → 0.0075"
+    ],
+    "explanation": "$\\frac{3}{4}\\% = 0.75\\% = \\frac{0.75}{100} = 0.0075$.",
+    "shortcut": "0.75% → shift left 2 → 0.0075",
+    "longMethod": "$0.75 \\div 100 = 0.0075$"
+  },
+  {
+    "id": "realism-numerical-40",
+    "category": "numerical",
+    "topic": "Average",
+    "question": "Cathy scored $85, 87, 90, 95,$ and $100$ in her Math exams. What is her average grade?",
+    "choices": [
+      {
+        "text": "91.40",
+        "whyWrong": ""
+      },
+      {
+        "text": "91.50",
+        "whyWrong": "457 ÷ 5 is 91.40, not 91.50."
+      },
+      {
+        "text": "92",
+        "whyWrong": "92 would require a sum of 460 instead of 457."
+      },
+      {
+        "text": "93.50",
+        "whyWrong": "93.50 is too high; check the sum $85+87+90+95+100=457$."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Sum all 5 scores: $85 + 87 + 90 + 95 + 100 = 457$.",
+      "Divide $457 \\div 5$.",
+      "Use the shortcut: Double 457 = 914, shift decimal left 1 → 91.40"
+    ],
+    "explanation": "Total $= 85 + 87 + 90 + 95 + 100 = 457$. Average $= \\frac{457}{5} = 91.40$.",
+    "shortcut": "Double 457 = 914, shift decimal left 1 → 91.40",
+    "longMethod": "$\\frac{457}{5} = 91.40$"
+  },
+  {
+    "id": "realism-numerical-41",
+    "category": "numerical",
+    "topic": "Distance",
+    "question": "Letty drove at $50\\text{ mph}$ for $2\\text{ hours}$, stopped for lunch, then drove for another $4\\text{ hours}$ at $65\\text{ mph}$ to reach LA. How many miles did she drive in total?",
+    "choices": [
+      {
+        "text": "115 miles",
+        "whyWrong": "115 is $50 + 65$ (sum of speeds, not distances)."
+      },
+      {
+        "text": "360 miles",
+        "whyWrong": ""
+      },
+      {
+        "text": "310 miles",
+        "whyWrong": "Recheck $65 \\times 4 = 260$ and $100 + 260 = 360$."
+      },
+      {
+        "text": "100 miles",
+        "whyWrong": "100 miles is only the first 2-hour segment."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Segment 1: $50 \\times 2 = 100\\text{ miles}$.",
+      "Segment 2: $65 \\times 4 = 260\\text{ miles}$.",
+      "Add $100 + 260$."
+    ],
+    "explanation": "Total distance $= (50 \\times 2) + (65 \\times 4) = 100 + 260 = 360\\text{ miles}$.",
+    "shortcut": "$100 + 260 = 360\\text{ miles}$",
+    "longMethod": "$D_1 = 100$, $D_2 = 260$, $D_{\\text{total}} = 360\\text{ miles}$"
+  },
+  {
+    "id": "realism-numerical-42",
+    "category": "numerical",
+    "topic": "Percentage",
+    "question": "Michelle bought a pair of shoes for Php 2,450 at 20% off. What was the original price?",
+    "choices": [
+      {
+        "text": "Php 3,062.50",
+        "whyWrong": ""
+      },
+      {
+        "text": "Php 3,260.50",
+        "whyWrong": "Digit-swap error; recheck $2,450 \\div 0.80$."
+      },
+      {
+        "text": "Php 3,620.50",
+        "whyWrong": "Digit-swap error; $80\\%$ of 3,620.50 is 2,896.40, not 2,450."
+      },
+      {
+        "text": "Php 3,026.50",
+        "whyWrong": "Digit-swap error; recheck $2,450 \\div 0.80 = 3,062.50$."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "20% off means Php 2,450 is $80\\%$ ($0.80$) of the original price.",
+      "Divide $2,450 \\div 0.80$.",
+      "Use the shortcut: $2,450 \\div 4 = 612.50$ (20%); add to 2,450 → Php 3,062.50"
+    ],
+    "explanation": "Since $0.80 \\times P = 2,450$, the original price is $P = \\frac{2,450}{0.80} = \\text{Php } 3,062.50$.",
+    "shortcut": "$2,450 \\div 4 = 612.50$ (20%); add to 2,450 → Php 3,062.50",
+    "longMethod": "$P = \\frac{2,450}{0.80} = 3,062.50$"
+  },
+  {
+    "id": "realism-analytical-43",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Decibel : sound :: volt : ______",
+    "choices": [
+      {
+        "text": "watts",
+        "whyWrong": "Watt is a unit of power, not the general phenomenon measured by volts."
+      },
+      {
+        "text": "fire",
+        "whyWrong": "Fire is unrelated to electrical voltage."
+      },
+      {
+        "text": "electricity",
+        "whyWrong": ""
+      },
+      {
+        "text": "lightning",
+        "whyWrong": "Lightning is a natural discharge, not the general quantity measured by volts."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Bridge: Decibel is a unit used to measure sound.",
+      "Focus on the key rule for Analogies.",
+      "Use the shortcut: Unit : Quantity → volt : electricity"
+    ],
+    "explanation": "Relationship: [Unit of Measurement] : [Quantity/Phenomenon]. Decibel measures sound; volt measures electricity (electric potential).",
+    "shortcut": "Unit : Quantity → volt : electricity"
+  },
+  {
+    "id": "realism-analytical-44",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Astrology : Astronomy :: Alchemy : _________",
+    "choices": [
+      {
+        "text": "Chemistry",
+        "whyWrong": ""
+      },
+      {
+        "text": "Biology",
+        "whyWrong": "Biology is the study of living organisms, not the successor of alchemy."
+      },
+      {
+        "text": "Physics",
+        "whyWrong": "Physics studies matter and energy, whereas alchemy led to Chemistry."
+      },
+      {
+        "text": "Science",
+        "whyWrong": "\"Science\" is too broad; the exact parallel is Chemistry."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: Astrology is the historical precursor/pseudoscience to Astronomy.",
+      "Focus on the key rule for Analogies.",
+      "Use the shortcut: Precursor : Modern Science → Alchemy : Chemistry"
+    ],
+    "explanation": "Astrology is the ancient precursor to Astronomy; Alchemy is the ancient precursor to Chemistry.",
+    "shortcut": "Precursor : Modern Science → Alchemy : Chemistry"
+  },
+  {
+    "id": "realism-analytical-45",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Census : population :: inventory : __________",
+    "choices": [
+      {
+        "text": "accounting",
+        "whyWrong": "Accounting is a broader financial discipline, not the items counted."
+      },
+      {
+        "text": "merchandise",
+        "whyWrong": ""
+      },
+      {
+        "text": "cost",
+        "whyWrong": "Cost is the price, not the physical stock being counted."
+      },
+      {
+        "text": "list",
+        "whyWrong": "\"List\" is too general compared to merchandise."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Bridge: A census is an official count of a population.",
+      "Focus on the key rule for Analogies.",
+      "Use the shortcut: Official count of → inventory : merchandise"
+    ],
+    "explanation": "A census counts a population; an inventory counts merchandise/stock.",
+    "shortcut": "Official count of → inventory : merchandise"
+  },
+  {
+    "id": "realism-analytical-46",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Hoax : deceive :: filibuster : ______",
+    "choices": [
+      {
+        "text": "delay",
+        "whyWrong": ""
+      },
+      {
+        "text": "refuse",
+        "whyWrong": "A filibuster stalls debate rather than formally refusing a bill."
+      },
+      {
+        "text": "stop",
+        "whyWrong": "A filibuster delays action rather than permanently stopping it."
+      },
+      {
+        "text": "approve",
+        "whyWrong": "A filibuster opposes/stalls legislation rather than approving it."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: The purpose of a hoax is to deceive.",
+      "Focus on the key rule for Analogies.",
+      "Use the shortcut: Purpose → filibuster : delay"
+    ],
+    "explanation": "Relationship: [Tactic] : [Purpose]. A hoax is meant to deceive; a filibuster is a legislative tactic meant to delay action.",
+    "shortcut": "Purpose → filibuster : delay"
+  },
+  {
+    "id": "realism-analytical-47",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Syllabus : course :: agenda : _______",
+    "choices": [
+      {
+        "text": "subject",
+        "whyWrong": "A subject is closer to a course than what an agenda outlines."
+      },
+      {
+        "text": "platform",
+        "whyWrong": "A platform is a political program, not what an agenda outlines."
+      },
+      {
+        "text": "meeting",
+        "whyWrong": ""
+      },
+      {
+        "text": "lesson",
+        "whyWrong": "A lesson is a single class unit, not a meeting."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Bridge: A syllabus is the written outline of a course.",
+      "Focus on the key rule for Analogies.",
+      "Use the shortcut: Outline of → agenda : meeting"
+    ],
+    "explanation": "A syllabus outlines what will be covered in a course; an agenda outlines what will be covered in a meeting.",
+    "shortcut": "Outline of → agenda : meeting"
+  },
+  {
+    "id": "realism-analytical-48",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Archive : manuscript :: arsenal : ________",
+    "choices": [
+      {
+        "text": "soldier",
+        "whyWrong": "Soldiers are housed in barracks, not stored in an arsenal."
+      },
+      {
+        "text": "weapon",
+        "whyWrong": ""
+      },
+      {
+        "text": "castle",
+        "whyWrong": "A castle is a fortress, not the item stored inside an arsenal."
+      },
+      {
+        "text": "king",
+        "whyWrong": "A king is a monarch, not an item stored in an arsenal."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Bridge: An archive is a place that stores manuscripts.",
+      "Focus on the key rule for Analogies.",
+      "Use the shortcut: Storage place → arsenal : weapon"
+    ],
+    "explanation": "Relationship: [Storage Place] : [Stored Item]. An archive stores manuscripts; an arsenal stores weapons.",
+    "shortcut": "Storage place → arsenal : weapon"
+  },
+  {
+    "id": "realism-analytical-49",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Molecule : atoms :: tissue : _______",
+    "choices": [
+      {
+        "text": "organ",
+        "whyWrong": "An organ is a higher level made of tissues (reversed hierarchy)."
+      },
+      {
+        "text": "cells",
+        "whyWrong": ""
+      },
+      {
+        "text": "body",
+        "whyWrong": "The body is the highest level (reversed hierarchy)."
+      },
+      {
+        "text": "neutrons",
+        "whyWrong": "Neutrons are subatomic particles inside atoms, not the units of tissue."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Bridge: A molecule is composed of smaller units called atoms.",
+      "Focus on the key rule for Analogies.",
+      "Use the shortcut: Whole : Building blocks → tissue : cells"
+    ],
+    "explanation": "Relationship: [Whole] : [Basic Building Blocks]. A molecule is made of atoms; a biological tissue is made of cells.",
+    "shortcut": "Whole : Building blocks → tissue : cells"
+  },
+  {
+    "id": "realism-analytical-50",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Eavesdrop : conversation :: trespass : _________",
+    "choices": [
+      {
+        "text": "property",
+        "whyWrong": ""
+      },
+      {
+        "text": "house",
+        "whyWrong": "\"House\" is too narrow; trespassing applies to any private property."
+      },
+      {
+        "text": "land",
+        "whyWrong": "\"Land\" is too narrow compared to general property."
+      },
+      {
+        "text": "assets",
+        "whyWrong": "\"Assets\" refers to financial wealth, not physical entry."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: To eavesdrop is to intrude on a conversation without permission.",
+      "Focus on the key rule for Analogies.",
+      "Use the shortcut: Unauthorized intrusion → trespass : property"
+    ],
+    "explanation": "To eavesdrop is to listen to a conversation without permission; to trespass is to enter property without permission.",
+    "shortcut": "Unauthorized intrusion → trespass : property"
+  }
+]

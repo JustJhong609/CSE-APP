@@ -1,0 +1,1089 @@
+[
+  {
+    "id": "ana-analogy-1",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "ARCHITECT : BLUEPRINT :: COMPOSER : ___",
+    "choices": [
+      {
+        "text": "SCORE",
+        "whyWrong": ""
+      },
+      {
+        "text": "ORCHESTRA",
+        "whyWrong": "An orchestra performs the music; it is not the written plan created by the composer."
+      },
+      {
+        "text": "CONCERT",
+        "whyWrong": "A concert is the event, not the written design."
+      },
+      {
+        "text": "PIANO",
+        "whyWrong": "A piano is an instrument/tool, not the finished plan."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "State the relationship: An architect creates a blueprint as the written plan.",
+      "Apply the same bridge: A composer creates a ___ as the written musical plan.",
+      "A musical score is the written notation of a composition."
+    ],
+    "explanation": "An architect produces a blueprint (written plan for a building); a composer produces a score (written plan for music).",
+    "shortcut": "Bridge: '[Creator] writes a [Plan]' → Composer writes a Score."
+  },
+  {
+    "id": "ana-analogy-2",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "THERMOMETER : TEMPERATURE :: BAROMETER : ___",
+    "choices": [
+      {
+        "text": "ATMOSPHERIC PRESSURE",
+        "whyWrong": ""
+      },
+      {
+        "text": "HUMIDITY",
+        "whyWrong": "Humidity is measured by a hygrometer, not a barometer."
+      },
+      {
+        "text": "WIND SPEED",
+        "whyWrong": "Wind speed is measured by an anemometer."
+      },
+      {
+        "text": "RAINFALL",
+        "whyWrong": "Rainfall is measured by a rain gauge."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: A thermometer is an instrument that measures temperature.",
+      "What weather quantity does a barometer measure?",
+      "Baro- means weight/pressure."
+    ],
+    "explanation": "A thermometer measures temperature; a barometer measures atmospheric pressure.",
+    "shortcut": "Instrument : What it measures → Barometer : Atmospheric Pressure."
+  },
+  {
+    "id": "ana-logic-1",
+    "category": "analytical",
+    "topic": "Logic",
+    "question": "All Civil Service Professional passers are eligible for second-level positions. Marco is a Civil Service Professional passer. Which statement MUST be true?",
+    "choices": [
+      {
+        "text": "Marco is eligible for second-level positions.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Marco is already employed in government.",
+        "whyWrong": "Eligibility does not guarantee current employment."
+      },
+      {
+        "text": "Only Marco is eligible for second-level positions.",
+        "whyWrong": "The premise says 'All passers', not 'Only Marco'."
+      },
+      {
+        "text": "Marco passed the Sub-Professional exam too.",
+        "whyWrong": "Nothing in the premises mentions the Sub-Professional exam."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Use a quick Venn diagram: Passers circle is inside the Eligible circle.",
+      "Marco is inside the Passers circle.",
+      "Therefore, Marco must also be inside the Eligible circle."
+    ],
+    "explanation": "By modus ponens (All A are B; Marco is A → Marco is B), Marco must be eligible for second-level positions.",
+    "shortcut": "All A → B, and X is A, therefore X is B."
+  },
+  {
+    "id": "ana-logic-2",
+    "category": "analytical",
+    "topic": "Logic",
+    "question": "No unverified memo is posted on the bulletin board. Document X is posted on the bulletin board. What MUST be true?",
+    "choices": [
+      {
+        "text": "Document X is verified.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Document X was written by the mayor.",
+        "whyWrong": "The author is never mentioned in the premises."
+      },
+      {
+        "text": "All verified documents are posted.",
+        "whyWrong": "Saying 'no unverified is posted' does not mean every verified one is posted."
+      },
+      {
+        "text": "Document X is confidential.",
+        "whyWrong": "Nothing in the premises mentions confidentiality."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Rewrite: If a document is posted, it cannot be unverified.",
+      "Document X is posted.",
+      "Therefore, Document X must be verified."
+    ],
+    "explanation": "Since no unverified memo is posted and Document X is posted, Document X cannot be unverified—it must be verified.",
+    "shortcut": "No Unverified → Posted means Posted → Verified."
+  },
+  {
+    "id": "ana-assump-1",
+    "category": "analytical",
+    "topic": "Assumptions and Conclusions",
+    "question": "Statement: 'To cut commute times, the city will add 40 dedicated bus lanes next quarter.'\nWhich assumption underlies this plan?",
+    "choices": [
+      {
+        "text": "Dedicated bus lanes will allow buses to move faster and carry commuters more efficiently.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Every resident owns a private car.",
+        "whyWrong": "The plan relies on bus ridership, not private car ownership."
+      },
+      {
+        "text": "The city has zero traffic lights.",
+        "whyWrong": "This is unrelated to the effectiveness of bus lanes."
+      },
+      {
+        "text": "Commuters prefer walking over taking buses.",
+        "whyWrong": "If commuters avoided buses, bus lanes wouldn't cut commute times."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "An assumption is an unstated bridge needed for the plan to work.",
+      "Ask: Why would adding bus lanes cut commute times?",
+      "Because dedicated lanes let buses move faster for commuters."
+    ],
+    "explanation": "The plan assumes that dedicated bus lanes will speed up bus travel enough to reduce overall commute times.",
+    "shortcut": "Negation test: if bus lanes don't speed up buses, the plan fails."
+  },
+  {
+    "id": "ana-abs-1",
+    "category": "analytical",
+    "topic": "Abstract Reasoning",
+    "question": "A square rotates 90° clockwise each step, and a dot inside moves one corner counter-clockwise each step. After 2 steps from Top-Left, where is the dot?",
+    "choices": [
+      {
+        "text": "Bottom-Right",
+        "whyWrong": ""
+      },
+      {
+        "text": "Top-Right",
+        "whyWrong": "Top-Right is 1 step clockwise (or 3 steps counter-clockwise) from Top-Left."
+      },
+      {
+        "text": "Bottom-Left",
+        "whyWrong": "Bottom-Left is only 1 step counter-clockwise from Top-Left."
+      },
+      {
+        "text": "Top-Left",
+        "whyWrong": "Returning to Top-Left takes 4 steps, not 2."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Track only the dot's corner positions: TL → BL → BR → TR.",
+      "Step 1 counter-clockwise from Top-Left goes to Bottom-Left.",
+      "Step 2 counter-clockwise from Bottom-Left goes to Bottom-Right."
+    ],
+    "explanation": "Moving 2 corners counter-clockwise (180°) from Top-Left always lands on the opposite corner: Bottom-Right.",
+    "shortcut": "2 corner steps = 180° = opposite corner (Top-Left ↔ Bottom-Right)."
+  },
+  {
+    "id": "ana-data-1",
+    "category": "analytical",
+    "topic": "Data Interpretation",
+    "question": "Based on the chart, what percentage of the annual total applications was processed in Q4?",
+    "chartData": {
+      "title": "Quarterly Permit Applications Processed",
+      "unit": "applications",
+      "bars": [
+        {
+          "label": "Q1",
+          "value": 200
+        },
+        {
+          "label": "Q2",
+          "value": 250
+        },
+        {
+          "label": "Q3",
+          "value": 300
+        },
+        {
+          "label": "Q4",
+          "value": 450
+        }
+      ]
+    },
+    "choices": [
+      {
+        "text": "37.5%",
+        "whyWrong": ""
+      },
+      {
+        "text": "45%",
+        "whyWrong": "You divided 450 by 1,000 instead of the actual total (1,200)."
+      },
+      {
+        "text": "25%",
+        "whyWrong": "25% would mean all four quarters were equal."
+      },
+      {
+        "text": "33.3%",
+        "whyWrong": "33.3% is 400/1,200, not 450/1,200."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "First sum all four bars: 200 + 250 + 300 + 450.",
+      "Total = 1,200 applications.",
+      "Compute (450 ÷ 1,200) × 100%."
+    ],
+    "explanation": "Annual total = 200 + 250 + 300 + 450 = 1,200. Q4 share = 450 / 1,200 = 3/8 = 37.5%.",
+    "shortcut": "450/1200 = 45/120 = 3/8 = 37.5%."
+  },
+  {
+    "id": "ana-data-2",
+    "category": "analytical",
+    "topic": "Data Interpretation",
+    "question": "According to the chart, by what percent did monthly e-portal users grow from Jan to Apr?",
+    "chartData": {
+      "title": "Monthly E-Portal Users",
+      "unit": "users",
+      "bars": [
+        {
+          "label": "Jan",
+          "value": 400
+        },
+        {
+          "label": "Feb",
+          "value": 480
+        },
+        {
+          "label": "Mar",
+          "value": 520
+        },
+        {
+          "label": "Apr",
+          "value": 600
+        }
+      ]
+    },
+    "choices": [
+      {
+        "text": "50%",
+        "whyWrong": ""
+      },
+      {
+        "text": "33.3%",
+        "whyWrong": "You divided by the Apr value (600) instead of the original Jan value (400)."
+      },
+      {
+        "text": "200%",
+        "whyWrong": "200 is the increase in users, not the percentage increase."
+      },
+      {
+        "text": "40%",
+        "whyWrong": "Recheck (600 − 400) ÷ 400."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Percent increase = (New − Original) ÷ Original × 100%.",
+      "Increase = 600 − 400 = 200 users.",
+      "Compute 200 ÷ 400 = 0.50 = 50%."
+    ],
+    "explanation": "Users grew by 200 from a base of 400. 200 / 400 = 50% growth.",
+    "shortcut": "200 is half of 400 → 50% increase."
+  },
+  {
+    "id": "pdf-ana-sw-1",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Barangay : Captain :: Provincial Government : __________",
+    "choices": [
+      {
+        "text": "Congressmen",
+        "whyWrong": "Congressmen are legislative representatives of districts, not the provincial chief executive."
+      },
+      {
+        "text": "Mayor",
+        "whyWrong": "A Mayor is the chief executive of a city or municipality, not a province."
+      },
+      {
+        "text": "Senator",
+        "whyWrong": "Senators are national legislators elected at large."
+      },
+      {
+        "text": "Governor",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Build the bridge: A Barangay is headed by a Barangay Captain.",
+      "Who is the elected chief executive of a Provincial Government?",
+      "That official is the Governor."
+    ],
+    "explanation": "Relationship: [Local Government Unit] : [Chief Executive]. A Barangay is led by a Captain, and a Provincial Government is led by a Governor.",
+    "shortcut": "LGU : Chief Executive → Province : Governor."
+  },
+  {
+    "id": "pdf-ana-dw-1",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Choose the pair related in the same way as: blend : mix",
+    "choices": [
+      {
+        "text": "blare : whisper",
+        "whyWrong": "Antonym relationship (loud sound vs. soft sound), not synonyms."
+      },
+      {
+        "text": "bleach : whiten",
+        "whyWrong": ""
+      },
+      {
+        "text": "blink : blink",
+        "whyWrong": "Identical word repetition, not a pair of distinct synonyms."
+      },
+      {
+        "text": "bloom : flower",
+        "whyWrong": "Action-to-noun relationship, whereas blend and mix are both synonym verbs."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Identify the bridge: \"blend\" and \"mix\" are synonym verbs.",
+      "Eliminate antonyms (blare : whisper) and non-verb pairs (bloom : flower).",
+      "\"bleach\" and \"whiten\" are both synonym verbs."
+    ],
+    "explanation": "\"Blend\" and \"mix\" are synonyms (both verbs meaning to combine). Likewise, \"bleach\" and \"whiten\" are synonym verbs meaning to make white.",
+    "shortcut": "Bridge: Synonym verbs → bleach : whiten."
+  },
+  {
+    "id": "pdf-ana-ind-5",
+    "category": "analytical",
+    "topic": "Logic",
+    "question": "Discover the principle in the series and find the next term: 10, 17, 26, 37, ___",
+    "choices": [
+      {
+        "text": "48",
+        "whyWrong": "You added +11 again instead of increasing the difference to +13."
+      },
+      {
+        "text": "49",
+        "whyWrong": "You added +12; the differences are consecutive ODD numbers (+7, +9, +11, +13)."
+      },
+      {
+        "text": "50",
+        "whyWrong": ""
+      },
+      {
+        "text": "51",
+        "whyWrong": "You added +14 instead of +13."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Find the differences between consecutive terms: $17-10=7$, $26-17=9$, $37-26=11$.",
+      "The differences increase by $+2$ each time (consecutive odd numbers).",
+      "Next difference is $+13$: compute $37 + 13$."
+    ],
+    "explanation": "The differences are $+7, +9, +11$, so the next difference is $+13$. Thus $37 + 13 = 50$. (Alternatively, $n^2 + 1$: $3^2+1=10$, $4^2+1=17$, $5^2+1=26$, $6^2+1=37$, $7^2+1=50$.)",
+    "shortcut": "Pattern $n^2 + 1$ → $7^2 + 1 = 50$."
+  },
+  {
+    "id": "pdf-ana-abs-15",
+    "category": "analytical",
+    "topic": "Abstract Reasoning",
+    "question": "Look across each row of the 3×3 matrix. Which tile logically replaces the question mark (?) in the bottom-right corner?",
+    "svgDiagram": "<svg viewBox=\"0 0 210 210\" width=\"190\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"5\" y=\"5\" width=\"200\" height=\"200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"71.6\" y1=\"5\" x2=\"71.6\" y2=\"205\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"138.3\" y1=\"5\" x2=\"138.3\" y2=\"205\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"5\" y1=\"71.6\" x2=\"205\" y2=\"71.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"5\" y1=\"138.3\" x2=\"205\" y2=\"138.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <!-- Row 1: Big Circle | Small Circle | Big Circle + Small Circle -->\n      <circle cx=\"38\" cy=\"38\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <circle cx=\"105\" cy=\"38\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <circle cx=\"172\" cy=\"38\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <circle cx=\"172\" cy=\"38\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <!-- Row 2: Square | Diamond | Square + Diamond -->\n      <rect x=\"18\" y=\"85\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <polygon points=\"105,88 122,105 105,122 88,105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <rect x=\"152\" y=\"85\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <polygon points=\"172,88 189,105 172,122 155,105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <!-- Row 3: Square+BigCircle | Diamond+SmallCircle | ? -->\n      <rect x=\"18\" y=\"152\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <circle cx=\"38\" cy=\"172\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <polygon points=\"105,155 122,172 105,189 88,172\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <circle cx=\"105\" cy=\"172\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"800\" fill=\"var(--color-primary)\">?</text>\n    </svg>",
+    "choices": [
+      {
+        "text": "Square + Diamond + Small Circle",
+        "whyWrong": "Missing the large circle from column 1 of row 3.",
+        "svgDiagram": "<svg viewBox=\"0 0 56 56\" width=\"46\" height=\"46\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"28,10 46,28 28,46 10,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"28\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "Square + Big Circle + Diamond",
+        "whyWrong": "Missing the small center circle from column 2 of row 3.",
+        "svgDiagram": "<svg viewBox=\"0 0 56 56\" width=\"46\" height=\"46\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"28\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"28,10 46,28 28,46 10,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "Square + Big Circle + Small Circle",
+        "whyWrong": "Missing the diamond from column 2 of row 3.",
+        "svgDiagram": "<svg viewBox=\"0 0 56 56\" width=\"46\" height=\"46\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"28\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"28\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "Square + Big Circle + Diamond + Small Circle",
+        "whyWrong": "",
+        "svgDiagram": "<svg viewBox=\"0 0 56 56\" width=\"46\" height=\"46\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"28\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"28,10 46,28 28,46 10,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"28\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Look at Row 1: Column 1 (big circle) + Column 2 (small circle) = Column 3 (both combined).",
+      "Check Row 2: Square + Diamond = Square with Diamond inside.",
+      "Apply the same superposition rule to Row 3: combine ALL four shapes."
+    ],
+    "explanation": "In each row, Column 3 is formed by superimposing Column 1 and Column 2. Combining Row 3 Col 1 (square + big circle) and Col 2 (diamond + small circle) yields all four shapes nested together.",
+    "shortcut": "Row rule: Col 1 + Col 2 = Col 3 (superposition)."
+  },
+  {
+    "id": "pdf-ana-abs-17",
+    "category": "analytical",
+    "topic": "Abstract Reasoning",
+    "question": "Study the 3×3 number grid below. Which number logically replaces the question mark (?)?",
+    "svgDiagram": "<svg viewBox=\"0 0 180 180\" width=\"170\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"6\" y=\"6\" width=\"168\" height=\"168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"62\" y1=\"6\" x2=\"62\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"118\" y1=\"6\" x2=\"118\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"62\" x2=\"174\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"118\" x2=\"174\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <text x=\"34\" y=\"42\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"currentColor\">12</text>\n      <text x=\"90\" y=\"42\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"currentColor\">6</text>\n      <text x=\"146\" y=\"42\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"currentColor\">2</text>\n      <text x=\"34\" y=\"98\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"currentColor\">4</text>\n      <text x=\"90\" y=\"98\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"currentColor\">4</text>\n      <text x=\"146\" y=\"98\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"currentColor\">1</text>\n      <text x=\"34\" y=\"154\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"currentColor\">4</text>\n      <text x=\"90\" y=\"154\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"currentColor\">2</text>\n      <text x=\"146\" y=\"154\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"800\" fill=\"var(--color-primary)\">?</text>\n    </svg>",
+    "choices": [
+      {
+        "text": "1",
+        "whyWrong": "1 would require $4 \\div 4$, not $4 \\div 2$."
+      },
+      {
+        "text": "2",
+        "whyWrong": ""
+      },
+      {
+        "text": "4",
+        "whyWrong": "You multiplied or kept the first column value instead of dividing Col 1 by Col 2."
+      },
+      {
+        "text": "6",
+        "whyWrong": "You added $4 + 2$ instead of dividing $4 \\div 2$."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Check Row 1: how do 12 and 6 produce 2?",
+      "Check Row 2: $4 \\div 4 = 1$.",
+      "Apply the same division rule to Row 3: $4 \\div 2$."
+    ],
+    "explanation": "In every row, Column 1 divided by Column 2 equals Column 3: Row 1 ($12 \\div 6 = 2$), Row 2 ($4 \\div 4 = 1$), so Row 3 is $4 \\div 2 = 2$.",
+    "shortcut": "Row rule: $\\text{Col } 1 \\div \\text{Col } 2 = \\text{Col } 3$ → $4 \\div 2 = 2$."
+  },
+  {
+    "id": "pdf-ana-sw-2",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Confucius : China :: Mahatma Gandhi : ________",
+    "choices": [
+      {
+        "text": "India",
+        "whyWrong": ""
+      },
+      {
+        "text": "Japan",
+        "whyWrong": "Gandhi was the leader of India’s independence movement, not Japan."
+      },
+      {
+        "text": "Africa",
+        "whyWrong": "Although Gandhi worked in South Africa early in his career, his homeland and nation is India."
+      },
+      {
+        "text": "Philippines",
+        "whyWrong": "Gandhi is an Indian national figure, not Filipino."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: Confucius is a revered philosopher/figure of China.",
+      "Which country is Mahatma Gandhi famously associated with?",
+      "Pick India."
+    ],
+    "explanation": "Relationship: [Historical Figure] : [Country]. Confucius is from China; Mahatma Gandhi is from India.",
+    "shortcut": "Figure : Country → Gandhi : India."
+  },
+  {
+    "id": "pdf-ana-sw-3",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "BIR : Taxes :: DPWH : ____________",
+    "choices": [
+      {
+        "text": "Public Roads",
+        "whyWrong": ""
+      },
+      {
+        "text": "Houses",
+        "whyWrong": "Housing is handled by DHSUD/NHA, not primarily DPWH."
+      },
+      {
+        "text": "Traffic",
+        "whyWrong": "Traffic management is handled by MMDA/LTO/LGUs."
+      },
+      {
+        "text": "Churches",
+        "whyWrong": "Churches are private religious institutions, not built by DPWH."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: BIR (Bureau of Internal Revenue) is the Philippine agency responsible for Taxes.",
+      "DPWH stands for Department of Public Works and Highways.",
+      "It is responsible for Public Roads and highways."
+    ],
+    "explanation": "Relationship: [Philippine Government Agency] : [Primary Responsibility]. BIR collects taxes; DPWH builds and maintains public roads and highways.",
+    "shortcut": "DPWH = Public Works & Highways → Public Roads."
+  },
+  {
+    "id": "pdf-ana-sw-6",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Presidential : President :: Parliamentary : __________",
+    "choices": [
+      {
+        "text": "Prime Minister",
+        "whyWrong": ""
+      },
+      {
+        "text": "King",
+        "whyWrong": "A King is the head of a monarchy, not specifically the head of government in a parliamentary system."
+      },
+      {
+        "text": "House Speaker",
+        "whyWrong": "A House Speaker presides over the lower chamber, not the head of government."
+      },
+      {
+        "text": "Cardinal",
+        "whyWrong": "A Cardinal is a church official, not a head of government."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: A Presidential system is led by a President.",
+      "Who leads the government in a Parliamentary system?",
+      "The Prime Minister."
+    ],
+    "explanation": "Relationship: [System of Government] : [Head of Government]. Presidential → President; Parliamentary → Prime Minister.",
+    "shortcut": "Parliamentary head of government = Prime Minister."
+  },
+  {
+    "id": "pdf-ana-sw-13",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Stalagmite : Floor :: Stalactite : ______",
+    "choices": [
+      {
+        "text": "Wall",
+        "whyWrong": "Stalactites hang downward from the top of a cave, not sideways from walls."
+      },
+      {
+        "text": "Ceiling",
+        "whyWrong": ""
+      },
+      {
+        "text": "Mouth",
+        "whyWrong": "The cave mouth is the entrance, not where stalactites form."
+      },
+      {
+        "text": "Window",
+        "whyWrong": "Caves do not have windows."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Memory trick: stalaGmite has a G for Ground (Floor).",
+      "stalaCtite has a C for Ceiling!",
+      "Pick Ceiling."
+    ],
+    "explanation": "A stalagmite rises from the cave floor; a stalactite hangs from the cave ceiling.",
+    "shortcut": "stalaGmite = Ground | stalaCtite = Ceiling."
+  },
+  {
+    "id": "pdf-ana-sw-32",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "nearsighted : myopia :: farsighted : ___________",
+    "choices": [
+      {
+        "text": "hyperopia",
+        "whyWrong": ""
+      },
+      {
+        "text": "squint",
+        "whyWrong": "Squinting is an action of narrowing the eyes, not the medical term for farsightedness."
+      },
+      {
+        "text": "double-vision",
+        "whyWrong": "Double-vision is diplopia, not farsightedness."
+      },
+      {
+        "text": "blink",
+        "whyWrong": "Blinking is closing and opening the eyelids."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: The medical term for nearsightedness is myopia.",
+      "What is the medical term for farsightedness?",
+      "Hyperopia (hyper- = beyond/far)."
+    ],
+    "explanation": "Relationship: [Common Vision Condition] : [Medical Term]. Nearsightedness is myopia; farsightedness is hyperopia.",
+    "shortcut": "Nearsighted = myopia | Farsighted = hyperopia."
+  },
+  {
+    "id": "pdf-ana-dw-6",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Choose the pair related in the same way as: goat : kid",
+    "choices": [
+      {
+        "text": "bear : cub",
+        "whyWrong": ""
+      },
+      {
+        "text": "chicken : hen",
+        "whyWrong": "A hen is an adult female chicken, not a baby chicken (chick)."
+      },
+      {
+        "text": "dog : Dalmatian",
+        "whyWrong": "Animal : breed relationship, not adult : offspring."
+      },
+      {
+        "text": "tiger : tigress",
+        "whyWrong": "Male : female relationship, not adult : young."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Bridge: A kid is the young (offspring) of a goat.",
+      "Eliminate gender pairs (tiger:tigress, chicken:hen) and breed pairs (dog:Dalmatian).",
+      "A cub is the young of a bear."
+    ],
+    "explanation": "Relationship: [Adult Animal] : [Young/Offspring]. A young goat is a kid; a young bear is a cub.",
+    "shortcut": "Adult : Young → bear : cub."
+  },
+  {
+    "id": "pdf-ana-dw-8",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Choose the pair related in the same way as: dog : kennel",
+    "choices": [
+      {
+        "text": "whale : pond",
+        "whyWrong": "Whales live in oceans, not ponds."
+      },
+      {
+        "text": "socks : feet",
+        "whyWrong": "Clothing : body part, not animal : shelter."
+      },
+      {
+        "text": "pig : sty",
+        "whyWrong": ""
+      },
+      {
+        "text": "eagle : barn",
+        "whyWrong": "Eagles live in nests (aeries), not barns."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Bridge: A kennel is the shelter/enclosure for a dog.",
+      "Which choice pairs an animal with its exact shelter?",
+      "A pig lives in a sty."
+    ],
+    "explanation": "Relationship: [Animal] : [Shelter/Pen]. A dog is kept in a kennel; a pig is kept in a sty.",
+    "shortcut": "Animal : Shelter → pig : sty."
+  },
+  {
+    "id": "pdf-ana-dw-12",
+    "category": "analytical",
+    "topic": "Analogies",
+    "question": "Choose the pair related in the same way as: tiny : microscopic",
+    "choices": [
+      {
+        "text": "uproar : laughter",
+        "whyWrong": "Reversed/mismatched intensity; uproar is more intense than laughter."
+      },
+      {
+        "text": "large : mammoth",
+        "whyWrong": ""
+      },
+      {
+        "text": "argument : meeting",
+        "whyWrong": "An argument can happen in a meeting, not a degree-of-intensity pair."
+      },
+      {
+        "text": "storm : weather",
+        "whyWrong": "Specific type : general category, not mild : extreme."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Bridge: \"microscopic\" is an extreme degree of \"tiny\".",
+      "Look for [Mild adjective] : [Extreme adjective] in the same order.",
+      "\"mammoth\" is an extreme degree of \"large\"."
+    ],
+    "explanation": "Relationship: [Degree of Intensity — Mild : Extreme]. Microscopic is extremely tiny; mammoth is extremely large.",
+    "shortcut": "Mild : Extreme → large : mammoth."
+  },
+  {
+    "id": "pdf-ana-ind-6",
+    "category": "analytical",
+    "topic": "Logic",
+    "question": "Find the next number in the series: 37, 50, 65, 82, ___",
+    "choices": [
+      {
+        "text": "98",
+        "whyWrong": "You added +16 instead of +19."
+      },
+      {
+        "text": "99",
+        "whyWrong": "You added +17 again instead of increasing the difference by +2."
+      },
+      {
+        "text": "100",
+        "whyWrong": "You added +18; the differences are odd numbers (+13, +15, +17, +19)."
+      },
+      {
+        "text": "101",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Find the differences: $50-37=13$, $65-50=15$, $82-65=17$.",
+      "Differences increase by $+2$ each step.",
+      "Next difference is $+19$: $82 + 19 = 101$."
+    ],
+    "explanation": "The differences are consecutive odd numbers ($+13, +15, +17$), so the next difference is $+19$: $82 + 19 = 101$. (Also $n^2 + 1$ for $n = 6, 7, 8, 9, 10$.)",
+    "shortcut": "$10^2 + 1 = 101$."
+  },
+  {
+    "id": "pdf-ana-ind-8",
+    "category": "analytical",
+    "topic": "Logic",
+    "question": "Find the next pair in the letter series: AB, EF, IJ, MN, ___",
+    "choices": [
+      {
+        "text": "OP",
+        "whyWrong": "You did not skip 2 letters (O, P) between pairs."
+      },
+      {
+        "text": "PQ",
+        "whyWrong": "You only skipped 1 letter (O) instead of 2 letters (O, P)."
+      },
+      {
+        "text": "QR",
+        "whyWrong": ""
+      },
+      {
+        "text": "RS",
+        "whyWrong": "You skipped 3 letters (O, P, Q) instead of 2."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Notice the skipped letters between pairs: AB (skip CD) EF (skip GH) IJ (skip KL) MN.",
+      "Skip the next 2 letters after N: skip O and P.",
+      "The next consecutive pair is QR."
+    ],
+    "explanation": "Each term takes 2 consecutive letters and skips the next 2 letters: AB, (CD), EF, (GH), IJ, (KL), MN, (OP), QR.",
+    "shortcut": "Take 2, skip 2 → skip OP → QR."
+  },
+  {
+    "id": "pdf-ana-ind-13",
+    "category": "analytical",
+    "topic": "Logic",
+    "question": "Find the next number in the series: 6, 12, 36, 72, 216, ___",
+    "choices": [
+      {
+        "text": "250",
+        "whyWrong": "This uses addition instead of the alternating multiplication rule."
+      },
+      {
+        "text": "300",
+        "whyWrong": "Check the ratios: $\\times 2, \\times 3, \\times 2, \\times 3, \\dots$"
+      },
+      {
+        "text": "400",
+        "whyWrong": "Recheck $216 \\times 2$."
+      },
+      {
+        "text": "432",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Check the ratios between consecutive terms: $12\\div 6 = 2$, $36\\div 12 = 3$, $72\\div 36 = 2$, $216\\div 72 = 3$.",
+      "The pattern alternates $\\times 2$ and $\\times 3$.",
+      "Next step is $\\times 2$: compute $216 \\times 2$."
+    ],
+    "explanation": "The series alternates multiplying by 2 and multiplying by 3: $6 \\xrightarrow{\\times 2} 12 \\xrightarrow{\\times 3} 36 \\xrightarrow{\\times 2} 72 \\xrightarrow{\\times 3} 216 \\xrightarrow{\\times 2} 432$.",
+    "shortcut": "Alternating $\\times 2, \\times 3$ → $216 \\times 2 = 432$."
+  },
+  {
+    "id": "pdf-ana-ind-29",
+    "category": "analytical",
+    "topic": "Logic",
+    "question": "Find the next pair in the series: AZ, BY, CX, DW, EV, ___",
+    "choices": [
+      {
+        "text": "GT",
+        "whyWrong": "GT skips the pair FU (F is the 6th letter, right after E)."
+      },
+      {
+        "text": "FU",
+        "whyWrong": ""
+      },
+      {
+        "text": "HS",
+        "whyWrong": "HS skips two pairs (FU and GT)."
+      },
+      {
+        "text": "IR",
+        "whyWrong": "IR is three steps ahead of EV."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "First letters move forward: A, B, C, D, E, ... → F.",
+      "Second letters move backward: Z, Y, X, W, V, ... → U.",
+      "Combine them: FU."
+    ],
+    "explanation": "The first letter advances $+1$ (A→B→C→D→E→F) while the second letter moves $-1$ from Z (Z→Y→X→W→V→U), giving FU.",
+    "shortcut": "1st letter $+1$ (F), 2nd letter $-1$ (U) → FU."
+  },
+  {
+    "id": "pdf-ana-abs-9",
+    "category": "analytical",
+    "topic": "Abstract Reasoning",
+    "question": "Look across each row of the 3×3 circle-dot grid. Which tile replaces the question mark (?)?",
+    "svgDiagram": "<svg viewBox=\"0 0 180 180\" width=\"170\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"6\" y=\"6\" width=\"168\" height=\"168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"62\" y1=\"6\" x2=\"62\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"118\" y1=\"6\" x2=\"118\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"62\" x2=\"174\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"118\" x2=\"174\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <!-- Row 1: 2 circles | 2 circles | 1 circle -->\n      <circle cx=\"24\" cy=\"24\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"34\" cy=\"42\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"80\" cy=\"28\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"100\" cy=\"28\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"136\" cy=\"28\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <!-- Row 2: 2 circles | 3 circles | 2 circles -->\n      <circle cx=\"24\" cy=\"80\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"34\" cy=\"98\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"80\" cy=\"80\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"100\" cy=\"80\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"90\" cy=\"98\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"136\" cy=\"80\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"146\" cy=\"98\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <!-- Row 3: 3 circles | 2 circles | ? -->\n      <circle cx=\"24\" cy=\"136\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"44\" cy=\"136\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"34\" cy=\"154\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"80\" cy=\"136\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <circle cx=\"100\" cy=\"136\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <text x=\"146\" y=\"154\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"var(--color-primary)\">?</text>\n    </svg>",
+    "choices": [
+      {
+        "text": "1 small circle",
+        "whyWrong": "In Row 3, the common elements between Col 1 (2 small + 1 large) and Col 2 (2 small) are BOTH small circles, not just 1.",
+        "svgDiagram": "<svg viewBox=\"0 0 50 50\" width=\"42\" height=\"42\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"25\" cy=\"25\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "1 small + 1 large circle",
+        "whyWrong": "Column 2 of Row 3 does NOT have a large circle, so it is not shared by both tiles.",
+        "svgDiagram": "<svg viewBox=\"0 0 50 50\" width=\"42\" height=\"42\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"18\" cy=\"30\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"18\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "2 small circles",
+        "whyWrong": "",
+        "svgDiagram": "<svg viewBox=\"0 0 50 50\" width=\"42\" height=\"42\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"16\" cy=\"25\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"25\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "2 small + 1 large circle",
+        "whyWrong": "That is the union (all circles) instead of the intersection (common circles).",
+        "svgDiagram": "<svg viewBox=\"0 0 50 50\" width=\"42\" height=\"42\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"15\" cy=\"32\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"32\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"16\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Compare Col 1 and Col 2 in Row 1: only 1 small circle appears in BOTH → Col 3 has 1 small circle.",
+      "Check Row 2: 1 small + 1 large circle appear in BOTH Col 1 and Col 2 → Col 3 keeps those two.",
+      "In Row 3, what circles appear in BOTH Col 1 and Col 2?"
+    ],
+    "explanation": "Row rule (Intersection): Column 3 keeps only the circles that appear in BOTH Column 1 and Column 2. In Row 3, both tiles share the 2 small circles.",
+    "shortcut": "Row rule = Intersection (keep only what is common to Col 1 & Col 2)."
+  },
+  {
+    "id": "pdf-ana-abs-11",
+    "category": "analytical",
+    "topic": "Abstract Reasoning",
+    "question": "Study the dot counts in each row of the 3×3 matrix. Which tile fits the question mark (?)?",
+    "svgDiagram": "<svg viewBox=\"0 0 180 180\" width=\"170\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"6\" y=\"6\" width=\"168\" height=\"168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"62\" y1=\"6\" x2=\"62\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"118\" y1=\"6\" x2=\"118\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"62\" x2=\"174\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"118\" x2=\"174\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <!-- Row 1: 5 dots | 4 dots | 4 dots (or col sum / subtraction: 5 - 3 = 2) -->\n      <circle cx=\"20\" cy=\"20\" r=\"3\" fill=\"currentColor\"/><circle cx=\"48\" cy=\"20\" r=\"3\" fill=\"currentColor\"/><circle cx=\"34\" cy=\"34\" r=\"3\" fill=\"currentColor\"/><circle cx=\"20\" cy=\"48\" r=\"3\" fill=\"currentColor\"/><circle cx=\"48\" cy=\"48\" r=\"3\" fill=\"currentColor\"/>\n      <circle cx=\"76\" cy=\"20\" r=\"3\" fill=\"currentColor\"/><circle cx=\"104\" cy=\"20\" r=\"3\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"48\" r=\"3\" fill=\"currentColor\"/><circle cx=\"104\" cy=\"48\" r=\"3\" fill=\"currentColor\"/>\n      <circle cx=\"132\" cy=\"20\" r=\"3\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"20\" r=\"3\" fill=\"currentColor\"/><circle cx=\"132\" cy=\"48\" r=\"3\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"48\" r=\"3\" fill=\"currentColor\"/>\n      <!-- Row 2: 3 dots | 2 dots | 2 dots -->\n      <circle cx=\"20\" cy=\"76\" r=\"3\" fill=\"currentColor\"/><circle cx=\"34\" cy=\"90\" r=\"3\" fill=\"currentColor\"/><circle cx=\"48\" cy=\"104\" r=\"3\" fill=\"currentColor\"/>\n      <circle cx=\"104\" cy=\"76\" r=\"3\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"104\" r=\"3\" fill=\"currentColor\"/>\n      <circle cx=\"132\" cy=\"76\" r=\"3\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"104\" r=\"3\" fill=\"currentColor\"/>\n      <!-- Row 3: 2 dots | 2 dots | ? -->\n      <circle cx=\"48\" cy=\"132\" r=\"3\" fill=\"currentColor\"/><circle cx=\"20\" cy=\"160\" r=\"3\" fill=\"currentColor\"/>\n      <circle cx=\"90\" cy=\"146\" r=\"3\" fill=\"currentColor\"/>\n      <text x=\"146\" y=\"154\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"var(--color-primary)\">?</text>\n    </svg>",
+    "choices": [
+      {
+        "text": "4 dots (corners)",
+        "whyWrong": "Column 3 decreases from 4 → 2 → 2, not back up to 4."
+      },
+      {
+        "text": "3 dots (diagonal)",
+        "whyWrong": "Row 1 minus Row 2 in Column 3 is $4 - 2 = 2$ dots, not 3."
+      },
+      {
+        "text": "2 dots (opposite corners)",
+        "whyWrong": ""
+      },
+      {
+        "text": "1 dot (center)",
+        "whyWrong": "Column 3 follows $4 - 2 = 2$ (just like Col 1: $5 - 3 = 2$), not 1."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Check Column 1 vertically: Row 1 (5 dots) − Row 2 (3 dots) = Row 3 (2 dots).",
+      "Check Column 3 vertically: Row 1 has 4 dots, Row 2 has 2 dots.",
+      "Subtract: $4 - 2 = 2$ dots."
+    ],
+    "explanation": "Looking down each column, Row 1 minus Row 2 equals Row 3: Col 1 ($5 - 3 = 2$), Col 3 ($4 - 2 = 2$ dots).",
+    "shortcut": "Column subtraction: $4 - 2 = 2$ dots."
+  },
+  {
+    "id": "pdf-ana-abs-12",
+    "category": "analytical",
+    "topic": "Abstract Reasoning",
+    "question": "Look down each column of the 3×3 figure grid. Which figure logically replaces the question mark (?)?",
+    "svgDiagram": "<svg viewBox=\"0 0 180 180\" width=\"170\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"6\" y=\"6\" width=\"168\" height=\"168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"62\" y1=\"6\" x2=\"62\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"118\" y1=\"6\" x2=\"118\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"62\" x2=\"174\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"118\" x2=\"174\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <!-- Row 1: Circle+V | Circle+Plus | HalfCircle+H -->\n      <circle cx=\"34\" cy=\"34\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"34\" y1=\"16\" x2=\"34\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <circle cx=\"90\" cy=\"34\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"90\" y1=\"16\" x2=\"90\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"72\" y1=\"34\" x2=\"108\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <path d=\"M146,16 A18,18 0 0,1 146,52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"128\" y1=\"34\" x2=\"164\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <!-- Row 2: Plus | H-line | V-line -->\n      <line x1=\"34\" y1=\"72\" x2=\"34\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"90\" x2=\"52\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"72\" y1=\"90\" x2=\"108\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"146\" y1=\"72\" x2=\"146\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <!-- Row 3: Circle+Plus | H-line | ? -->\n      <circle cx=\"34\" cy=\"146\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"34\" y1=\"128\" x2=\"34\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"16\" y1=\"146\" x2=\"52\" y2=\"146\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"72\" y1=\"146\" x2=\"108\" y2=\"146\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <text x=\"146\" y=\"154\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"var(--color-primary)\">?</text>\n    </svg>",
+    "choices": [
+      {
+        "text": "Half circle + horizontal line",
+        "whyWrong": "In Row 3, subtracting the horizontal line (Col 2) from Circle + Plus (Col 1) leaves Circle + Vertical line.",
+        "svgDiagram": "<svg viewBox=\"0 0 50 50\" width=\"42\" height=\"42\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M25,8 A17,17 0 0,1 25,42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"8\" y1=\"25\" x2=\"42\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "Circle + vertical line",
+        "whyWrong": "",
+        "svgDiagram": "<svg viewBox=\"0 0 50 50\" width=\"42\" height=\"42\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"25\" cy=\"25\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"25\" y1=\"8\" x2=\"25\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "Empty circle",
+        "whyWrong": "Only the horizontal line was removed, so the vertical line must remain.",
+        "svgDiagram": "<svg viewBox=\"0 0 50 50\" width=\"42\" height=\"42\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"25\" cy=\"25\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "text": "Plus sign only",
+        "whyWrong": "The outer circle was not in Col 2, so it is NOT subtracted.",
+        "svgDiagram": "<svg viewBox=\"0 0 50 50\" width=\"42\" height=\"42\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"25\" y1=\"8\" x2=\"25\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"8\" y1=\"25\" x2=\"42\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Check Row 2: Plus (Col 1) minus Horizontal line (Col 2) = Vertical line (Col 3).",
+      "Apply the same subtraction rule to Row 3: Col 1 is Circle + Plus, Col 2 is Horizontal line.",
+      "Remove the horizontal line from Circle + Plus → Circle + Vertical line."
+    ],
+    "explanation": "Row subtraction rule: removing the elements of Column 2 from Column 1 leaves Column 3. Removing the horizontal line from (Circle + Plus) leaves (Circle + Vertical line).",
+    "shortcut": "Row rule: Col 1 − Col 2 = Col 3 → Circle + Vertical line."
+  },
+  {
+    "id": "pdf-ds-2",
+    "category": "analytical",
+    "topic": "Data Interpretation",
+    "question": "Data Sufficiency: A real estate broker received a commission of 8% of the selling price of a property. What was the selling price?\n(1) The selling price minus the commission was Php 9,200,000.\n(2) The selling price was 250% of the original purchase price of Php 4,000,000.",
+    "choices": [
+      {
+        "text": "Statement (1) ALONE is sufficient, but (2) alone is not.",
+        "whyWrong": "Statement (2) alone also directly gives $2.50 \\times 4,000,000 = \\text{Php } 10,000,000$."
+      },
+      {
+        "text": "Statement (2) ALONE is sufficient, but (1) alone is not.",
+        "whyWrong": "Statement (1) alone also gives $0.92S = 9,200,000 \\Rightarrow S = \\text{Php } 10,000,000$."
+      },
+      {
+        "text": "BOTH statements TOGETHER are sufficient, but NEITHER alone is.",
+        "whyWrong": "You do not need both; each statement independently solves for the selling price."
+      },
+      {
+        "text": "EACH statement ALONE is sufficient.",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Test Statement (1) alone: $S - 0.08S = 0.92S = 9,200,000$ → solvable for $S$!",
+      "Test Statement (2) alone: $S = 250\\% \\times 4,000,000 = 10,000,000$ → solvable for $S$!",
+      "Since both work independently, EACH statement ALONE is sufficient."
+    ],
+    "explanation": "Statement (1) gives $0.92S = 9,200,000 \\Rightarrow S = 10,000,000$. Statement (2) gives $S = 2.5 \\times 4,000,000 = 10,000,000$. Each statement alone is sufficient.",
+    "shortcut": "Check (1) alone (yes) + (2) alone (yes) → Each ALONE is sufficient."
+  },
+  {
+    "id": "pdf-ds-3",
+    "category": "analytical",
+    "topic": "Data Interpretation",
+    "question": "Data Sufficiency: Cherry and Keanna sold a total of 168 raffle tickets. How many tickets did Cherry sell?\n(1) Keanna sold 60% as many raffle tickets as Cherry.\n(2) Keanna sold 8% of all the raffle tickets sold by the entire club.",
+    "choices": [
+      {
+        "text": "Statement (1) ALONE is sufficient, but (2) alone is not.",
+        "whyWrong": ""
+      },
+      {
+        "text": "Statement (2) ALONE is sufficient, but (1) alone is not.",
+        "whyWrong": "We do not know the total tickets sold by the ENTIRE club, so 8% of an unknown total is not sufficient."
+      },
+      {
+        "text": "BOTH statements TOGETHER are sufficient, but NEITHER alone is.",
+        "whyWrong": "Statement (1) alone already gives $C + 0.6C = 168$, which uniquely solves for $C$."
+      },
+      {
+        "text": "EACH statement ALONE is sufficient.",
+        "whyWrong": "Statement (2) introduces an unknown club total, so it is not sufficient."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "From the prompt: $C + K = 168$.",
+      "Statement (1) gives $K = 0.6C$, so $1.6C = 168 \\Rightarrow C = 105$ (sufficient!).",
+      "Statement (2) refers to \"all tickets sold by the club\", whose total is unknown (not sufficient)."
+    ],
+    "explanation": "Using Statement (1) with $C + K = 168$ gives $C + 0.6C = 168 \\Rightarrow C = 105$. Statement (2) cannot be solved because the club’s overall total is not given.",
+    "shortcut": "(1) gives 2 equations, 2 unknowns (sufficient); (2) adds a 3rd unknown (not sufficient)."
+  },
+  {
+    "id": "pdf-ds-8",
+    "category": "analytical",
+    "topic": "Data Interpretation",
+    "question": "Data Sufficiency: What number is $24\\%$ of $x$?\n(1) $16$ is $8\\%$ of $x$.\n(2) $\\frac{1}{8}$ of $x$ is $1,600$.",
+    "choices": [
+      {
+        "text": "Statement (1) ALONE is sufficient, but (2) alone is not.",
+        "whyWrong": "Statement (2) also uniquely determines $x = 1,600 \\times 8 = 12,800$."
+      },
+      {
+        "text": "Statement (2) ALONE is sufficient, but (1) alone is not.",
+        "whyWrong": "Statement (1) also uniquely determines $x = 16 \\div 0.08 = 200$ (or $24\\% = 3 \\times 8\\% = 48$)."
+      },
+      {
+        "text": "BOTH statements TOGETHER are sufficient, but NEITHER alone is.",
+        "whyWrong": "You do not need both statements; each one alone gives a unique value for $x$."
+      },
+      {
+        "text": "EACH statement ALONE is sufficient.",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "To find $24\\%$ of $x$, we only need to find $x$.",
+      "Statement (1) gives $0.08x = 16$ (solvable for $x$).",
+      "Statement (2) gives $\\frac{1}{8}x = 1,600$ (solvable for $x$)."
+    ],
+    "explanation": "Each statement gives a single linear equation in $x$, allowing us to compute $24\\%$ of $x$ independently. Therefore, EACH statement ALONE is sufficient.",
+    "shortcut": "One linear equation in $x$ in (1) AND in (2) → Each ALONE is sufficient."
+  },
+  {
+    "id": "pdf-ana-abs-16",
+    "category": "analytical",
+    "topic": "Abstract Reasoning",
+    "question": "Look across each row of the 3×3 polygon grid. Which tile logically replaces the question mark (?)?",
+    "svgDiagram": "<svg viewBox=\"0 0 180 180\" width=\"170\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"6\" y=\"6\" width=\"168\" height=\"168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <line x1=\"62\" y1=\"6\" x2=\"62\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"118\" y1=\"6\" x2=\"118\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"62\" x2=\"174\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <line x1=\"6\" y1=\"118\" x2=\"174\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <!-- Row 1: Up Triangle | Down Triangle | Star of David (both overlaid) -->\n      <polygon points=\"34,18 48,46 20,46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <polygon points=\"90,46 104,18 76,18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <polygon points=\"146,18 160,44 132,44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <polygon points=\"146,48 160,22 132,22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <!-- Row 2: Diamond | Square | 8-point overlaid -->\n      <polygon points=\"34,72 52,90 34,108 16,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <rect x=\"74\" y=\"74\" width=\"32\" height=\"32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <polygon points=\"146,72 164,90 146,108 128,90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <rect x=\"132\" y=\"76\" width=\"28\" height=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n      <!-- Row 3: Up Pentagon | Down Pentagon | ? -->\n      <polygon points=\"34,126 50,138 44,160 24,160 18,138\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <polygon points=\"90,162 106,150 100,128 80,128 74,150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n      <text x=\"146\" y=\"154\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"var(--color-primary)\">?</text>\n    </svg>",
+    "choices": [
+      {
+        "text": "Triangle inside a square",
+        "whyWrong": "Row 3 uses pentagons, not triangles or squares."
+      },
+      {
+        "text": "Up-pentagon + Down-pentagon overlaid (10-point star)",
+        "whyWrong": "",
+        "svgDiagram": "<svg viewBox=\"0 0 54 54\" width=\"44\" height=\"44\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"27,7 45,20 38,43 16,43 9,20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"27,47 45,34 38,11 16,11 9,34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>"
+      },
+      {
+        "text": "Down-triangle inside a pentagon",
+        "whyWrong": "Column 2 of Row 3 is an inverted pentagon, not a triangle."
+      },
+      {
+        "text": "Star of David inside a circle",
+        "whyWrong": "Row 3 has no circles or triangles."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Row 1 overlays an upright triangle (Col 1) and an inverted triangle (Col 2) → 6-point star.",
+      "Row 2 overlays a diamond (Col 1) and a square (Col 2) → 8-point star.",
+      "Row 3 overlays an upright pentagon and an inverted pentagon → 10-point star."
+    ],
+    "explanation": "In each row, Column 3 superimposes Column 1 and Column 2. Overlaying the upright pentagon and inverted pentagon in Row 3 forms a 10-pointed star polygon.",
+    "shortcut": "Row rule: overlay Col 1 + Col 2 → 2 overlaid pentagons."
+  }
+]

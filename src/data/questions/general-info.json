@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "gen-const-1",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Under the 1987 Philippine Constitution, what is the term of office of the President of the Philippines?",
+    "choices": [
+      {
+        "text": "Six years, without re-election",
+        "whyWrong": ""
+      },
+      {
+        "text": "Four years, with one re-election",
+        "whyWrong": "That was under the 1935 Constitution, not the 1987 Constitution."
+      },
+      {
+        "text": "Six years, with one re-election",
+        "whyWrong": "The 1987 Constitution explicitly prohibits re-election for the President."
+      },
+      {
+        "text": "Three years, up to three consecutive terms",
+        "whyWrong": "Three-year terms apply to Representatives and local officials, not the President."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Look at Article VII (Executive Department) of the 1987 Constitution.",
+      "The President serves a single term longer than 4 years.",
+      "It is 6 years and the President is not eligible for any re-election."
+    ],
+    "explanation": "Article VII, Section 4 states that the President shall be elected for a term of six years and shall not be eligible for any re-election.",
+    "shortcut": "President = 6 years, NO re-election (Art. VII, Sec. 4).",
+    "source": "1987 Philippine Constitution, Article VII, Section 4"
+  },
+  {
+    "id": "gen-const-2",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Which constitutional commission serves as the central personnel agency of the Philippine government?",
+    "choices": [
+      {
+        "text": "Civil Service Commission (CSC)",
+        "whyWrong": ""
+      },
+      {
+        "text": "Commission on Audit (COA)",
+        "whyWrong": "COA audits government revenues and expenditures."
+      },
+      {
+        "text": "Commission on Elections (COMELEC)",
+        "whyWrong": "COMELEC enforces election laws."
+      },
+      {
+        "text": "Commission on Human Rights (CHR)",
+        "whyWrong": "CHR investigates human rights violations and is not one of the three Article IX commissions."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Article IX establishes three independent Constitutional Commissions: CSC, COMELEC, COA.",
+      "One of them oversees government employees and merit-based hiring.",
+      "Its name literally refers to the civil service."
+    ],
+    "explanation": "Article IX-B, Section 3 designates the Civil Service Commission as the central personnel agency of the Government.",
+    "shortcut": "Personnel agency = CSC (Art. IX-B, Sec. 3).",
+    "source": "1987 Philippine Constitution, Article IX-B, Section 3"
+  },
+  {
+    "id": "gen-const-3",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "How many Senators compose the Senate of the Philippines under Article VI of the 1987 Constitution?",
+    "choices": [
+      {
+        "text": "24 Senators",
+        "whyWrong": ""
+      },
+      {
+        "text": "12 Senators",
+        "whyWrong": "12 Senators are elected every 3 years, but the full Senate has 24 members."
+      },
+      {
+        "text": "36 Senators",
+        "whyWrong": "The Constitution sets the Senate at 24 members."
+      },
+      {
+        "text": "250 Senators",
+        "whyWrong": "250 was the initial cap for the House of Representatives, not the Senate."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Senators are elected at large by qualified voters of the Philippines.",
+      "Half of the Senate (12) is elected every 3 years.",
+      "12 × 2 = 24 total Senators."
+    ],
+    "explanation": "Article VI, Section 2 provides that the Senate shall be composed of twenty-four Senators elected at large.",
+    "shortcut": "Senate = 24 (12 elected every 3 years).",
+    "source": "1987 Philippine Constitution, Article VI, Section 2"
+  },
+  {
+    "id": "gen-ra6713-1",
+    "category": "general-info",
+    "topic": "RA 6713",
+    "question": "Under RA 6713, within how many working days must a public official or employee respond to letters, telegrams, or other means of communication sent by the public?",
+    "choices": [
+      {
+        "text": "15 working days",
+        "whyWrong": ""
+      },
+      {
+        "text": "30 calendar days",
+        "whyWrong": "RA 6713 specifies 15 working days, not 30 calendar days."
+      },
+      {
+        "text": "7 working days",
+        "whyWrong": "7 working days is shorter than the statutory 15-working-day rule."
+      },
+      {
+        "text": "5 working days",
+        "whyWrong": "5 working days is not the general response period in Section 5(a) of RA 6713."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Section 5(a) of RA 6713: Duties of Public Officials and Employees.",
+      "The limit is counted in working days, not calendar days.",
+      "It is 15 working days from receipt."
+    ],
+    "explanation": "RA 6713 Section 5(a) requires public officials and employees to respond to communications within 15 working days from receipt thereof.",
+    "shortcut": "RA 6713 reply rule = 15 working days.",
+    "source": "Republic Act No. 6713, Section 5(a)"
+  },
+  {
+    "id": "gen-ra6713-2",
+    "category": "general-info",
+    "topic": "RA 6713",
+    "question": "Which of the following is one of the eight Norms of Conduct for public officials and employees under Section 4 of RA 6713?",
+    "choices": [
+      {
+        "text": "Simple living",
+        "whyWrong": ""
+      },
+      {
+        "text": "Partisan loyalty",
+        "whyWrong": "RA 6713 requires Political Neutrality, not partisan loyalty."
+      },
+      {
+        "text": "Secrecy of public records",
+        "whyWrong": "RA 6713 promotes public access to documents, not secrecy."
+      },
+      {
+        "text": "Commercial enterprise",
+        "whyWrong": "This is not one of the eight norms of conduct."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "The 8 norms include Commitment to Public Interest, Professionalism, Justness and Sincerity, Political Neutrality, Responsiveness, Nationalism, Commitment to Democracy, and...",
+      "Public officials and their families must lead modest lives appropriate to their income.",
+      "That norm is called 'Simple living'."
+    ],
+    "explanation": "Section 4(h) of RA 6713 mandates Simple Living: public officials and employees and their families shall lead modest lives appropriate to their positions and income.",
+    "shortcut": "8th Norm of RA 6713 = Simple Living (modest lives).",
+    "source": "Republic Act No. 6713, Section 4(h)"
+  },
+  {
+    "id": "gen-ra6713-3",
+    "category": "general-info",
+    "topic": "RA 6713",
+    "question": "Under RA 6713, on or before what date must public officials and employees file their annual Statement of Assets, Liabilities, and Net Worth (SALN)?",
+    "choices": [
+      {
+        "text": "April 30 of every year",
+        "whyWrong": ""
+      },
+      {
+        "text": "December 31 of every year",
+        "whyWrong": "December 31 is the cutoff date of the assets reported, not the filing deadline."
+      },
+      {
+        "text": "January 15 of every year",
+        "whyWrong": "The statutory annual deadline is in April, not January."
+      },
+      {
+        "text": "June 30 of every year",
+        "whyWrong": "June 30 is the end of the presidential term, not the SALN deadline."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Section 8 of RA 6713 on Statements and Disclosure.",
+      "It falls in the same month as income tax filing.",
+      "The deadline is April 30."
+    ],
+    "explanation": "Section 8(A)(b) of RA 6713 requires annual SALN filing on or before April 30 of every year thereafter.",
+    "shortcut": "Annual SALN deadline = April 30.",
+    "source": "Republic Act No. 6713, Section 8(A)"
+  },
+  {
+    "id": "gen-hr-1",
+    "category": "general-info",
+    "topic": "Peace and Human Rights",
+    "question": "Which right in Article III (Bill of Rights) of the 1987 Constitution protects a person from being compelled to be a witness against himself?",
+    "choices": [
+      {
+        "text": "Right against self-incrimination",
+        "whyWrong": ""
+      },
+      {
+        "text": "Right to bail",
+        "whyWrong": "Bail relates to temporary liberty before conviction."
+      },
+      {
+        "text": "Right to travel",
+        "whyWrong": "Liberty of abode and travel is a separate right under Section 6."
+      },
+      {
+        "text": "Right against double jeopardy",
+        "whyWrong": "Double jeopardy prevents being tried twice for the same offense."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Look at the phrase 'witness against himself'.",
+      "Forcing someone to testify against themselves is called self-incrimination.",
+      "Article III, Section 17 guarantees this protection."
+    ],
+    "explanation": "Article III, Section 17 of the 1987 Constitution states: 'No person shall be compelled to be a witness against himself.'",
+    "shortcut": "'Witness against himself' = Right against self-incrimination.",
+    "source": "1987 Philippine Constitution, Article III, Section 17"
+  },
+  {
+    "id": "gen-env-1",
+    "category": "general-info",
+    "topic": "Environmental Protection",
+    "question": "Which Philippine law provides for a comprehensive ecological solid waste management program, including mandatory segregation at source?",
+    "choices": [
+      {
+        "text": "RA 9003 (Ecological Solid Waste Management Act of 2000)",
+        "whyWrong": ""
+      },
+      {
+        "text": "RA 8749 (Philippine Clean Air Act of 1999)",
+        "whyWrong": "RA 8749 focuses on air quality management, not solid waste."
+      },
+      {
+        "text": "RA 9275 (Philippine Clean Water Act of 2004)",
+        "whyWrong": "RA 9275 protects water bodies from pollution."
+      },
+      {
+        "text": "RA 6713 (Code of Conduct and Ethical Standards)",
+        "whyWrong": "RA 6713 covers ethics for public officials, not waste management."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Match the law number: 8749 = Air, 9275 = Water, 9003 = Solid Waste.",
+      "It was enacted in 2000 (published 2001) and mandates segregation and MRFs.",
+      "Pick RA 9003."
+    ],
+    "explanation": "RA 9003 (Ecological Solid Waste Management Act of 2000) mandates waste segregation at source, recycling, and Materials Recovery Facilities (MRFs).",
+    "shortcut": "9003 = Solid Waste | 8749 = Clean Air | 9275 = Clean Water.",
+    "source": "Republic Act No. 9003 (Ecological Solid Waste Management Act of 2000)"
+  },
+  {
+    "id": "gen-env-2",
+    "category": "general-info",
+    "topic": "Environmental Protection",
+    "question": "Which Philippine law is known as the Philippine Clean Air Act of 1999?",
+    "choices": [
+      {
+        "text": "RA 8749",
+        "whyWrong": ""
+      },
+      {
+        "text": "RA 9003",
+        "whyWrong": "RA 9003 is the Ecological Solid Waste Management Act."
+      },
+      {
+        "text": "RA 9275",
+        "whyWrong": "RA 9275 is the Philippine Clean Water Act."
+      },
+      {
+        "text": "RA 9729",
+        "whyWrong": "RA 9729 is the Climate Change Act of 2009."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Remember the chronological trio: 1999 Air, 2000 Waste, 2004 Water.",
+      "The smallest RA number among the three is 8749.",
+      "Pick RA 8749."
+    ],
+    "explanation": "Republic Act No. 8749 is the Philippine Clean Air Act of 1999, which establishes a comprehensive air quality management policy.",
+    "shortcut": "8749 = Clean Air (1999).",
+    "source": "Republic Act No. 8749 (Philippine Clean Air Act of 1999)"
+  },
+  {
+    "id": "pdf-gen-const-1",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What do you call the introductory part of the Constitution?",
+    "choices": [
+      {
+        "text": "Preface",
+        "whyWrong": "A preface is an author’s introduction to a book, not the formal opening of a constitution."
+      },
+      {
+        "text": "Amendments",
+        "whyWrong": "Amendments are formal changes or additions made to the Constitution (Article XVII)."
+      },
+      {
+        "text": "Preamble",
+        "whyWrong": ""
+      },
+      {
+        "text": "Bill of Rights",
+        "whyWrong": "The Bill of Rights is Article III, which enumerates fundamental civil and political rights."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "It begins with \"We, the sovereign Filipino people...\"",
+      "It states the aims and ideals of the Constitution before Article I.",
+      "The Latin root \"praeambulus\" means walking before."
+    ],
+    "explanation": "The Preamble is the introductory part of the 1987 Philippine Constitution that sets forth the ideals and aspirations of the Filipino people.",
+    "shortcut": "Introductory part = Preamble.",
+    "source": "1987 Philippine Constitution, Preamble"
+  },
+  {
+    "id": "pdf-gen-const-2",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What form of government does the Philippines adopt?",
+    "choices": [
+      {
+        "text": "Republican",
+        "whyWrong": "Incomplete — Article II, Section 1 specifies BOTH democratic and republican."
+      },
+      {
+        "text": "Democratic",
+        "whyWrong": "Incomplete — the Constitution declares the Philippines both democratic and republican."
+      },
+      {
+        "text": "neither a nor b",
+        "whyWrong": "Incorrect — the Philippines explicitly adopts both democratic and republican principles."
+      },
+      {
+        "text": "both a and b",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Recall Article II, Section 1 of the 1987 Constitution.",
+      "\"The Philippines is a democratic and republican State.\"",
+      "Choose the option that includes both."
+    ],
+    "explanation": "Article II, Section 1 of the 1987 Constitution states: \"The Philippines is a democratic and republican State. Sovereignty resides in the people and all government authority emanates from them.\"",
+    "shortcut": "Art. II, Sec. 1 = Democratic AND Republican.",
+    "source": "1987 Philippine Constitution, Article II, Section 1"
+  },
+  {
+    "id": "pdf-gen-const-3",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What is the power of the State to take private property for public use upon payment of a just compensation?",
+    "choices": [
+      {
+        "text": "right of confiscation",
+        "whyWrong": "Confiscation is seizing property as a penalty without compensation."
+      },
+      {
+        "text": "right of limiting resources",
+        "whyWrong": "This is not one of the three inherent powers of the State."
+      },
+      {
+        "text": "right of sequestration",
+        "whyWrong": "Sequestration is placing disputed or ill-gotten property under temporary custody."
+      },
+      {
+        "text": "right of eminent domain",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "The three inherent powers of the State are Police Power, Taxation, and Eminent Domain.",
+      "Article III, Section 9 requires \"public use\" and \"just compensation\".",
+      "This power is called Eminent Domain."
+    ],
+    "explanation": "Under Article III, Section 9 of the 1987 Constitution, private property shall not be taken for public use without just compensation — this is the power of Eminent Domain.",
+    "shortcut": "Private property + public use + just compensation = Eminent Domain.",
+    "source": "1987 Philippine Constitution, Article III, Section 9"
+  },
+  {
+    "id": "pdf-gen-const-4",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Who among the following may issue a warrant of arrest or a search warrant?",
+    "choices": [
+      {
+        "text": "a senator",
+        "whyWrong": "Senators belong to the Legislative branch and cannot issue judicial warrants."
+      },
+      {
+        "text": "a judge",
+        "whyWrong": ""
+      },
+      {
+        "text": "a congressman",
+        "whyWrong": "Congressmen are legislators, not judicial officers."
+      },
+      {
+        "text": "the President",
+        "whyWrong": "The President heads the Executive branch and cannot issue search or arrest warrants."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Check Article III, Section 2 of the Bill of Rights.",
+      "Only a neutral officer of the Judiciary can determine probable cause personally.",
+      "That officer is a judge."
+    ],
+    "explanation": "Article III, Section 2 states that no search warrant or warrant of arrest shall issue except upon probable cause to be determined personally by the judge.",
+    "shortcut": "Warrants = Judge only (Art. III, Sec. 2).",
+    "source": "1987 Philippine Constitution, Article III, Section 2"
+  },
+  {
+    "id": "pdf-gen-const-5",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The right to vote is also known as ____________.",
+    "choices": [
+      {
+        "text": "suffrage",
+        "whyWrong": ""
+      },
+      {
+        "text": "naturalization",
+        "whyWrong": "Naturalization is the legal process by which a foreigner acquires citizenship."
+      },
+      {
+        "text": "democracy",
+        "whyWrong": "Democracy is a form of government where sovereignty resides in the people."
+      },
+      {
+        "text": "plebiscite",
+        "whyWrong": "A plebiscite is a direct vote on an important public question or constitutional change."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Article V of the 1987 Constitution is titled after this word.",
+      "It is the constitutional right of qualified citizens to vote in elections.",
+      "The term is \"suffrage\"."
+    ],
+    "explanation": "Article V (Suffrage) of the 1987 Constitution guarantees the right of suffrage (the right to vote) to qualified Filipino citizens.",
+    "shortcut": "Article V = Suffrage (right to vote).",
+    "source": "1987 Philippine Constitution, Article V, Section 1"
+  },
+  {
+    "id": "pdf-gen-const-6",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What is the minimum age requirement of a Senator?",
+    "choices": [
+      {
+        "text": "thirty",
+        "whyWrong": "30 is not the constitutional minimum age for Senators (nor Representatives, which is 25)."
+      },
+      {
+        "text": "twenty-five",
+        "whyWrong": "25 is the minimum age for a Member of the House of Representatives, not a Senator."
+      },
+      {
+        "text": "twenty",
+        "whyWrong": "20 is below the minimum age for any national elective office."
+      },
+      {
+        "text": "thirty-five",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Compare national office minimum ages: Rep = 25, Senator = 35, President/VP = 40.",
+      "Check Article VI, Section 3 of the 1987 Constitution.",
+      "A Senator must be at least 35 years old on the day of the election."
+    ],
+    "explanation": "Article VI, Section 3 requires a Senator to be at least thirty-five (35) years of age on the day of the election.",
+    "shortcut": "Age ladder: Rep 25 → Senator 35 → Pres/VP 40.",
+    "source": "1987 Philippine Constitution, Article VI, Section 3"
+  },
+  {
+    "id": "pdf-gen-const-7",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Which of the following shows the transfer of power should the President be incapable of discharging his duties?",
+    "choices": [
+      {
+        "text": "President → Vice-President → Senate President → House Speaker",
+        "whyWrong": ""
+      },
+      {
+        "text": "President → Vice-President → Chief Justice → Senate President",
+        "whyWrong": "The Chief Justice is not in the constitutional line of presidential succession."
+      },
+      {
+        "text": "President → Vice-President → Chief Justice → House Speaker",
+        "whyWrong": "The Judiciary (Chief Justice) is excluded from presidential succession."
+      },
+      {
+        "text": "President → Vice-President → House Speaker → Senate President",
+        "whyWrong": "The Senate President precedes the Speaker of the House in succession."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article VII, Section 8 on Presidential Succession.",
+      "After the Vice-President, succession goes to the leaders of Congress — Upper House first.",
+      "Order: VP → Senate President → Speaker of the House."
+    ],
+    "explanation": "Under Article VII, Section 8, if both the President and Vice-President cannot serve, the President of the Senate, or in case of inability, the Speaker of the House of Representatives, shall act as President.",
+    "shortcut": "VP → Senate President → House Speaker (never Chief Justice).",
+    "source": "1987 Philippine Constitution, Article VII, Section 8"
+  },
+  {
+    "id": "pdf-gen-const-8",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The Supreme Court is composed of:",
+    "choices": [
+      {
+        "text": "a Chief Justice and fourteen Associate Justices",
+        "whyWrong": ""
+      },
+      {
+        "text": "two Chief Justices and fourteen Associate Justices",
+        "whyWrong": "There is only one Chief Justice of the Supreme Court."
+      },
+      {
+        "text": "a Chief Justice and twelve Associate Justices",
+        "whyWrong": "That totals 13 justices; the Constitution specifies 15 total (1 + 14)."
+      },
+      {
+        "text": "a Chief Justice and an indefinite number of Associate Justices",
+        "whyWrong": "The Constitution fixes the exact number at 14 Associate Justices."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article VIII, Section 4(1) of the 1987 Constitution.",
+      "The Supreme Court has 15 members in total.",
+      "1 Chief Justice + 14 Associate Justices."
+    ],
+    "explanation": "Article VIII, Section 4(1) states that the Supreme Court shall be composed of a Chief Justice and fourteen Associate Justices (15 members total).",
+    "shortcut": "Supreme Court = 15 (1 Chief + 14 Associates).",
+    "source": "1987 Philippine Constitution, Article VIII, Section 4(1)"
+  },
+  {
+    "id": "pdf-gen-const-9",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What branch of government has the sole right to initiate all cases of impeachment?",
+    "choices": [
+      {
+        "text": "Senate",
+        "whyWrong": "The Senate has the sole power to TRY and DECIDE impeachment cases, not initiate them."
+      },
+      {
+        "text": "Commission on Elections",
+        "whyWrong": "COMELEC administers elections, not impeachment proceedings."
+      },
+      {
+        "text": "House of Representatives",
+        "whyWrong": ""
+      },
+      {
+        "text": "Judiciary",
+        "whyWrong": "The Judiciary does not initiate impeachment; the Chief Justice only presides if the President is on trial."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Check Article XI, Section 3(1) on Accountability of Public Officers.",
+      "One chamber initiates (files); the other chamber tries (judges).",
+      "The House of Representatives has the exclusive power to initiate."
+    ],
+    "explanation": "Article XI, Section 3(1) grants the House of Representatives the exclusive power to initiate all cases of impeachment, while the Senate has the sole power to try and decide them.",
+    "shortcut": "House = Initiate | Senate = Try & Decide.",
+    "source": "1987 Philippine Constitution, Article XI, Section 3(1)"
+  },
+  {
+    "id": "pdf-gen-const-10",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What is the maximum equity for aliens in a corporation or association in the exploration, development, and utilization of natural resources?",
+    "choices": [
+      {
+        "text": "60%",
+        "whyWrong": "60% is the MINIMUM Filipino ownership requirement, not the foreign maximum."
+      },
+      {
+        "text": "40%",
+        "whyWrong": ""
+      },
+      {
+        "text": "50%",
+        "whyWrong": "Foreign equity is capped at 40%, leaving at least 60% for Filipino citizens."
+      },
+      {
+        "text": "30%",
+        "whyWrong": "The constitutional cap is 40% foreign / 60% Filipino."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Check Article XII, Section 2 (National Economy and Patrimony).",
+      "At least 60% of the capital must be owned by Filipino citizens.",
+      "100% − 60% = 40% maximum for foreign/alien equity."
+    ],
+    "explanation": "Article XII, Section 2 requires corporations engaging in natural resource utilization to be at least 60% Filipino-owned, capping alien equity at 40%.",
+    "shortcut": "60% Filipino min → 40% Foreign max (Art. XII, Sec. 2).",
+    "source": "1987 Philippine Constitution, Article XII, Section 2"
+  },
+  {
+    "id": "pdf-gen-const-11",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "A foreigner may acquire Filipino citizenship through:",
+    "choices": [
+      {
+        "text": "naturalization",
+        "whyWrong": ""
+      },
+      {
+        "text": "extradition",
+        "whyWrong": "Extradition is the formal surrender of a fugitive from one jurisdiction to another."
+      },
+      {
+        "text": "rebirth",
+        "whyWrong": "Rebirth is not a legal mode of acquiring citizenship."
+      },
+      {
+        "text": "Visa application",
+        "whyWrong": "A visa grants temporary entry or stay, not citizenship."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article IV (Citizenship), Section 1(4) of the 1987 Constitution.",
+      "Citizenship is acquired either by birth (natural-born) or by legal process.",
+      "The legal process for foreigners is called naturalization."
+    ],
+    "explanation": "Under Article IV, Section 1(4) of the 1987 Constitution, foreigners may become citizens of the Philippines through naturalization in accordance with law.",
+    "shortcut": "Foreigner → Filipino citizen = Naturalization (Art. IV).",
+    "source": "1987 Philippine Constitution, Article IV, Section 1"
+  },
+  {
+    "id": "pdf-gen-const-12",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Which of the following bills do NOT originate exclusively from the House of Representatives?",
+    "choices": [
+      {
+        "text": "Appropriation bills",
+        "whyWrong": "Article VI, Section 24 requires all appropriation bills to originate exclusively in the House."
+      },
+      {
+        "text": "Revenue or tariff bills",
+        "whyWrong": "Article VI, Section 24 requires revenue and tariff bills to originate exclusively in the House."
+      },
+      {
+        "text": "Amnesty",
+        "whyWrong": ""
+      },
+      {
+        "text": "Private bills",
+        "whyWrong": "Article VI, Section 24 lists private bills among those originating exclusively in the House."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Check Article VI, Section 24: Appropriation, Revenue/Tariff, Public Debt, Local Application, and Private bills originate in the House.",
+      "Amnesty is granted by the President with the concurrence of a majority of all Members of Congress (Art. VII, Sec. 19).",
+      "Pick Amnesty."
+    ],
+    "explanation": "Article VI, Section 24 specifies that appropriation, revenue/tariff, public debt, local application, and private bills must originate exclusively in the House. Amnesty is an executive act requiring Congress concurrence (Art. VII, Sec. 19).",
+    "shortcut": "House-only bills = A-R-T-P-L-P (not Amnesty).",
+    "source": "1987 Philippine Constitution, Article VI, Section 24"
+  },
+  {
+    "id": "pdf-gen-const-13",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The Members of the Lower House (House of Representatives) are:",
+    "choices": [
+      {
+        "text": "elected by region and by party list",
+        "whyWrong": "District representatives are elected by legislative district, not by region."
+      },
+      {
+        "text": "elected by region and appointed by the President",
+        "whyWrong": "Members of the House are elected, not appointed by the President."
+      },
+      {
+        "text": "elected by district and party list",
+        "whyWrong": ""
+      },
+      {
+        "text": "elected by district and appointed by the Senators",
+        "whyWrong": "Senators do not appoint Members of the House of Representatives."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Check Article VI, Section 5(1) of the 1987 Constitution.",
+      "Most members represent legislative districts; 20% represent marginalized/underrepresented sectors.",
+      "They are elected by district and through the party-list system."
+    ],
+    "explanation": "Article VI, Section 5(1) provides that the House of Representatives is composed of members elected from legislative districts and those elected through a party-list system.",
+    "shortcut": "House = Legislative Districts + Party-List (Art. VI, Sec. 5).",
+    "source": "1987 Philippine Constitution, Article VI, Section 5(1)"
+  },
+  {
+    "id": "pdf-gen-const-14",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The legislative power of the government shall be vested in the:",
+    "choices": [
+      {
+        "text": "President",
+        "whyWrong": "Executive power is vested in the President (Article VII, Section 1)."
+      },
+      {
+        "text": "Congress",
+        "whyWrong": ""
+      },
+      {
+        "text": "Supreme Court",
+        "whyWrong": "Judicial power is vested in the Supreme Court and lower courts (Article VIII, Section 1)."
+      },
+      {
+        "text": "all of the above",
+        "whyWrong": "Under separation of powers, legislative power belongs specifically to Congress (and the people via initiative/referendum)."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Recall the three branches: Legislative (makes laws), Executive (enforces), Judicial (interprets).",
+      "Check Article VI, Section 1 of the 1987 Constitution.",
+      "Legislative power is vested in the Congress of the Philippines."
+    ],
+    "explanation": "Article VI, Section 1 vests legislative power in the Congress of the Philippines, which consists of a Senate and a House of Representatives.",
+    "shortcut": "Legislative = Congress | Executive = President | Judicial = Courts.",
+    "source": "1987 Philippine Constitution, Article VI, Section 1"
+  },
+  {
+    "id": "pdf-gen-const-15",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Which of the following is NOT removable from office by impeachment?",
+    "choices": [
+      {
+        "text": "Member of the Supreme Court",
+        "whyWrong": "Supreme Court Justices are explicitly impeachable under Article XI, Section 2."
+      },
+      {
+        "text": "Member of the Constitutional Commissions",
+        "whyWrong": "Members of CSC, COMELEC, and COA are impeachable under Article XI, Section 2."
+      },
+      {
+        "text": "The Ombudsman",
+        "whyWrong": "The Ombudsman is explicitly listed as impeachable under Article XI, Section 2."
+      },
+      {
+        "text": "Senators",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Article XI, Section 2 lists the exact impeachable officers: President, VP, SC Justices, Constitutional Commissioners, and the Ombudsman.",
+      "Members of Congress (Senators and Representatives) are disciplined or expelled by their own chamber (2/3 vote), not by impeachment.",
+      "Pick Senators."
+    ],
+    "explanation": "Article XI, Section 2 limits impeachment to the President, Vice-President, Members of the Supreme Court, Members of the Constitutional Commissions, and the Ombudsman. Senators are not impeachable officers.",
+    "shortcut": "Impeachable = Pres, VP, SC, ConComs, Ombudsman (NOT Senators).",
+    "source": "1987 Philippine Constitution, Article XI, Section 2"
+  },
+  {
+    "id": "pdf-gen-const-16",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "The national language of the Philippines is:",
+    "choices": [
+      {
+        "text": "Pilipino",
+        "whyWrong": "\"Pilipino\" was the earlier designation (1959); the 1987 Constitution officially adopted \"Filipino\"."
+      },
+      {
+        "text": "English and Filipino",
+        "whyWrong": "English and Filipino are the OFFICIAL languages (Sec. 7), whereas Filipino alone is the NATIONAL language (Sec. 6)."
+      },
+      {
+        "text": "Tagalog",
+        "whyWrong": "Tagalog is a regional language and historical basis, not the constitutional name of the national language."
+      },
+      {
+        "text": "Filipino",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Check Article XIV, Section 6 of the 1987 Constitution.",
+      "Distinguish National Language (Sec. 6) from Official Languages (Sec. 7).",
+      "The national language is Filipino."
+    ],
+    "explanation": "Article XIV, Section 6 explicitly declares: \"The national language of the Philippines is Filipino.\"",
+    "shortcut": "National = Filipino (Sec. 6) | Official = Filipino & English (Sec. 7).",
+    "source": "1987 Philippine Constitution, Article XIV, Section 6"
+  },
+  {
+    "id": "pdf-gen-const-17",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Who may propose any amendment to, or revision of the Constitution?",
+    "choices": [
+      {
+        "text": "Congress or a Constitutional Convention",
+        "whyWrong": ""
+      },
+      {
+        "text": "Congress and a Constitutional Convention",
+        "whyWrong": "They do not have to act jointly; either Congress (3/4 vote) OR a Constitutional Convention may propose."
+      },
+      {
+        "text": "Judiciary and Congress",
+        "whyWrong": "The Judiciary has no power to propose constitutional amendments or revisions."
+      },
+      {
+        "text": "Judiciary and Constitutional Convention",
+        "whyWrong": "The Judiciary cannot propose constitutional changes."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article XVII, Section 1 (Amendments or Revisions).",
+      "Either Congress (upon 3/4 vote of all its members) OR a Constitutional Convention may propose.",
+      "Watch the conjunction: \"or\", not \"and\"."
+    ],
+    "explanation": "Article XVII, Section 1 states that any amendment to, or revision of, the Constitution may be proposed by: (1) The Congress, upon a vote of three-fourths of all its Members; or (2) A constitutional convention.",
+    "shortcut": "Art. XVII, Sec. 1 = Congress OR Constitutional Convention.",
+    "source": "1987 Philippine Constitution, Article XVII, Section 1"
+  },
+  {
+    "id": "pdf-gen-const-18",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Which of the following is true about elective local officials (except barangay officials)?",
+    "choices": [
+      {
+        "text": "The term of office is three years",
+        "whyWrong": ""
+      },
+      {
+        "text": "Barangay officials’ term of office is indefinite",
+        "whyWrong": "Barangay officials’ terms are determined by law, not indefinite."
+      },
+      {
+        "text": "An official may be reelected indefinitely",
+        "whyWrong": "Article X, Section 8 limits elective local officials to no more than three consecutive terms."
+      },
+      {
+        "text": "An official may not serve for less than three terms",
+        "whyWrong": "The Constitution sets a MAXIMUM of 3 consecutive terms, not a minimum."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Check Article X, Section 8 (Local Government).",
+      "Mayors, governors, and councilors serve 3-year terms.",
+      "They may serve for at most 3 consecutive terms."
+    ],
+    "explanation": "Article X, Section 8 states that the term of office of elective local officials, except barangay officials, shall be three years and no such official shall serve for more than three consecutive terms.",
+    "shortcut": "Local officials = 3-year term, max 3 consecutive (Art. X, Sec. 8).",
+    "source": "1987 Philippine Constitution, Article X, Section 8"
+  },
+  {
+    "id": "pdf-gen-const-19",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What may be classified as alienable lands of the public domain?",
+    "choices": [
+      {
+        "text": "forest",
+        "whyWrong": "Forest or timber lands are inalienable lands of the public domain (Art. XII, Sec. 3)."
+      },
+      {
+        "text": "mineral lands",
+        "whyWrong": "Mineral lands are inalienable under Article XII, Section 3."
+      },
+      {
+        "text": "national park",
+        "whyWrong": "National parks are inalienable under Article XII, Section 3."
+      },
+      {
+        "text": "agricultural lands",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Check Article XII, Section 3 of the 1987 Constitution.",
+      "Lands of the public domain are classified into agricultural, forest/timber, mineral lands, and national parks.",
+      "ONLY agricultural lands are alienable (may be privately owned)."
+    ],
+    "explanation": "Article XII, Section 3 explicitly provides that alienable lands of the public domain shall be limited to agricultural lands.",
+    "shortcut": "Alienable public land = Agricultural ONLY (Art. XII, Sec. 3).",
+    "source": "1987 Philippine Constitution, Article XII, Section 3"
+  },
+  {
+    "id": "pdf-gen-const-20",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What is recognized by the State as the foundation of the nation?",
+    "choices": [
+      {
+        "text": "barangay",
+        "whyWrong": "The barangay is the basic political unit, not what Article XV calls the foundation of the nation."
+      },
+      {
+        "text": "community",
+        "whyWrong": "Article XV, Section 1 specifically names the Filipino family."
+      },
+      {
+        "text": "family",
+        "whyWrong": ""
+      },
+      {
+        "text": "municipality",
+        "whyWrong": "A municipality is a local government unit under Article X."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Check Article XV, Section 1 of the 1987 Constitution.",
+      "\"The State recognizes the Filipino ___ as the foundation of the nation.\"",
+      "Pick family."
+    ],
+    "explanation": "Article XV, Section 1 states: \"The State recognizes the Filipino family as the foundation of the nation.\"",
+    "shortcut": "Foundation of the nation = Filipino Family (Art. XV, Sec. 1).",
+    "source": "1987 Philippine Constitution, Article XV, Section 1"
+  },
+  {
+    "id": "pdf-gen-const-21",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What tax is paid by individuals who derive compensation income?",
+    "choices": [
+      {
+        "text": "Value added tax",
+        "whyWrong": "VAT is a consumption tax on the sale of goods and services, not on compensation income."
+      },
+      {
+        "text": "Excise tax",
+        "whyWrong": "Excise tax is levied on specific goods like fuel, alcohol, and tobacco."
+      },
+      {
+        "text": "Income tax",
+        "whyWrong": ""
+      },
+      {
+        "text": "Real estate tax",
+        "whyWrong": "Real property tax is levied on land and buildings, not wages/salaries."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Compensation income refers to salaries and wages earned by employees.",
+      "The tax on earnings and compensation is named directly after income.",
+      "Pick Income tax."
+    ],
+    "explanation": "Under the National Internal Revenue Code (NIRC), individuals earning compensation income (salaries/wages) pay Income Tax.",
+    "shortcut": "Tax on compensation/salary = Income Tax.",
+    "source": "National Internal Revenue Code (RA 8424, as amended by TRAIN Law RA 10963)"
+  },
+  {
+    "id": "pdf-gen-const-22",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "When is the annual deadline for filing individual Income Tax Returns (ITR) in the Philippines?",
+    "choices": [
+      {
+        "text": "April 15",
+        "whyWrong": ""
+      },
+      {
+        "text": "April 30",
+        "whyWrong": "April 30 is the deadline for filing the SALN under RA 6713, not the ITR."
+      },
+      {
+        "text": "March 15",
+        "whyWrong": "March 15 is one month earlier than the statutory ITR deadline."
+      },
+      {
+        "text": "March 30",
+        "whyWrong": "The statutory ITR deadline is April 15."
+      }
+    ],
+    "answer": 0,
+    "hints": [
+      "Distinguish ITR (April 15) from SALN (April 30).",
+      "Both are in April, and taxes come first on the 15th.",
+      "Pick April 15."
+    ],
+    "explanation": "Under Section 51(C)(1) of the National Internal Revenue Code, individual income tax returns must be filed on or before April 15 of each year covering income of the preceding taxable year.",
+    "shortcut": "ITR = April 15 | SALN = April 30.",
+    "source": "National Internal Revenue Code, Section 51(C)(1)"
+  },
+  {
+    "id": "pdf-gen-const-23",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "Which of the following statements is true about taxes?",
+    "choices": [
+      {
+        "text": "It is a voluntary payment",
+        "whyWrong": "Taxes are mandatory by law, never voluntary."
+      },
+      {
+        "text": "It is payable both in cash and in kind",
+        "whyWrong": "Taxes are generally payable in money (legal tender), not in kind."
+      },
+      {
+        "text": "It is an enforced contribution",
+        "whyWrong": ""
+      },
+      {
+        "text": "It is based on one’s desire to pay",
+        "whyWrong": "Tax obligation is imposed by sovereign authority regardless of personal desire."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Recall the legal definition of taxation: an enforced proportional contribution levied by the State.",
+      "It is compulsory, not voluntary.",
+      "Pick \"It is an enforced contribution\"."
+    ],
+    "explanation": "Taxes are enforced proportional contributions from persons and property, levied by the State by virtue of its sovereignty for the support of government and public needs.",
+    "shortcut": "Taxes = enforced contribution (never voluntary).",
+    "source": "Philippine Taxation Law / 1987 Constitution, Article VI, Section 28"
+  },
+  {
+    "id": "pdf-gen-const-24",
+    "category": "general-info",
+    "topic": "1987 Constitution",
+    "question": "What tax is imposed on one’s right to transmit property at death, measured by the value of the property?",
+    "choices": [
+      {
+        "text": "Excise tax",
+        "whyWrong": "Excise tax applies to specific manufactured/imported goods, not inheritance."
+      },
+      {
+        "text": "Withholding tax",
+        "whyWrong": "Withholding tax is a method of collecting income tax at source."
+      },
+      {
+        "text": "Donor’s tax",
+        "whyWrong": "Donor’s tax applies to gifts given while the donor is ALIVE (inter vivos)."
+      },
+      {
+        "text": "Estate tax",
+        "whyWrong": ""
+      }
+    ],
+    "answer": 3,
+    "hints": [
+      "Property transferred while alive = Donor’s tax.",
+      "Property transferred upon death (mortis causa) = Estate tax.",
+      "Pick Estate tax."
+    ],
+    "explanation": "Estate tax is a tax on the right of the deceased person to transmit his/her estate to lawful heirs and beneficiaries at the time of death.",
+    "shortcut": "Transfer at death = Estate tax | Gift while alive = Donor’s tax.",
+    "source": "National Internal Revenue Code, Title III, Chapter I (Estate Tax)"
+  },
+  {
+    "id": "pdf-gen-const-26",
+    "category": "general-info",
+    "topic": "Peace and Human Rights",
+    "question": "What Act implements the constitutional mandate for the State to make essential medicines available to all people at affordable cost?",
+    "choices": [
+      {
+        "text": "Land Reform Program",
+        "whyWrong": "CARP (RA 6657) addresses agricultural land distribution, not affordable medicines."
+      },
+      {
+        "text": "Generics Act",
+        "whyWrong": ""
+      },
+      {
+        "text": "Resettlement Act",
+        "whyWrong": "Resettlement laws address housing/relocation, not essential medicines."
+      },
+      {
+        "text": "Freedom Act",
+        "whyWrong": "This is not the Philippine law on affordable essential medicines."
+      }
+    ],
+    "answer": 1,
+    "hints": [
+      "Article XIII, Section 11 mandates affordable essential goods and health services.",
+      "RA 6675 promotes the use of generic names for drugs so citizens can buy affordable medicines.",
+      "Pick Generics Act."
+    ],
+    "explanation": "The Generics Act of 1988 (RA 6675) implements Article XIII, Section 11 of the 1987 Constitution by ensuring an adequate supply of drugs with generic names at the lowest possible cost.",
+    "shortcut": "Affordable essential medicines = Generics Act (RA 6675).",
+    "source": "Republic Act No. 6675 (Generics Act of 1988) & 1987 Constitution, Art. XIII, Sec. 11"
+  },
+  {
+    "id": "pdf-gen-env-3",
+    "category": "general-info",
+    "topic": "Environmental Protection",
+    "question": "Which Philippine law is known as the Philippine Clean Water Act of 2004?",
+    "choices": [
+      {
+        "text": "RA 8749",
+        "whyWrong": "RA 8749 is the Philippine Clean Air Act of 1999."
+      },
+      {
+        "text": "RA 9003",
+        "whyWrong": "RA 9003 is the Ecological Solid Waste Management Act of 2000."
+      },
+      {
+        "text": "RA 9275",
+        "whyWrong": ""
+      },
+      {
+        "text": "RA 9729",
+        "whyWrong": "RA 9729 is the Climate Change Act of 2009."
+      }
+    ],
+    "answer": 2,
+    "hints": [
+      "Recall the big three environmental laws: 8749 Air, 9003 Waste, 9275 Water.",
+      "Enacted in 2004 to protect the country’s water bodies from land-based pollution.",
+      "Pick RA 9275."
+    ],
+    "explanation": "Republic Act No. 9275 (Philippine Clean Water Act of 2004) provides for comprehensive water quality management and protection of water bodies from pollution.",
+    "shortcut": "8749 Air · 9003 Waste · 9275 Water.",
+    "source": "Republic Act No. 9275 (Philippine Clean Water Act of 2004)"
+  }
+]
