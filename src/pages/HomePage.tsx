@@ -137,34 +137,58 @@ export const HomePage: React.FC = () => {
             +20 XP each
           </span>
         </div>
-        {state.dailyQuests.quests.map((q) => (
-          <div
-            key={q.id}
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: 10,
-              padding: '10px 12px',
-              borderRadius: 12,
-              background: q.completed ? 'var(--color-correct-bg)' : 'var(--color-bg)',
-            }}
-          >
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <CheckCircle2
-                size={18}
-                style={{
-                  color: q.completed ? 'var(--color-correct)' : 'var(--color-muted)',
-                  flexShrink: 0,
-                }}
-              />
-              <span style={{ fontSize: 14, fontWeight: 700 }}>{q.title}</span>
+        {state.dailyQuests.quests.map((q) => {
+          const questRoute =
+            q.type === 'numerical'
+              ? '/practice?category=numerical'
+              : q.type === 'review'
+              ? '/review'
+              : '/practice';
+          return (
+            <div
+              key={q.id}
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: 10,
+                padding: '10px 12px',
+                borderRadius: 12,
+                background: q.completed ? 'var(--color-correct-bg)' : 'var(--color-bg)',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 0, flex: 1 }}>
+                <CheckCircle2
+                  size={18}
+                  style={{
+                    color: q.completed ? 'var(--color-correct)' : 'var(--color-muted)',
+                    flexShrink: 0,
+                  }}
+                />
+                <div style={{ minWidth: 0 }}>
+                  <div style={{ fontSize: 14, fontWeight: 700 }}>{q.title}</div>
+                  <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--color-muted)' }}>
+                    {q.progress}/{q.target} {q.completed ? '· Completed' : ''}
+                  </div>
+                </div>
+              </div>
+              {q.completed ? (
+                <span className="chip chip-correct" style={{ fontSize: 11, flexShrink: 0 }}>
+                  Done
+                </span>
+              ) : (
+                <button
+                  type="button"
+                  className="btn btn-primary btn-sm"
+                  style={{ minHeight: 38, padding: '0 14px', flexShrink: 0 }}
+                  onClick={() => navigate(questRoute)}
+                >
+                  Go
+                </button>
+              )}
             </div>
-            <span style={{ fontSize: 13, fontWeight: 800, color: 'var(--color-primary)' }}>
-              {q.progress}/{q.target}
-            </span>
-          </div>
-        ))}
+          );
+        })}
       </section>
 
       {/* Topic Map */}

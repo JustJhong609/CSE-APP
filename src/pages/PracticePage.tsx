@@ -292,8 +292,15 @@ export const PracticePage: React.FC = () => {
       {/* Question Card */}
       {current && (
         <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-            <span className="chip">{current.topic}</span>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+              <span className="chip">{current.topic}</span>
+              {current.examStyle && (
+                <span className="chip chip-gold" style={{ fontSize: 11 }}>
+                  Exam Style
+                </span>
+              )}
+            </div>
             {current.source && (
               <span className="muted" style={{ fontSize: 11, fontWeight: 700 }}>
                 Ref: {current.source}

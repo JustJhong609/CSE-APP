@@ -27,6 +27,7 @@ export interface Question {
   shortcut?: string;
   longMethod?: string;
   source?: string; // required for General Information items
+  examStyle?: boolean; // true for CSE realism / exam-style items
   needsReview?: boolean;
 }
 
